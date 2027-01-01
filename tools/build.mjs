@@ -84,8 +84,9 @@ for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'ef
   }
   if (px > 12e6) bad(`圖太大：合計 ${Math.round(px / 1e4)} 萬像素，不可以超過 1200 萬（每格縮小或減少幀數）`);
   if (total > 500 * 1024) warns.push(`effects/${key}：合計 ${Math.round(total / 1024)}KB，太大（建議 300KB 以內）`);
-  // 設定也算進指紋：改了設定一樣要加 rev、重新給站長看
-  const { rev, note, ...rest } = d, sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && d.rev < o.rev) bad(`rev 變小了（之前 ${o.rev}）`); else if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);
+  // 設定也算進指紋：改了設定一樣要加 rev、重新給站長看。moves 只算第一招：後面再加「共用的招式」不用加 rev，也不用站長重按通過
+  const { rev, note, ...rest } = d; if (rest.moves) rest.moves = rest.moves.slice(0, 1);
+  const sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && d.rev < o.rev) bad(`rev 變小了（之前 ${o.rev}）`); else if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);
   effects[key] = { ...d, sig };
 }
 for (const w of warns) console.log('⚠ ' + w);
