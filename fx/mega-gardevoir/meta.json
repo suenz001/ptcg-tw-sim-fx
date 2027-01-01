@@ -1,0 +1,33 @@
+{
+  "name": "超級沙奈朵ex",
+  "cards": [
+    "超級沙奈朵ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "特徵：白禮服、綠髮盔、紅胸甲、長臂；手2、腳0(裙)、翅膀0、尾0、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "超級快龍ex",
+  "cards": [
+    "超級快龍ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.2,
+  "note": "特徵：橘龍奶油腹、頭側小翅、觸角、尾珍珠；手2、腳2、翅膀2、尾1、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
