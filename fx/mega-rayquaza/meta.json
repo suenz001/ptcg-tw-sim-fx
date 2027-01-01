@@ -13,6 +13,8 @@
     340
   ],
   "facing": "right",
+  "height": 10.8,
+  "measure": "length",
   "note": "特徵：綠長蛇龍、黃黑紋、紅鰭、金緞帶；手2隻帶爪、腳0、翅膀0、尾1、角0。",
   "actions": {
     "attack": {

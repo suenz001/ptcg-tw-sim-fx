@@ -13,6 +13,7 @@
     360
   ],
   "facing": "right",
+  "height": 1.2,
   "note": "特徵：青色尖面具白星、黑角、綠芽、橘棕下臉鋸齒嘴、綠葉斗篷。",
   "actions": {
     "attack": {

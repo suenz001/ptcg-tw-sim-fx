@@ -13,6 +13,8 @@
     340
   ],
   "facing": "right",
+  "height": 2.5,
+  "measure": "length",
   "note": "特徵：魚雷鯊深藍背白腹、黃星紋、大顎利齒、鋸鼻；手0、腳0、翅膀0(背鰭1胸鰭2)、尾1、角0。",
   "actions": {
     "attack": {

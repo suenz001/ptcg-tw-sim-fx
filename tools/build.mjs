@@ -2,11 +2,15 @@
 // 檢查 fx/*/meta.json 與圖片，全部正確才寫 index.json。用法：node tools/build.mjs
 import { existsSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), errs = [], warns = [], items = {}, owner = new Map();
 const names = existsSync(join(ROOT, 'names.json')) ? new Set(JSON.parse(readFileSync(join(ROOT, 'names.json'), 'utf8')).map((x) => x.name)) : null;
 const old = JSON.parse(readFileSync(join(ROOT, 'index.json'), 'utf8')).items ?? {};
+/** 每隻在圖裡的身體 px（tools/size.py 量的），網站用它和官方身高算大小 */
+let body = null; for (const py of ['python3', 'python']) { try { body = JSON.parse(execFileSync(py, [join(ROOT, 'tools/size.py'), '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); break; } catch { /* 換下一個 */ } }
+if (!body) errs.push('量不到身體大小：要有 python3 和 Pillow');
 const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
 /** WebP／PNG 的寬高與有沒有透明 */
 function info(f) {
@@ -31,6 +35,9 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
   const [w, h] = d.cell ?? []; if (!int(w, 16, 1024) || !int(h, 16, 1024)) bad('cell 不對');
   if (!int(d.anchor?.[0], 0, w) || !int(d.anchor?.[1], 0, h)) bad('anchor 不對');
   if (d.facing !== 'right' && d.facing !== 'left') bad('facing 要是 right 或 left');
+  if (typeof d.height !== 'number' || !(d.height >= .1 && d.height <= 100)) bad('沒有 height（官方身高，公尺；到 https://zukan.pokemon.co.jp 查）');
+  if (d.measure != null && d.measure !== 'length') bad('measure 只能是 length，或不寫');
+  if (body && !int(body[key], 8, 1024)) bad('量不到身體大小');
   for (const need of ['attack', 'hurt']) if (!d.actions?.[need]) bad('沒有 ' + need);
   const sizes = {}, hash = createHash('sha256');
   for (const [n, a] of Object.entries(d.actions ?? {})) {
@@ -44,7 +51,7 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
   }
   const sig = hash.digest('hex').slice(0, 12);   // 圖片指紋：圖一換就不同
   const o = old[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`圖片換了但 rev 沒有加 1（目前 ${d.rev}）`);
-  items[key] = { ...d, sig, sizes };
+  items[key] = { ...d, body: body?.[key], sig, sizes };
 }
 for (const w of warns) console.log('⚠ ' + w);
 if (errs.length) { for (const e of errs) console.error('✗ ' + e); console.error(`共 ${errs.length} 個錯誤，index.json 沒有更新。`); process.exit(1); }

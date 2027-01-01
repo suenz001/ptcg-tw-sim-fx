@@ -13,6 +13,7 @@
     360
   ],
   "facing": "right",
+  "height": 0.7,
   "note": "特徵：綠猴、葉莫西干、棕手腳、雙鼓棒。",
   "actions": {
     "attack": {

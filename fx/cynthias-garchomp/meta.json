@@ -13,6 +13,7 @@
     360
   ],
   "facing": "right",
+  "height": 1.9,
   "note": "特徵：深藍鯊龍身、紅腹黃星、頭鰭、手臂翼刃白爪、長尾。",
   "actions": {
     "attack": {
