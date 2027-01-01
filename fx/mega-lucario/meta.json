@@ -1,0 +1,32 @@
+{
+  "name": "超級路卡利歐ex",
+  "cards": [
+    "超級路卡利歐ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：藍黑胡狼身、奶油黃胸毛、紅眼、銀色尖刺、耳部附屬物。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

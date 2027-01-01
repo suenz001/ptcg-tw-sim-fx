@@ -1,0 +1,32 @@
+{
+  "name": "超級路卡利歐Zex",
+  "cards": [
+    "超級路卡利歐Zex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：深灰頭高尖耳、青色四肢、淡黃鬃毛、長青色緞帶、銀色尖刺。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
