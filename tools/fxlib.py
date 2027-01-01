@@ -30,8 +30,13 @@ class Frame:
     def slash(s, x, y, r, ang, sweep, color, a=1):
         """新月形刀光；sweep 0～1 是揮到哪裡"""
         dx, dy = s.x - x, s.y - y; X = dx * math.cos(ang) + dy * math.sin(ang); Y = -dx * math.sin(ang) + dy * math.cos(ang)
-        R = r * 1.5; o = np.hypot(X + R * .75, Y); i = np.hypot(X + R * .98, Y); t = np.arctan2(Y, X + R * .75); on = (o < R) & (i > R * 1.02) & (t > -1.15) & (t < -1.15 + 2.3 * sweep)
-        s.add(on.astype(float) * .8, color, a); s.add(on * np.clip(1 - (R - o) / (r * .12), 0, 1), '#ffffff', a)
+        R = r * 1.5; o = np.hypot(X + R * .75, Y); i = np.hypot(X + R * .98, Y); t = np.arctan2(Y, X + R * .75)
+        u = (t + 1.15) / max(2.3 * sweep, 1e-4)  # 沿刀光的位置 0~1
+        taper = np.clip(1 - np.abs(u * 2 - 1), 0, 1) ** 1.5  # 兩端變窄變淡
+        soft = 2.0 / s.n  # 約 2px 柔邊
+        edge = np.clip((R - o) / soft, 0, 1) * np.clip((i - R * 1.02) / soft, 0, 1)
+        m = np.where((u > 0) & (u < 1), taper * edge, 0)
+        s.add(m * .8, color, a); s.add(m * np.clip(1 - (R - o) / (r * .12), 0, 1), '#ffffff', a)
     def bolt(s, x0, y0, x1, y1, seed, w, color, a=1):
         """閃電；每一格換不同的 seed 就會跳動"""
         rd = random.Random(seed); n = 10; L = math.hypot(x1 - x0, y1 - y0); nx, ny = -(y1 - y0) / L, (x1 - x0) / L; p = [(x0 + (x1 - x0) * k / n + nx * (o := (rd.random() - .5) * L * .24 * (0 < k < n)), y0 + (y1 - y0) * k / n + ny * o) for k in range(n + 1)]

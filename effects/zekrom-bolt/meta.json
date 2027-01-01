@@ -1,0 +1,60 @@
+{
+  "name": "亂暴閃電",
+  "rev": 1,
+  "moves": [
+    "N的捷克羅姆|亂暴閃電"
+  ],
+  "style": {
+    "colors": [
+      "#7fd4ff",
+      "#ffffff",
+      "#0a2a5a"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 18,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.4,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 24,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.2
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 2.0
+    }
+  ]
+}

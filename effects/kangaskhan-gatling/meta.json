@@ -1,0 +1,60 @@
+{
+  "name": "機關槍合擊",
+  "rev": 1,
+  "moves": [
+    "超級袋獸ex|機關槍合擊"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#5a3a00"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.2,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 24,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.0
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}

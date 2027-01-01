@@ -1,0 +1,60 @@
+{
+  "name": "超級交響樂",
+  "rev": 1,
+  "moves": [
+    "超級沙奈朵ex|超級交響樂"
+  ],
+  "style": {
+    "colors": [
+      "#ff6fd8",
+      "#ffd6f4",
+      "#4a0e38"
+    ],
+    "mode": "shot",
+    "stop": 360,
+    "shake": 10,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.3,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.2
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}
