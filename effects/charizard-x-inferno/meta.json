@@ -1,0 +1,12 @@
+{
+  "name": "烈獄狂火X",
+  "rev": 1,
+  "moves": ["超級噴火龍Xex|烈獄狂火X"],
+  "note": "範例：藍黑火焰，用 tools/fx_demo.py 畫的。",
+  "style": { "colors": ["#2f7bff", "#bfe6ff", "#14083a"], "mode": "shot", "stop": 480, "shake": 18, "builtin": false },
+  "layers": [
+    { "file": "charge.webp", "cell": [192, 192], "frames": 12, "cols": 4, "fps": 16, "at": "charge", "on": "attacker", "loop": true, "scale": 1.3 },
+    { "file": "shot.webp", "cell": [192, 192], "frames": 8, "cols": 4, "fps": 20, "at": "shot", "scale": 0.9 },
+    { "file": "hit.webp", "cell": [256, 256], "frames": 20, "cols": 5, "fps": 22, "at": "hit", "on": "target", "scale": 1.9 }
+  ]
+}

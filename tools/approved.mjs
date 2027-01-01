@@ -7,12 +7,10 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 const URL_ = 'https://firestore.googleapis.com/v1/projects/ptcg-tw-sim/databases/(default)/documents/config/fxReview';
 export function pickApproved(index, doc) {
-  const rv = doc?.fields?.items?.mapValue?.fields ?? {}, items = {};
-  for (const [k, it] of Object.entries(index.items ?? {})) {
-    const f = rv[k]?.mapValue?.fields; if (!f) continue;
-    if (f.v?.stringValue === 'pass' && Number(f.rev?.integerValue) === it.rev && f.sig?.stringValue === it.sig) items[k] = it;
-  }
-  return { v: 1, items };
+  const rv = doc?.fields?.items?.mapValue?.fields ?? {}, ok = (k, it) => {
+    const f = rv[k]?.mapValue?.fields; return !!f && f.v?.stringValue === 'pass' && Number(f.rev?.integerValue) === it.rev && f.sig?.stringValue === it.sig;
+  }, keep = (all, pre) => Object.fromEntries(Object.entries(all ?? {}).filter(([k, it]) => ok(pre + k, it)));
+  return { v: 1, items: keep(index.items, ''), effects: keep(index.effects, 'fx_') };
 }
 if (process.argv[1]?.endsWith('approved.mjs')) {
   const r = await fetch(URL_, { signal: AbortSignal.timeout(20000) });

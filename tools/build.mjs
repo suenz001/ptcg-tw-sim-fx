@@ -54,6 +54,35 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
   const o = old[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`圖片換了但 rev 沒有加 1（目前 ${d.rev}）`);
   items[key] = { ...d, body: body?.[key], sig, sizes };
 }
+// ── 特效 effects/<代號>/ ──
+const effects = {}, used = new Map(), TYPES = ['Fire', 'Water', 'Lightning', 'Grass', 'Psychic', 'Fighting', 'Darkness', 'Metal', 'Dragon', 'Colorless'], oldE = JSON.parse(readFileSync(join(ROOT, 'index.json'), 'utf8')).effects ?? {};
+for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'effects')).sort() : []) {
+  const dir = join(ROOT, 'effects', key); if (!statSync(dir).isDirectory()) continue;
+  const bad = (m) => errs.push(`effects/${key}：${m}`), hash = createHash('sha256'); let d, total = 0;
+  if (!/^[a-z0-9][a-z0-9-]{0,63}$/.test(key)) { bad('代號只能用小寫英文、數字、-'); continue; }
+  try { d = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8')); } catch (e) { bad('meta.json 讀不到或格式錯：' + e.message); continue; }
+  if (typeof d.name !== 'string' || !d.name.trim()) bad('沒有 name'); if (!int(d.rev, 1, 9999)) bad('rev 要是 1 以上的整數');
+  if (!d.types?.length && !d.moves?.length) bad('沒有寫用在哪裡（types 或 moves）');
+  for (const t of d.types ?? []) if (!TYPES.includes(t)) bad(`屬性「${t}」不對，只能是 ${TYPES.join('、')}`);
+  for (const x of [...(d.types ?? []).map((t) => '屬性 ' + t), ...(d.moves ?? [])]) { if (used.has(x)) bad(`「${x}」已經由 ${used.get(x)} 使用`); else used.set(x, key); }
+  for (const x of d.moves ?? []) if (x.includes('|') && names && !names.has(x.split('|')[0])) bad(`「${x.split('|')[0]}」不在 names.json`);
+  const s = d.style ?? {}; for (const k of Object.keys(s)) if (!['colors', 'mode', 'slash', 'stop', 'shake', 'builtin'].includes(k)) bad(`style 沒有 ${k} 這個設定`);
+  if (s.colors && !(s.colors.length === 3 && s.colors.every((c) => /^#[0-9a-f]{6}$/i.test(c)))) bad('colors 要是三個 #rrggbb'); if (s.mode && !['shot', 'rush', 'still'].includes(s.mode)) bad('mode 只能是 shot、rush、still');
+  if (s.stop != null && !(s.stop >= 0 && s.stop <= 600)) bad('stop 要在 0～600'); if (s.shake != null && !(s.shake >= 0 && s.shake <= 30)) bad('shake 要在 0～30');
+  if ((d.layers ?? []).length > 6) bad('最多 6 層');
+  for (const [i, l] of (d.layers ?? []).entries()) {
+    const n = `第 ${i + 1} 層`, [w, h] = l.cell ?? [], f = join(dir, l.file ?? '');
+    if (!/^[a-z0-9][a-z0-9-]*\.(webp|png)$/.test(l.file ?? '') || !existsSync(f)) { bad(`${n} 找不到圖 ${l.file}`); continue; }
+    if (!int(w, 16, 1024) || !int(h, 16, 1024) || !int(l.frames, 1, 60) || !int(l.cols, 1, 60) || !int(l.fps, 1, 60)) { bad(`${n} 的 cell／frames／cols／fps 不對`); continue; }
+    if (!['charge', 'shot', 'hit'].includes(l.at)) bad(`${n} 的 at 只能是 charge、shot、hit`); if (l.on && !['attacker', 'target', 'ground', 'screen'].includes(l.on)) bad(`${n} 的 on 不對`);
+    const g = info(f), ew = l.cols * w, eh = Math.ceil(l.frames / l.cols) * h; total += statSync(f).size; hash.update(readFileSync(f));
+    if (!g) bad(`${l.file} 不是 WebP／PNG`); else { if (g.w !== ew || g.h !== eh) bad(`${l.file} 是 ${g.w}×${g.h}，應該是 ${ew}×${eh}`); if (g.w > 4096 || g.h > 4096) bad(`${l.file} 超過 4096`); if (!g.alpha) bad(`${l.file} 沒有透明背景`); }
+  }
+  if (total > 500 * 1024) warns.push(`effects/${key}：合計 ${Math.round(total / 1024)}KB，太大（建議 300KB 以內）`);
+  // 設定也算進指紋：改了設定一樣要加 rev、重新給站長看
+  const { rev, note, ...rest } = d, sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);
+  effects[key] = { ...d, sig };
+}
 for (const w of warns) console.log('⚠ ' + w);
 if (errs.length) { for (const e of errs) console.error('✗ ' + e); console.error(`共 ${errs.length} 個錯誤，index.json 沒有更新。`); process.exit(1); }
-writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ v: 1, items }) + '\n'); console.log(`✓ ${Object.keys(items).length} 隻，index.json 已更新。`);
+writeFileSync(join(ROOT, 'index.json'), JSON.stringify({ v: 1, items, effects }) + '\n'); console.log(`✓ ${Object.keys(items).length} 隻、${Object.keys(effects).length} 個特效，index.json 已更新。`);
