@@ -58,7 +58,7 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
 const effects = {}, used = new Map(), TYPES = ['Fire', 'Water', 'Lightning', 'Grass', 'Psychic', 'Fighting', 'Darkness', 'Metal', 'Dragon', 'Colorless'], oldE = JSON.parse(readFileSync(join(ROOT, 'index.json'), 'utf8')).effects ?? {};
 for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'effects')).sort() : []) {
   const dir = join(ROOT, 'effects', key); if (!statSync(dir).isDirectory()) continue;
-  const bad = (m) => errs.push(`effects/${key}：${m}`), hash = createHash('sha256'); let d, total = 0;
+  const bad = (m) => errs.push(`effects/${key}：${m}`), hash = createHash('sha256'); let d, total = 0, px = 0;
   if (!/^[a-z0-9][a-z0-9-]{0,63}$/.test(key)) { bad('代號只能用小寫英文、數字、-'); continue; }
   try { d = JSON.parse(readFileSync(join(dir, 'meta.json'), 'utf8')); } catch (e) { bad('meta.json 讀不到或格式錯：' + e.message); continue; }
   if (typeof d.name !== 'string' || !d.name.trim()) bad('沒有 name'); if (!int(d.rev, 1, 9999)) bad('rev 要是 1 以上的整數');
@@ -75,9 +75,12 @@ for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'ef
     if (!/^[a-z0-9][a-z0-9-]*\.(webp|png)$/.test(l.file ?? '') || !existsSync(f)) { bad(`${n} 找不到圖 ${l.file}`); continue; }
     if (!int(w, 16, 1024) || !int(h, 16, 1024) || !int(l.frames, 1, 60) || !int(l.cols, 1, 60) || !int(l.fps, 1, 60)) { bad(`${n} 的 cell／frames／cols／fps 不對`); continue; }
     if (!['charge', 'shot', 'hit'].includes(l.at)) bad(`${n} 的 at 只能是 charge、shot、hit`); if (l.on && !['attacker', 'target', 'ground', 'screen'].includes(l.on)) bad(`${n} 的 on 不對`);
-    const g = info(f), ew = l.cols * w, eh = Math.ceil(l.frames / l.cols) * h; total += statSync(f).size; hash.update(readFileSync(f));
+    for (const [k, lo, hi] of [['scale', .1, 6], ['dx', -3, 3], ['dy', -3, 3], ['delay', 0, 1500]]) if (l[k] != null && !(typeof l[k] === 'number' && l[k] >= lo && l[k] <= hi)) bad(`${n} 的 ${k} 要在 ${lo}～${hi}`);
+    if (l.blend != null && !['add', 'normal'].includes(l.blend)) bad(`${n} 的 blend 只能是 add 或 normal`);
+    const g = info(f), ew = l.cols * w, eh = Math.ceil(l.frames / l.cols) * h; total += statSync(f).size; px += ew * eh; hash.update(readFileSync(f));
     if (!g) bad(`${l.file} 不是 WebP／PNG`); else { if (g.w !== ew || g.h !== eh) bad(`${l.file} 是 ${g.w}×${g.h}，應該是 ${ew}×${eh}`); if (g.w > 4096 || g.h > 4096) bad(`${l.file} 超過 4096`); if (!g.alpha) bad(`${l.file} 沒有透明背景`); }
   }
+  if (px > 12e6) bad(`圖太大：合計 ${Math.round(px / 1e4)} 萬像素，不可以超過 1200 萬（每格縮小或減少幀數）`);
   if (total > 500 * 1024) warns.push(`effects/${key}：合計 ${Math.round(total / 1024)}KB，太大（建議 300KB 以內）`);
   // 設定也算進指紋：改了設定一樣要加 rev、重新給站長看
   const { rev, note, ...rest } = d, sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);

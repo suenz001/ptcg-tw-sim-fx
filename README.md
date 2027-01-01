@@ -83,6 +83,7 @@ tools/                  工具
 - `style`（都可以不寫）：`colors` 主色、亮色、深色（橫幅、背景、蓄力光也會跟著變）；`mode` shot 射出去／rush 衝上去／still 站著；`slash` 要不要爪痕；`stop` 打中定格毫秒（0～600，平常 300、重擊 460）；`shake` 震動（0～30，平常 9、重擊 15）；`builtin: false` 不要內建的打擊特效（自己的圖已經很完整時才關）。
 - 只想換顏色或手感：`layers` 不寫，只寫 `style` 就可以。
 - `layers` 最多 6 層。`at`：charge 蓄力（約 1.1 秒，通常加 `"loop": true`）／shot 飛過去（約 0.4 秒，圖要**朝右**，會跟著彈道走）／hit 打中那一刻開始。`on`：attacker、target、ground（圖的底邊貼地面）、screen（蓋滿畫面）。`scale` 1＝大約一隻寶可夢的大小；`dx`、`dy` 位移；`delay` 晚幾毫秒開始；`blend` 平常是發光疊加，要畫實心的東西（石頭、葉片、黑霧）寫 `"normal"`。
+- 招式名要跟卡面一字不差（打錯不會報錯，只會沒有作用）：上傳後到「動畫檢查」頁，選那個特效，看「試播」有沒有出現那一招。
 - 合計 300KB 以內；改了圖或設定，`rev` 都要加 1。
 
 **怎樣才好看（內建特效就是這樣畫的）**
@@ -114,7 +115,7 @@ git pull --rebase             # 自動排程也會提交，上傳前先更新
 python3 tools/pack.py <放單張 PNG 的資料夾> fx/<代號>/attack.webp --cols 5
 python3 tools/fix.py <代號>     # 兩張大圖都排好後跑：自動把受擊縮放對齊攻擊、清掉殘留底色（綠底產圖加 --key green）
 node tools/build.mjs          # 檢查全部資料並產生 index.json；有錯就不會寫
-git add fx/<代號> index.json && git commit -m "更新 <代號> rev N" && git push
+git add fx/<代號> effects/<代號> index.json && git commit -m "更新 <代號> rev N" && git push
 ```
 
 GitHub Pages 大約 1～2 分鐘後更新。站長在 `https://www.ptcg-tw-sim.com/admin-animations` 檢查，按「通過」之後才會在對戰裡播放。
