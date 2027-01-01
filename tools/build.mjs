@@ -6,6 +6,7 @@ import { execFileSync } from 'node:child_process';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), errs = [], warns = [], items = {}, owner = new Map();
+const moveNames = (() => { try { const a = JSON.parse(readFileSync(join(ROOT, 'names.json'), 'utf8')); return a.some((x) => x.attacks?.length) ? new Set(a.flatMap((x) => (x.attacks ?? []).flatMap((m) => [m, `${x.name}|${m}`]))) : null; } catch { return null; } })();
 const names = existsSync(join(ROOT, 'names.json')) ? new Set(JSON.parse(readFileSync(join(ROOT, 'names.json'), 'utf8')).map((x) => x.name)) : null;
 const old = JSON.parse(readFileSync(join(ROOT, 'index.json'), 'utf8')).items ?? {};
 /** 每隻在圖裡的身體 px（tools/size.py 量的），網站用它和官方身高算大小 */
@@ -51,7 +52,7 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
     if (n === 'attack' && !int(a.frames, 15, 20)) warns.push(`${key}：attack 是 ${a.frames} 幀（建議 15～20）`);
   }
   const sig = hash.digest('hex').slice(0, 12);   // 圖片指紋：圖一換就不同
-  const o = old[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`圖片換了但 rev 沒有加 1（目前 ${d.rev}）`);
+  const o = old[key]; if (o && d.rev < o.rev) bad(`rev 變小了（之前 ${o.rev}）`); else if (o && o.rev === d.rev && o.sig !== sig) bad(`圖片換了但 rev 沒有加 1（目前 ${d.rev}）`);
   items[key] = { ...d, body: body?.[key], sig, sizes };
 }
 // ── 特效 effects/<代號>/ ──
@@ -65,6 +66,7 @@ for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'ef
   if (!d.types?.length && !d.moves?.length) bad('沒有寫用在哪裡（types 或 moves）');
   for (const t of d.types ?? []) if (!TYPES.includes(t)) bad(`屬性「${t}」不對，只能是 ${TYPES.join('、')}`);
   for (const x of [...(d.types ?? []).map((t) => '屬性 ' + t), ...(d.moves ?? [])]) { if (used.has(x)) bad(`「${x}」已經由 ${used.get(x)} 使用`); else used.set(x, key); }
+  for (const x of d.moves ?? []) if (moveNames && !moveNames.has(x)) bad(`「${x}」跟卡面對不上（要寫「卡名|招式」，一字不差；新卡先跑 node tools/names.mjs）`);
   for (const x of d.moves ?? []) if (x.includes('|') && names && !names.has(x.split('|')[0])) bad(`「${x.split('|')[0]}」不在 names.json`);
   const s = d.style ?? {}; for (const k of Object.keys(s)) if (!['colors', 'mode', 'slash', 'stop', 'shake', 'builtin'].includes(k)) bad(`style 沒有 ${k} 這個設定`);
   if (s.colors && !(s.colors.length === 3 && s.colors.every((c) => /^#[0-9a-f]{6}$/i.test(c)))) bad('colors 要是三個 #rrggbb'); if (s.mode && !['shot', 'rush', 'still'].includes(s.mode)) bad('mode 只能是 shot、rush、still');
@@ -83,7 +85,7 @@ for (const key of existsSync(join(ROOT, 'effects')) ? readdirSync(join(ROOT, 'ef
   if (px > 12e6) bad(`圖太大：合計 ${Math.round(px / 1e4)} 萬像素，不可以超過 1200 萬（每格縮小或減少幀數）`);
   if (total > 500 * 1024) warns.push(`effects/${key}：合計 ${Math.round(total / 1024)}KB，太大（建議 300KB 以內）`);
   // 設定也算進指紋：改了設定一樣要加 rev、重新給站長看
-  const { rev, note, ...rest } = d, sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);
+  const { rev, note, ...rest } = d, sig = hash.update(JSON.stringify(rest)).digest('hex').slice(0, 12), o = oldE[key]; if (o && d.rev < o.rev) bad(`rev 變小了（之前 ${o.rev}）`); else if (o && o.rev === d.rev && o.sig !== sig) bad(`內容換了但 rev 沒有加 1（目前 ${d.rev}）`);
   effects[key] = { ...d, sig };
 }
 for (const w of warns) console.log('⚠ ' + w);
