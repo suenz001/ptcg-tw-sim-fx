@@ -1,0 +1,32 @@
+{
+  "name": "超級袋獸ex",
+  "cards": [
+    "超級袋獸ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "媽媽與寶寶同框",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 18,
+      "cols": 5,
+      "fps": 12,
+      "hit": 11
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

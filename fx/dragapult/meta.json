@@ -1,0 +1,32 @@
+{
+  "name": "多龍巴魯托ex",
+  "cards": [
+    "多龍巴魯托ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    330
+  ],
+  "facing": "right",
+  "note": "太晶形態，依官方卡圖",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 18,
+      "cols": 5,
+      "fps": 12,
+      "hit": 11
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
