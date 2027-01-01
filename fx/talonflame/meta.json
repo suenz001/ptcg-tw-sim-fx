@@ -1,0 +1,33 @@
+{
+  "name": "烈箭鷹",
+  "cards": [
+    "烈箭鷹"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "特徵：紅隼、灰翅黑尖、黃黑尾羽；手0、腳2、翅膀2、尾1、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

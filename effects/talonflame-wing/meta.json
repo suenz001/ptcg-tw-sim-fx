@@ -1,0 +1,60 @@
+{
+  "name": "火焰之翼",
+  "rev": 1,
+  "moves": [
+    "烈箭鷹|火焰之翼"
+  ],
+  "style": {
+    "colors": [
+      "#ff5a2f",
+      "#ffd6a8",
+      "#5a1400"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.3,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 22,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}

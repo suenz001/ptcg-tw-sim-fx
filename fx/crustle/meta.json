@@ -1,0 +1,33 @@
+{
+  "name": "岩殿居蟹",
+  "cards": [
+    "岩殿居蟹"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "特徵：橘寄居蟹、背層岩板、大螯、眼柄；手2(螯)、腳4、翅膀0、尾0、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

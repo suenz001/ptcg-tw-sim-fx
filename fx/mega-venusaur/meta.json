@@ -1,0 +1,33 @@
+{
+  "name": "超級妙蛙花ex",
+  "cards": [
+    "超級妙蛙花ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.4,
+  "note": "特徵：巨青蛙、背大粉花綠葉、藤蔓；手0、腳4、翅膀0、尾0、角0。綠底。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

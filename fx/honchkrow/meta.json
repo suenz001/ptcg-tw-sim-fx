@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的烏鴉頭頭",
+  "cards": [
+    "火箭隊的烏鴉頭頭"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "特徵：深藍烏鴉、帽冠、白胸羽、紅尾羽；手0、腳2、翅膀2、尾1、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
