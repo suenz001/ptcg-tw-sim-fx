@@ -22,6 +22,9 @@ for f, i in zip(fs, ims):
         for side, x, d in (('左', box[0], 1), ('右', box[2] - 1, -1)):
             e, inner = run(x), run(x + 3 * d)
             if e >= a.flat and inner < e * 1.5: bad.append(f'{n} {side}邊被切平（{e}px 直線），手、翅膀或尾巴可能被切掉了')
+area = [sum(i.getchannel('A').histogram()[41:]) for i in ims]; mid = sorted(area)[len(area) // 2]
+for f, n in zip(fs, area):   # 切圖把兩格併成一格：角色面積會突然變兩倍
+    if len(ims) >= 4 and n > mid * 1.6: bad.append(f'{os.path.basename(f)} 的角色面積是其他幀的 {n / mid:.1f} 倍，可能把兩格併成一格（畫面上有兩隻）')
 if bad: sys.exit('\n'.join(bad))
 rows = math.ceil(len(ims) / a.cols); sheet = Image.new('RGBA', (a.cols * a.cell, rows * a.cell), (0, 0, 0, 0))
 for k, i in enumerate(ims): sheet.paste(i, (k % a.cols * a.cell, k // a.cols * a.cell))

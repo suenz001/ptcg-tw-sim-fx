@@ -11,6 +11,7 @@ fx/<代號>/meta.json     這一隻的資料（手寫）
 fx/<代號>/attack.webp   攻擊動作的大圖
 fx/<代號>/hurt.webp     受擊動作的大圖
 index.json              總目錄（tools/build.mjs 產生，不要手改）
+approved.json           站長按過「通過」的動畫，網站只播這些（每小時自動產生，不要手改）
 names.json              站上卡名與官方卡圖網址（對照用，維護 AI 產生）
 tools/                  工具
 ```
@@ -45,6 +46,7 @@ tools/                  工具
 
 - 每格 384×384，由左到右、由上到下排，第一格是第 1 幀；最後一列不滿就留透明。
 - 每一幀角色要完整（手、翅膀、尾巴、頭都在），四周至少留 20px 空白；不可以混到隔壁格的殘塊，腳下不可以留白色地板。`pack.py` 會擋掉左右被切平的圖。
+- 每一幀只能有一隻角色；所有幀用同一個縮放比例、同一種畫風，`attack` 第一幀與 `hurt` 第一幀的身高要一樣，而且都朝右。
 - 同一隻的 `attack` 與 `hurt` 畫風、比例要一致，兩張大圖的第一幀和最後一幀站姿要接得起來。
 - 背景全透明的 WebP。大圖寬高都不可以超過 4096。
 - `attack` 15～20 幀、建議 400KB 以內；`hurt` 4～8 幀、建議 150KB 以內。
@@ -52,6 +54,7 @@ tools/                  工具
 ## 上傳步驟
 
 ```
+git pull --rebase             # 自動排程也會提交，上傳前先更新
 python3 tools/pack.py <放單張 PNG 的資料夾> fx/<代號>/attack.webp --cols 5
 node tools/build.mjs          # 檢查全部資料並產生 index.json；有錯就不會寫
 git add fx/<代號> index.json && git commit -m "更新 <代號> rev N" && git push
