@@ -3,7 +3,7 @@
   "cards": [
     "超級噴火龍Xex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -13,7 +13,7 @@
     360
   ],
   "facing": "right",
-  "note": "",
+  "note": "特徵：黑身淺藍腹、深藍大翅、藍色角尖、紅眼、嘴角與尾端藍色火焰。洋紅底產圖去背。",
   "actions": {
     "attack": {
       "file": "attack.webp",
