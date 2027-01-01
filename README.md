@@ -55,4 +55,4 @@ node tools/build.mjs          # 檢查全部資料並產生 index.json；有錯�
 git add fx/<代號> index.json && git commit -m "更新 <代號> rev N" && git push
 ```
 
-GitHub Pages 大約 1～2 分鐘後更新。站長在 `https://www.ptcg-tw-sim.com/admin/animations` 檢查，按「通過」之後才會在對戰裡播放。
+GitHub Pages 大約 1～2 分鐘後更新。站長在 `https://www.ptcg-tw-sim.com/admin-animations` 檢查，按「通過」之後才會在對戰裡播放。
