@@ -1,0 +1,33 @@
+{
+  "name": "瑪俐的長毛巨魔ex",
+  "cards": [
+    "瑪俐的長毛巨魔ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "特徵：黑長髮粉紅髮尾、尖耳利齒、肌肉；手2、腳2、翅膀0、尾0、角0。綠底。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "胡地",
+  "cards": [
+    "胡地"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "特徵：黃身長鬍、棕甲、雙手湯匙、長尾；手2、腳2、翅膀0、尾1、角0(耳2)。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
