@@ -19,6 +19,12 @@ for f, i in zip(fs, ims):
             for y in range(i.height):
                 r = r + 1 if al.getpixel((x, y)) > 40 else 0; best = max(best, r)
             return best
+        def top(y):
+            r = best = 0
+            for x in range(i.width):
+                r = r + 1 if al.getpixel((x, y)) > 40 else 0; best = max(best, r)
+            return best
+        if top(box[1]) >= a.flat and top(box[1] + 3) < top(box[1]) * 1.5: bad.append(f'{n} 上方被切平（{top(box[1])}px 直線），頭或翅膀可能被切掉了')
         for side, x, d in (('左', box[0], 1), ('右', box[2] - 1, -1)):
             e, inner = run(x), run(x + 3 * d)
             if e >= a.flat and inner < e * 1.5: bad.append(f'{n} {side}邊被切平（{e}px 直線），手、翅膀或尾巴可能被切掉了')
