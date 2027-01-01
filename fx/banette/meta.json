@@ -1,0 +1,32 @@
+{
+  "name": "詛咒娃娃",
+  "cards": [
+    "詛咒娃娃"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：深灰布偶、拉鍊嘴、黃刷尾、紅眼；手2、腳2、翅膀0、尾1、角1(頭頂尖)。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

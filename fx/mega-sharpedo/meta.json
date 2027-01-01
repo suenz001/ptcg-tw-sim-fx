@@ -1,0 +1,32 @@
+{
+  "name": "超級巨牙鯊ex",
+  "cards": [
+    "超級巨牙鯊ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "note": "特徵：魚雷鯊深藍背白腹、黃星紋、大顎利齒、鋸鼻；手0、腳0、翅膀0(背鰭1胸鰭2)、尾1、角0。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
