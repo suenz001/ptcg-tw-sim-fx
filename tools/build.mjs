@@ -9,8 +9,8 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), errs = [], war
 const names = existsSync(join(ROOT, 'names.json')) ? new Set(JSON.parse(readFileSync(join(ROOT, 'names.json'), 'utf8')).map((x) => x.name)) : null;
 const old = JSON.parse(readFileSync(join(ROOT, 'index.json'), 'utf8')).items ?? {};
 /** 每隻在圖裡的身體 px（tools/size.py 量的），網站用它和官方身高算大小 */
-let body = null; for (const py of ['python3', 'python']) { try { body = JSON.parse(execFileSync(py, [join(ROOT, 'tools/size.py'), '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] })); break; } catch { /* 換下一個 */ } }
-if (!body) errs.push('量不到身體大小：要有 python3 和 Pillow');
+let body = null, why = ''; for (const py of ['python3', 'python']) { try { body = JSON.parse(execFileSync(py, [join(ROOT, 'tools/size.py'), '--json'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })); break; } catch (e) { why = String(e.stderr || '').trim().split('\n').pop() || why || e.message; } }
+if (!body) errs.push('量不到身體大小（要有 python3 和 Pillow）：' + why);
 const int = (v, lo, hi) => Number.isInteger(v) && v >= lo && v <= hi;
 /** WebP／PNG 的寬高與有沒有透明 */
 function info(f) {
@@ -32,12 +32,12 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
   if (!Array.isArray(d.cards) || !d.cards.length) bad('沒有 cards');
   for (const c of d.cards ?? []) { if (names && !names.has(c)) bad(`「${c}」不在 names.json（卡名要一字不差）`); if (owner.has(c)) bad(`「${c}」已經對應到 ${owner.get(c)}`); else owner.set(c, key); }
   if (!int(d.rev, 1, 9999)) bad('rev 要是 1 以上的整數');
-  const [w, h] = d.cell ?? []; if (!int(w, 16, 1024) || !int(h, 16, 1024)) bad('cell 不對');
+  const [w, h] = d.cell ?? []; if (!int(w, 16, 1024) || !int(h, 16, 1024)) bad('cell 不對'); else if (w !== h) bad('cell 要是正方形');
   if (!int(d.anchor?.[0], 0, w) || !int(d.anchor?.[1], 0, h)) bad('anchor 不對');
   if (d.facing !== 'right' && d.facing !== 'left') bad('facing 要是 right 或 left');
   if (typeof d.height !== 'number' || !(d.height >= .1 && d.height <= 100)) bad('沒有 height（官方身高，公尺；到 https://zukan.pokemon.co.jp 查）');
   if (d.measure != null && d.measure !== 'length') bad('measure 只能是 length，或不寫');
-  if (body && !int(body[key], 8, 1024)) bad('量不到身體大小');
+  if (body && !int(body[key], 8, 1024)) bad('量不到身體大小'); else if (body && body[key] < h * 0.425) bad(`身體只有 ${body[key]}px，畫太小（至少 ${Math.ceil(h * 0.425)}px），放大會糊、身高比例也會不準`);
   for (const need of ['attack', 'hurt']) if (!d.actions?.[need]) bad('沒有 ' + need);
   const sizes = {}, hash = createHash('sha256');
   for (const [n, a] of Object.entries(d.actions ?? {})) {
