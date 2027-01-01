@@ -56,6 +56,7 @@ tools/                  工具
 ```
 git pull --rebase             # 自動排程也會提交，上傳前先更新
 python3 tools/pack.py <放單張 PNG 的資料夾> fx/<代號>/attack.webp --cols 5
+python3 tools/fix.py <代號>     # 兩張大圖都排好後跑：自動把受擊縮放對齊攻擊、清掉殘留底色（綠底產圖加 --key green）
 node tools/build.mjs          # 檢查全部資料並產生 index.json；有錯就不會寫
 git add fx/<代號> index.json && git commit -m "更新 <代號> rev N" && git push
 ```
