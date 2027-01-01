@@ -1,6 +1,6 @@
 name: 更新通過清單
 on:
-  schedule: [{ cron: '23 * * * *' }]
+  schedule: [{ cron: '11 * * * *' }]
   workflow_dispatch:
   push: { branches: [main], paths: ['index.json', 'tools/approved.mjs', '.github/workflows/approved.yml'] }
 permissions: { contents: write, pages: write }
