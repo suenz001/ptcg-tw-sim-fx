@@ -1,0 +1,48 @@
+{
+  "name": "格鬥拳打",
+  "rev": 1,
+  "moves": [
+    "超級路卡利歐Zex|舞力拳",
+    "超級路卡利歐ex|超級勇氣",
+    "超級長耳兔ex|跳躍扣殺"
+  ],
+  "style": {
+    "colors": [
+      "#ff8a3d",
+      "#ffe0b8",
+      "#5a2a00"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 22,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}

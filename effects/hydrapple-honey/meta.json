@@ -1,6 +1,6 @@
 {
   "name": "蜜糖風暴",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "蜜集大蛇ex|蜜糖風暴"
   ],
@@ -17,20 +17,6 @@
   },
   "layers": [
     {
-      "file": "charge.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 16,
-      "at": "charge",
-      "on": "attacker",
-      "scale": 1.3,
-      "loop": true
-    },
-    {
       "file": "shot.webp",
       "cell": [
         160,
@@ -41,7 +27,8 @@
       "fps": 22,
       "at": "shot",
       "on": "target",
-      "scale": 1.1
+      "scale": 1.1,
+      "blend": "normal"
     },
     {
       "file": "hit.webp",
@@ -54,7 +41,8 @@
       "fps": 22,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.9,
+      "blend": "normal"
     }
   ]
 }

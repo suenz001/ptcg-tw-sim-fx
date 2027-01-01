@@ -1,0 +1,49 @@
+{
+  "name": "超能力念力",
+  "rev": 1,
+  "moves": [
+    "胡地|精神強念",
+    "胡地|奇異駭入",
+    "胡地|手之力量",
+    "呆呆王|耀閃挑戰"
+  ],
+  "style": {
+    "colors": [
+      "#ff6fd8",
+      "#ffd6f4",
+      "#4a0e38"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 22,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}

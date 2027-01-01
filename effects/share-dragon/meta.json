@@ -1,0 +1,48 @@
+{
+  "name": "龍屬性衝擊",
+  "rev": 1,
+  "moves": [
+    "竹蘭的烈咬陸鯊ex|龍之爆發",
+    "竹蘭的烈咬陸鯊ex|螺旋俯衝",
+    "多龍巴魯托ex|噴射頭擊"
+  ],
+  "style": {
+    "colors": [
+      "#18c95e",
+      "#ffd94d",
+      "#063d1e"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 22,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.9
+    }
+  ]
+}
