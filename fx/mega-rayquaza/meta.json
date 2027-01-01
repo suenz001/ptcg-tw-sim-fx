@@ -1,0 +1,32 @@
+{
+  "name": "超級烈空坐ex",
+  "cards": [
+    "超級烈空坐ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "note": "特徵：綠長蛇龍、黃黑紋、紅鰭、金色緞帶、三角鰭。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "厄鬼椪 碧草面具ex",
+  "cards": [
+    "厄鬼椪 碧草面具ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：青色尖面具白星、黑角、綠芽、橘棕下臉鋸齒嘴、綠葉斗篷。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "啪咚猴",
+  "cards": [
+    "啪咚猴"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：綠猴、葉莫西干、棕手腳、雙鼓棒。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

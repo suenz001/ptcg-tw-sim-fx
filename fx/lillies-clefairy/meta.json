@@ -1,0 +1,32 @@
+{
+  "name": "莉莉艾的皮皮ex",
+  "cards": [
+    "莉莉艾的皮皮ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "note": "特徵：粉紅圓身、捲髮、棕耳尖、小翅膀、捲尾。綠底去背。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
