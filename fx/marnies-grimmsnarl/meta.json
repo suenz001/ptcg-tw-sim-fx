@@ -3,7 +3,7 @@
   "cards": [
     "瑪俐的長毛巨魔ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -21,7 +21,7 @@
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 9
+      "hit": 10
     },
     "hurt": {
       "file": "hurt.webp",

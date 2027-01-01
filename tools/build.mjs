@@ -37,6 +37,7 @@ for (const key of readdirSync(join(ROOT, 'fx')).sort()) {
   if (d.facing !== 'right' && d.facing !== 'left') bad('facing 要是 right 或 left');
   if (typeof d.height !== 'number' || !(d.height >= .1 && d.height <= 100)) bad('沒有 height（官方身高，公尺；到 https://zukan.pokemon.co.jp 查）');
   if (d.measure != null && d.measure !== 'length') bad('measure 只能是 length，或不寫');
+  if (d.top != null && !int(d.top, 1, h - 1)) bad('top 要是格子裡頭頂的 y 座標');
   if (body && !int(body[key], 8, 1024)) bad('量不到身體大小'); else if (body && body[key] < h * 0.425) bad(`身體只有 ${body[key]}px，畫太小（至少 ${Math.ceil(h * 0.425)}px），放大會糊、身高比例也會不準`);
   for (const need of ['attack', 'hurt']) if (!d.actions?.[need]) bad('沒有 ' + need);
   const sizes = {}, hash = createHash('sha256');
