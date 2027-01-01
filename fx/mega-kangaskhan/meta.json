@@ -3,7 +3,7 @@
   "cards": [
     "超級袋獸ex"
   ],
-  "rev": 1,
+  "rev": 2,
   "cell": [
     384,
     384
@@ -17,10 +17,10 @@
   "actions": {
     "attack": {
       "file": "attack.webp",
-      "frames": 18,
+      "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 11
+      "hit": 10
     },
     "hurt": {
       "file": "hurt.webp",
