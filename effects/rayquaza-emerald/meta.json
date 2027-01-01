@@ -1,0 +1,60 @@
+{
+  "name": "綠寶石風暴",
+  "rev": 2,
+  "moves": [
+    "超級烈空坐ex|綠寶石風暴"
+  ],
+  "style": {
+    "colors": [
+      "#18c95e",
+      "#c8ffd9",
+      "#063d1e"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.4,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.2
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 2.0
+    }
+  ]
+}

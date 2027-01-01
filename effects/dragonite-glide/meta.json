@@ -1,0 +1,60 @@
+{
+  "name": "龍之滑翔",
+  "rev": 2,
+  "moves": [
+    "超級快龍ex|龍之滑翔"
+  ],
+  "style": {
+    "colors": [
+      "#ffb84d",
+      "#ffe9a8",
+      "#5a3200"
+    ],
+    "mode": "rush",
+    "stop": 300,
+    "shake": 9,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "charge.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 16,
+      "at": "charge",
+      "on": "attacker",
+      "scale": 1.3,
+      "loop": true
+    },
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.2
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 22,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.8
+    }
+  ]
+}
