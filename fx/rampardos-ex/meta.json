@@ -1,0 +1,33 @@
+{
+  "name": "戰槌龍ex",
+  "cards": [
+    "戰槌龍ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；藍灰圓頂頭骨白棘一圈、紅眼、灰藍身白腹紋、肩膝白棘、長尾藍紋在左；2臂2腿1尾。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

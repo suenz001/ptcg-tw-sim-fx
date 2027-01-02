@@ -1,0 +1,33 @@
+{
+  "name": "拉帝亞斯ex",
+  "cards": [
+    "拉帝亞斯ex"
+  ],
+  "rev": 5,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；白頭紅三角額紋尖耳鰭、黃眼、紅頸紅上身白下身、紅翼臂白尖、尾鰭在左；2翼臂2小腿。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

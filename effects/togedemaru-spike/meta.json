@@ -1,0 +1,34 @@
+{
+  "name": "尖尖回轉",
+  "rev": 1,
+  "moves": [
+    "托戈德瑪爾ex|尖尖回轉"
+  ],
+  "style": {
+    "colors": [
+      "#9aa0a8",
+      "#ffd94d",
+      "#2a2d34"
+    ],
+    "mode": "rush",
+    "stop": 400,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

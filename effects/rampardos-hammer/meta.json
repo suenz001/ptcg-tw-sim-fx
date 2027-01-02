@@ -1,0 +1,34 @@
+{
+  "name": "亂暴錘",
+  "rev": 1,
+  "moves": [
+    "戰槌龍ex|亂暴錘"
+  ],
+  "style": {
+    "colors": [
+      "#3a6fd8",
+      "#cfe2ff",
+      "#12264a"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

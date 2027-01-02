@@ -1,0 +1,34 @@
+{
+  "name": "無限之刃",
+  "rev": 1,
+  "moves": [
+    "拉帝亞斯ex|無限之刃"
+  ],
+  "style": {
+    "colors": [
+      "#e02030",
+      "#ffd6da",
+      "#4a0a12"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}
