@@ -1,13 +1,13 @@
 {
   "name": "終極衝擊",
-  "rev": 2,
+  "rev": 3,
   "moves": [
     "海豚俠ex|終極衝擊"
   ],
   "style": {
     "colors": [
-      "#4aa8dd",
-      "#ffd94d",
+      "#2a9de0",
+      "#cfeeff",
       "#123a66"
     ],
     "mode": "rush",

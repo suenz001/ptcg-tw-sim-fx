@@ -1,0 +1,33 @@
+{
+  "name": "爆炸頭水牛ex",
+  "cards": [
+    "爆炸頭水牛ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0626深褐大爆炸頭、雙奶油角金環、棕身、腿4、尾左，已並排核對；hit9頭角衝右（黏連格切分）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

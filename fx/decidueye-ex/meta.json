@@ -1,0 +1,33 @@
+{
+  "name": "狙射樹梟ex",
+  "cards": [
+    "狙射樹梟ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0724綠頭巾羽、奶油臉橘喙、棕翅2、奶油腿爪2、尾羽左，已並排核對；hit9翅全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

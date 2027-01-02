@@ -1,0 +1,33 @@
+{
+  "name": "瑪力露麗ex",
+  "cards": [
+    "瑪力露麗ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0184藍圓身、白腹白泡點、長耳2粉內耳、黑鋸齒尾藍球左，已並排核對；hit9圓身撲右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
