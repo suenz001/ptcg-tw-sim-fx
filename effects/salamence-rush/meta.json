@@ -1,0 +1,34 @@
+{
+  "name": "狂龍衝擊",
+  "rev": 1,
+  "moves": [
+    "暴飛龍ex|狂龍衝擊"
+  ],
+  "style": {
+    "colors": [
+      "#c22e3e",
+      "#ffe0d0",
+      "#2a0a12"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

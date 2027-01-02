@@ -1,0 +1,33 @@
+{
+  "name": "暴飛龍ex",
+  "cards": [
+    "暴飛龍ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；青藍龍身、白灰分節腹、紅新月翼2、頭頸紅鰭、腳4尾1左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

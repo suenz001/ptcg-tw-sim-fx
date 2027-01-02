@@ -1,0 +1,34 @@
+{
+  "name": "月亮幻想",
+  "rev": 1,
+  "moves": [
+    "月亮伊布ex|月亮幻想"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#fff6c8",
+      "#241a3a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

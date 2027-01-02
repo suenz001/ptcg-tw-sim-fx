@@ -1,0 +1,33 @@
+{
+  "name": "水伊布ex",
+  "cards": [
+    "水伊布ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；淺藍身、白皺領、奶油鰭耳2、深藍頭棘+背鰭、腳4人魚尾左；卡面太晶畫一般型態。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
