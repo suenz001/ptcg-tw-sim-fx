@@ -1,0 +1,34 @@
+{
+  "name": "鐵之衝撞",
+  "rev": 1,
+  "moves": [
+    "鐵啞鈴|鐵之衝撞"
+  ],
+  "style": {
+    "colors": [
+      "#8aa8c0",
+      "#ffffff",
+      "#101c28"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

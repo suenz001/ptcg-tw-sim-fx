@@ -1,0 +1,33 @@
+{
+  "name": "裹蜜蟲",
+  "cards": [
+    "裹蜜蟲"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：1011紅糖蘋果身滴流紅糖漿紅漿底、頂開口黃綠眼2朝右、高細綠莖1尖頂、左下小棕枝綠葉2、無手腳，已並排核對；hit9蘋果身橫伸右莖左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

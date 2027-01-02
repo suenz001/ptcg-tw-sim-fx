@@ -1,0 +1,34 @@
+{
+  "name": "啄",
+  "rev": 1,
+  "moves": [
+    "火稚雞|啄"
+  ],
+  "style": {
+    "colors": [
+      "#f2b83a",
+      "#fff3b0",
+      "#381c08"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.25
+    }
+  ]
+}

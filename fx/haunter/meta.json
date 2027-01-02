@@ -1,0 +1,33 @@
+{
+  "name": "鬼斯通",
+  "cards": [
+    "鬼斯通"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0093深紫幽靈尖刺頭身、白三角眼2朝右、大 grin 白獠牙粉口、離體浮爪手2各三指、尖尾下襬、無腳，已並排核對；hit9原7格身全伸右右爪伸右（原8-12格手跨格黏連、18格空不用）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

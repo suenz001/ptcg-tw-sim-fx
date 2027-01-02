@@ -1,0 +1,34 @@
+{
+  "name": "擲泥",
+  "rev": 1,
+  "moves": [
+    "螺釘地鼠|擲泥"
+  ],
+  "style": {
+    "colors": [
+      "#8a5a34",
+      "#e8c898",
+      "#241206"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

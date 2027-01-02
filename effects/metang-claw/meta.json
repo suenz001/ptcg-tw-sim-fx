@@ -1,0 +1,35 @@
+{
+  "name": "金屬爪",
+  "rev": 1,
+  "moves": [
+    "金屬怪|金屬爪",
+    "大吾的金屬怪|金屬斬"
+  ],
+  "style": {
+    "colors": [
+      "#8aa8c0",
+      "#ffffff",
+      "#101c28"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

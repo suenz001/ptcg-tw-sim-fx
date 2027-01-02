@@ -1,0 +1,33 @@
+{
+  "name": "火稚雞",
+  "cards": [
+    "火稚雞"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0255橘圓雛雞、頭頂黃火焰冠羽3、小黃喙右、黑大眼、黃蓬胸羽、短翅2、黃細腿2三趾、左小黃尾羽，官方朝左已翻面當參考，已並排核對；hit9原8格身全伸右喙伸右冠羽左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

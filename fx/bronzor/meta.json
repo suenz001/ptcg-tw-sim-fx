@@ -1,0 +1,33 @@
+{
+  "name": "銅鏡怪",
+  "cards": [
+    "銅鏡怪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0436青藍圓銅鏡盤、緣圓鈕6、內環紋、黃橢圓眼2朝右、小圓鼻鈕、無手腳懸浮，已並排核對；hit9原8格鏡盤斜傾全伸右緣先衝。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
