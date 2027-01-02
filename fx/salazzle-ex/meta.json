@@ -1,0 +1,33 @@
+{
+  "name": "焰后蜥ex",
+  "cards": [
+    "焰后蜥ex"
+  ],
+  "rev": 5,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；深灰黑細長蜥蜴、長頸尖吻小獠牙、紫灰胸腹、粉紅火焰紋胸+腹側、臂2長爪、腿2長趾、長尾粉紅底面捲尖左、尾基鰭刺2、無翼無耳無角；hit9右爪全伸右（hit格0.9縮放、10/11格黏連以落地格替代第10格）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

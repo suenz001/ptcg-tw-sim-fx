@@ -1,0 +1,34 @@
+{
+  "name": "大地灼燒",
+  "rev": 2,
+  "moves": [
+    "熔岩蝸牛ex|大地灼燒"
+  ],
+  "style": {
+    "colors": [
+      "#ff5a1e",
+      "#fff3b0",
+      "#2e1408"
+    ],
+    "mode": "still",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

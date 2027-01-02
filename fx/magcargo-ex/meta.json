@@ -1,0 +1,33 @@
+{
+  "name": "熔岩蝸牛ex",
+  "cards": [
+    "熔岩蝸牛ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；紅熔岩蝸牛無肢、圓吻大嘴、顎側熔岩滴、黃橢圓眼2、灰藍岩石圓殼左橘裂紋、殼頂後火焰1、冒泡熔岩底；卡面太晶畫一般型態；hit9張口頭全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

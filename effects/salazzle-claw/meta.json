@@ -1,0 +1,34 @@
+{
+  "name": "剋命銳爪",
+  "rev": 2,
+  "moves": [
+    "焰后蜥ex|剋命銳爪"
+  ],
+  "style": {
+    "colors": [
+      "#ff4f8f",
+      "#ffd0e2",
+      "#1e1428"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}
