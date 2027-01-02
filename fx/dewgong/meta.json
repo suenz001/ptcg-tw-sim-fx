@@ -1,0 +1,34 @@
+{
+  "name": "白海獅",
+  "cards": [
+    "白海獅"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "2D；官方特徵：0087白流線身、頭右額小角1、黑眼奶油吻獠牙2、前鰭2、左叉尾鰭，官方朝左已翻面當參考，已並排核對；hit9身橫伸右頭撞右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

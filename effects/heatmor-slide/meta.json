@@ -1,0 +1,34 @@
+{
+  "name": "滑燒火焰",
+  "rev": 1,
+  "moves": [
+    "熔蟻獸|滑燒火焰"
+  ],
+  "style": {
+    "colors": [
+      "#f27a2a",
+      "#ffb84a",
+      "#5a2a0a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

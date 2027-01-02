@@ -1,0 +1,33 @@
+{
+  "name": "熔蟻獸",
+  "cards": [
+    "熔蟻獸"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0631紅身黃橘火焰紋、灰棕長管喙右垂火焰舌、圓耳2、臂2斑紋前臂奶油爪、腳2、左尾火焰尖，官方全身圖當參考，已並排核對；hit9右爪全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

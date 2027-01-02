@@ -1,0 +1,33 @@
+{
+  "name": "破破舵輪",
+  "cards": [
+    "破破舵輪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.9,
+  "note": "2D；官方特徵：0781深青船舵輪1把手環、金黃羅盤環、黃單眼1、深青海藻身、錨1右下雙錨爪每格在，官方全身圖當參考，已並排核對；hit9錨全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

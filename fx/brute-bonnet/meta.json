@@ -1,0 +1,33 @@
+{
+  "name": "猛惡菇",
+  "cards": [
+    "猛惡菇"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0986大菇蓋紅頂奶油帶深綠鋸齒緣、蓋上紅錐刺、奶油臉怒眼獠牙、深綠身、盾臂2前盾紅白精靈球紋、腳2，官方全身圖當參考，已並排核對；hit9前盾全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

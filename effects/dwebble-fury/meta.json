@@ -1,0 +1,34 @@
+{
+  "name": "抓狂",
+  "rev": 1,
+  "moves": [
+    "石居蟹|抓狂"
+  ],
+  "style": {
+    "colors": [
+      "#e87a2a",
+      "#ffb84a",
+      "#5a3a1a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

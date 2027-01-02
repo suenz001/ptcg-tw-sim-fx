@@ -1,0 +1,33 @@
+{
+  "name": "炭小侍",
+  "cards": [
+    "炭小侍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0935黑圓頭紅眼、頭頂紅橘火焰羽1、黑身紅橘火焰胸紋、臂2腳2、左小火焰尾，官方全身圖當參考，已並排核對；hit9右拳全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

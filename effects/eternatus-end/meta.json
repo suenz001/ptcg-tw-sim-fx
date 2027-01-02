@@ -1,0 +1,35 @@
+{
+  "name": "世界之末",
+  "rev": 1,
+  "moves": [
+    "無極汰那|世界之末",
+    "無極汰那|汰那爆破"
+  ],
+  "style": {
+    "colors": [
+      "#e81e6a",
+      "#ff6aa8",
+      "#2a0a2e"
+    ],
+    "mode": "shot",
+    "stop": 480,
+    "shake": 18,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

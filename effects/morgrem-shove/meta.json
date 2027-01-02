@@ -1,0 +1,35 @@
+{
+  "name": "推擊",
+  "rev": 1,
+  "moves": [
+    "瑪俐的詐唬魔|推擊",
+    "瑪俐的搗蛋小妖|推擊"
+  ],
+  "style": {
+    "colors": [
+      "#e84a8a",
+      "#ffb8d8",
+      "#3a0a2a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
