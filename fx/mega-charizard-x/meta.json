@@ -3,7 +3,7 @@
   "cards": [
     "超級噴火龍Xex"
   ],
-  "rev": 12,
+  "rev": 13,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 1.7,
-  "note": "2D；站直、黑身藍腹翼、藍火、無刀光；手2腳2翼2尾1。",
+  "note": "2D；attack+hurt同一縮放比例。",
   "actions": {
     "attack": {
       "file": "attack.webp",

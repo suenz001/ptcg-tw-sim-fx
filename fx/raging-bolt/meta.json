@@ -3,7 +3,7 @@
   "cards": [
     "猛雷鼓ex"
   ],
-  "rev": 5,
+  "rev": 6,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 5.2,
-  "note": "2D；長頸直立、雲領、臉露；腳4尾1。",
+  "note": "2D；attack+hurt同一縮放比例。",
   "actions": {
     "attack": {
       "file": "attack.webp",

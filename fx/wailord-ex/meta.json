@@ -3,25 +3,25 @@
   "cards": [
     "吼鯨王ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
   ],
   "anchor": [
     192,
-    360
+    340
   ],
   "facing": "right",
   "height": 14.5,
-  "note": "藍鯨、奶油色肋紋腹、小眼、2側鰭、尾鰭；頭右尾左",
+  "note": "2D；同一比例；身長型。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",
