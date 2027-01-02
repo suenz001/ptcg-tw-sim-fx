@@ -1,0 +1,33 @@
+{
+  "name": "N的多多冰",
+  "cards": [
+    "N的多多冰"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；官方特徵：0583單白冰淇淋頭小旋尖、雪滴覆淡藍冰錐身尖底、側冰晶、無臂無腳，已並排核對（卡圖N的多多冰=0583）；hit10斜衝右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "攀瀑",
-  "rev": 2,
+  "rev": 3,
   "moves": [
     "浮潛鼬ex|攀瀑"
   ],
@@ -28,7 +28,7 @@
       "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.4
+      "scale": 1.35
     }
   ]
 }

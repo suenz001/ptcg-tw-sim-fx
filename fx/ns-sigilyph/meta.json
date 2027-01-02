@@ -1,0 +1,33 @@
+{
+  "name": "N的象徵鳥",
+  "cards": [
+    "N的象徵鳥"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0561黑圓頭單眼、雙翼黃黑紅藍條紋三叉羽、黑綠紋圓身綠鋸齒、黑三指臂2、尾流蘇3紅藍尖，已並排核對；hit9俯衝全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "N的萊希拉姆",
+  "cards": [
+    "N的萊希拉姆"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.2,
+  "note": "2D；官方特徵：0643白龍、長白頭冠鬃左飄、藍眼、白羽翼2、臂2爪、腿2、白渦輪尾左，已並排核對；hit9全身全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

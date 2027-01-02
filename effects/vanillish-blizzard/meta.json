@@ -1,0 +1,34 @@
+{
+  "name": "暴風雪",
+  "rev": 1,
+  "moves": [
+    "N的雙倍多多冰|暴風雪"
+  ],
+  "style": {
+    "colors": [
+      "#9fdcff",
+      "#ffffff",
+      "#0b3a5c"
+    ],
+    "mode": "shot",
+    "stop": 450,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

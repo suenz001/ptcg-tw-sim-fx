@@ -1,0 +1,33 @@
+{
+  "name": "N的扒手貓",
+  "cards": [
+    "N的扒手貓"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0509深紫貓、奶油吻胸腹、尖耳2粉內耳、綠眼、眼上奶油橢圓紋、長尾左捲鐮尖、腿4，已並排核對；hit9撲伸右前爪 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,6 +1,6 @@
 {
   "name": "沙塵龍捲",
-  "rev": 2,
+  "rev": 3,
   "moves": [
     "竹蘭的烈咬陸鯊ex|龍之爆發",
     "竹蘭的烈咬陸鯊ex|螺旋俯衝"
@@ -26,10 +26,10 @@
       "frames": 16,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.35
     }
   ]
 }

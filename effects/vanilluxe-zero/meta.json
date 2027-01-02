@@ -1,0 +1,34 @@
+{
+  "name": "絕對零度",
+  "rev": 1,
+  "moves": [
+    "N的多多冰|絕對零度"
+  ],
+  "style": {
+    "colors": [
+      "#7fd0ff",
+      "#eafaff",
+      "#0b3a5c"
+    ],
+    "mode": "shot",
+    "stop": 480,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "N的雙倍多多冰",
+  "cards": [
+    "N的雙倍多多冰"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 1.3,
+  "note": "2D；官方特徵：0584雙白冰淇淋頭2（左小右大）、雪雲帽藍吸管、藍冰錐身尖底、無臂無腳，已並排核對（卡圖N的雙倍多多冰=0584）；hit9全身右傾頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

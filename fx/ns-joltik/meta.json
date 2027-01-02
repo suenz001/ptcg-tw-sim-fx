@@ -1,0 +1,33 @@
+{
+  "name": "N的電電蟲",
+  "cards": [
+    "N的電電蟲"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.1,
+  "note": "2D；官方特徵：0595黃毛茸蜘蛛身尖毛、藍眼4、短腿4藍尖，已並排核對；hit9全身全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

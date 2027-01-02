@@ -1,6 +1,6 @@
 {
   "name": "激流水泵",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "厄鬼椪 水井面具ex|激流水泵"
   ],
@@ -11,7 +11,7 @@
       "#062a5a"
     ],
     "mode": "shot",
-    "stop": 420,
+    "stop": 430,
     "shake": 14,
     "builtin": false
   },
@@ -25,10 +25,10 @@
       "frames": 16,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.35
     }
   ]
 }

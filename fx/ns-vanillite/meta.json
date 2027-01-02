@@ -1,0 +1,33 @@
+{
+  "name": "N的迷你冰",
+  "cards": [
+    "N的迷你冰"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0582單白冰淇淋頭、旋渦尖頂1、大藍眼、淡藍小錐身雪團、無臂無腳，已並排核對；hit9右傾頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

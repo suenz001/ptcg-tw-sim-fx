@@ -1,0 +1,33 @@
+{
+  "name": "N的火紅不倒翁",
+  "cards": [
+    "N的火紅不倒翁"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0554紅圓不倒翁身、奶黃火焰眉2、大白眼、齒笑、腹黃橢圓斑3、小臂2、小腳2，已並排核對；hit9右傾頭撞 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

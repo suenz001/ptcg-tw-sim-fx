@@ -1,0 +1,34 @@
+{
+  "name": "勝利象徵",
+  "rev": 1,
+  "moves": [
+    "N的象徵鳥|勝利象徵"
+  ],
+  "style": {
+    "colors": [
+      "#ff5fa8",
+      "#ffd24d",
+      "#2a0b38"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
