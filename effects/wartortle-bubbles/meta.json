@@ -1,0 +1,34 @@
+{
+  "name": "泡沫光線",
+  "rev": 1,
+  "moves": [
+    "卡咪龜|泡沫光線"
+  ],
+  "style": {
+    "colors": [
+      "#6ac0ee",
+      "#bfeaff",
+      "#0a2a3a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

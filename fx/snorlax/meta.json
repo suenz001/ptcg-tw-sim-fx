@@ -1,0 +1,33 @@
+{
+  "name": "卡比獸",
+  "cards": [
+    "卡比獸"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.1,
+  "note": "2D；官方特徵：0143非ex、巨大圓深青藍熊身、大奶油橢圓腹、奶油臉尖耳2、閉眼睡臉、短臂2奶油掌小白爪、短腳2奶油腳底白趾爪，已並排核對；hit9右臂全伸右重拳。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

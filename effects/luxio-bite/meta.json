@@ -1,0 +1,34 @@
+{
+  "name": "咬緊",
+  "rev": 1,
+  "moves": [
+    "勒克貓|咬緊"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#2a2000"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

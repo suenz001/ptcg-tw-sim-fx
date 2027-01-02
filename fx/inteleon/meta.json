@@ -1,0 +1,33 @@
+{
+  "name": "千面避役",
+  "cards": [
+    "千面避役"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0818細長藍變色龍、長尖吻朝右、頭頂黃鰭冠後掃、黑藍身黃胸紋、長臂2三指、長黑腿2、左長藍捲尾1，官方朝左已翻面當參考，已並排核對；hit9手指槍臂全伸右指。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

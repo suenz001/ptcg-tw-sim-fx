@@ -1,0 +1,34 @@
+{
+  "name": "打擊",
+  "rev": 1,
+  "moves": [
+    "卡拉卡拉|打擊"
+  ],
+  "style": {
+    "colors": [
+      "#d8c8a8",
+      "#fff6e0",
+      "#2a1c08"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

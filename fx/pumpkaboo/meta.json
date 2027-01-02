@@ -1,0 +1,33 @@
+{
+  "name": "南瓜精",
+  "cards": [
+    "南瓜精"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0710普通尺寸、橘粉圓南瓜下半直紋、深棕黑髮狀上半蝙蝠 fringe、頂高捲棕莖1、黃橢圓眼2、南瓜面黃圓光斑2、小尖牙、無手腳，已並排核對；hit9南瓜身全伸右撞。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

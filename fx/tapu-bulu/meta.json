@@ -1,0 +1,33 @@
+{
+  "name": "卡璞・哞哞",
+  "cards": [
+    "卡璞・哞哞"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0787頭上巨大紅木殼盾牛頭、殼頂黑角2金尖、紅殼白鋸齒紋、下小黑身紅眼白鼻環紋、黑臂2金蹄手、身下黑莖金鈴1、無腳，已並排核對；hit9紅殼角全伸右撞。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
