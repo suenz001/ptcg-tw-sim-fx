@@ -1,0 +1,33 @@
+{
+  "name": "浩大鯨ex",
+  "cards": [
+    "浩大鯨ex"
+  ],
+  "rev": 5,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 4.5,
+  "note": "2D；白灰圓鯨身、灰甲白圓點、上顎大白角右、頭背白棘、粉眼圈、側鰭2粉尖、腿2、尾鰭粉內側左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

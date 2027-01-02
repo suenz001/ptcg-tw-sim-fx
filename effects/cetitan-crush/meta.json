@@ -1,0 +1,34 @@
+{
+  "name": "粉碎重壓",
+  "rev": 2,
+  "moves": [
+    "浩大鯨ex|粉碎重壓"
+  ],
+  "style": {
+    "colors": [
+      "#9fd4ee",
+      "#ffffff",
+      "#1c4a66"
+    ],
+    "mode": "rush",
+    "stop": 480,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

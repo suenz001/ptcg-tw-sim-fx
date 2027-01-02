@@ -1,0 +1,33 @@
+{
+  "name": "浮潛鼬ex",
+  "cards": [
+    "浮潛鼬ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；橙鼬身、奶油腹橙淚滴、尖耳、黃浮袋圍頸垂背、前臂藍鰭2、臂2腿2、雙尾奶油尖左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

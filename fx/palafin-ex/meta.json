@@ -1,0 +1,33 @@
+{
+  "name": "海豚俠ex",
+  "cards": [
+    "海豚俠ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D英雄形態；深藍身、淺藍彎頭鰭2、淺藍手套、白胸洋紅心徽、臂2、細長腿2、淺藍腳踝帶、鰭腳2、無尾。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "強力啃咬",
+  "rev": 1,
+  "moves": [
+    "流氓鱷ex|強力啃咬"
+  ],
+  "style": {
+    "colors": [
+      "#8e2f3c",
+      "#ffffff",
+      "#2a0d12"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

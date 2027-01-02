@@ -1,0 +1,33 @@
+{
+  "name": "流氓鱷ex",
+  "cards": [
+    "流氓鱷ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；酒紅鱷身、黑尖眼罩、長吻深灰帶、白牙、淺藍白腹、臂尾黑紋、臂2各3爪、腿2、尾1左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
