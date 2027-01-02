@@ -1,0 +1,34 @@
+{
+  "name": "海紋石之雨",
+  "rev": 1,
+  "moves": [
+    "拉普拉斯ex|海紋石之雨"
+  ],
+  "style": {
+    "colors": [
+      "#37d8c8",
+      "#b8fff4",
+      "#0a4a4a"
+    ],
+    "mode": "still",
+    "stop": 420,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

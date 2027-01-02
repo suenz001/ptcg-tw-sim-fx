@@ -1,0 +1,33 @@
+{
+  "name": "拉普拉斯ex",
+  "cards": [
+    "拉普拉斯ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；藍身長頸頭右、雙螺旋捲耳、奶油下顎喉紋、灰色瘤狀殼、藍鰭肢、尾在左；1頭1殼。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

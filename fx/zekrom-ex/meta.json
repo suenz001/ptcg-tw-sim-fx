@@ -1,0 +1,33 @@
+{
+  "name": "捷克羅姆ex",
+  "cards": [
+    "捷克羅姆ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.9,
+  "note": "2D；黑灰鎧甲龍頭右紅眼尖冠、2臂三爪、2粗腿、背2片黑翼刃、左大圓錐渦輪尾條紋；1頭。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "摩托蜥ex",
+  "cards": [
+    "摩托蜥ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；綠蜥蜴深綠頭盔冠掃左、尖吻右、橙頰圓、白眼、黑輪胎頸環白橢圓、2臂2腿三爪、左長分節尾白尖；1頭無翅。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

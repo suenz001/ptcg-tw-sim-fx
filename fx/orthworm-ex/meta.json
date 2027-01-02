@@ -1,0 +1,33 @@
+{
+  "name": "拖拖蚓ex",
+  "cards": [
+    "拖拖蚓ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；紅圓頂頭右雙淺藍眼寬嘴、白銀頸節藍橢圓斑、鮭紅環節身藍斑、尾尖左；無手腳翅膀1頭。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
