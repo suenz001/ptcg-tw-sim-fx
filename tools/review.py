@@ -14,6 +14,8 @@ for k in ks:
     # 自動抓：某一格比別格少一大塊（去背時主體或花瓣被丟掉）、太小、打中那格跟站姿太像
     area = [sum(q.getchannel('A').histogram()[128:]) for q, _ in f]; mid = sorted(area)[len(area) // 2]; n = m['actions']['attack']['frames']; name = lambda i: f'attack 第 {i + 1} 格' if i < n else f'hurt 第 {i - n + 1} 格'; h = m['actions']['attack']['hit'] - 1
     gone = [name(i) for i, v in enumerate(area) if v < mid * .3]; gone and (print(f'✗ {k}：{"、".join(gone)} 幾乎是空的，不可以上傳'), FAIL.append(k))
+    bx = [q.getchannel('A').point(lambda v: 255 if v > 100 else 0).getbbox() or (0, 0, 1, 1) for q, _ in f]; wh = [(b[2] - b[0], b[3] - b[1]) for b in bx]; top = max(max(z) for z in wh); big = [z for z in wh if max(z) > top * .97]   # 姿勢差很多、卻每格都剛好一樣大＝每格各自放大過，播起來會忽大忽小
+    if len(big) > len(wh) * .7 and len({round(w / h_, 1) for w, h_ in big}) >= 5: print(f'✗ {k}：每一格都被各自放大到填滿格子，播起來會忽大忽小。整隻要用同一個縮放比例'); FAIL.append(k)
     bad = [name(i) for i, v in enumerate(area) if v < mid * .62]; bad and print(f'⚠ {k}：{"、".join(bad)} 比別格少一大塊，是不是去背時弄丟了身體？')
     def hues(q):   # 各顏色佔多少；少了一塊身體，顏色比例會差很多
         h = [0] * 27
