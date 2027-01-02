@@ -1,0 +1,33 @@
+{
+  "name": "捲捲耳",
+  "cards": [
+    "捲捲耳"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0427棕小兔、長耳2（一豎奶油蓬尖一垂奶油蓬球）、下身奶油蓬毛裙、臂2腳2、左小圓奶油尾，已並排核對；hit9原7格躍起身全伸右踢腳伸右耳左流（原9格長腿跨格切平不用）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

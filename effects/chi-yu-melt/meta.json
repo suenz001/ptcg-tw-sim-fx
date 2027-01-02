@@ -1,0 +1,34 @@
+{
+  "name": "大地熔化",
+  "rev": 1,
+  "moves": [
+    "古玉魚|大地熔化"
+  ],
+  "style": {
+    "colors": [
+      "#f28a2a",
+      "#fff3b0",
+      "#38140a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "ground",
+      "scale": 1.4
+    }
+  ]
+}

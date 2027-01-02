@@ -1,0 +1,33 @@
+{
+  "name": "比克提尼",
+  "cards": [
+    "比克提尼"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0494奶油小兔妖精、V形長耳2橘頂奶油底、藍大眼、臂2橘指、腳2橘趾、背左小奶油翼尾2，已並排核對；hit9身全伸右V耳頭錘伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

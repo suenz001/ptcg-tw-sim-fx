@@ -1,0 +1,34 @@
+{
+  "name": "水槍",
+  "rev": 1,
+  "moves": [
+    "海星星|水槍"
+  ],
+  "style": {
+    "colors": [
+      "#6ab8e8",
+      "#dff4ff",
+      "#0a2438"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

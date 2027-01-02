@@ -1,0 +1,33 @@
+{
+  "name": "黑夜魔靈",
+  "cards": [
+    "黑夜魔靈"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.2,
+  "note": "2D；官方特徵：0477深灰幽靈身、灰盔頭頂黃天線鈕1、紅單眼、腹黃鋸齒線與嘴、黃鋸齒領、長臂2黃環大灰手、短腳2，已並排核對；hit9原6格身全伸右衝拳（原8-11格手臂跨格切平不用）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

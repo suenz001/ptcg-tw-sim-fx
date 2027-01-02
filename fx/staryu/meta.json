@@ -1,0 +1,34 @@
+{
+  "name": "海星星",
+  "cards": [
+    "海星星",
+    "小霞的海星星"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0120棕金五角星身星臂5、金環中心紅圓寶石核、無臉無眼，cards加小霞的海星星同形態，已並排核對；hit9星身橫伸右一角刺右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

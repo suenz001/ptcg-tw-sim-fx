@@ -1,0 +1,33 @@
+{
+  "name": "啃果蟲",
+  "cards": [
+    "啃果蟲"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.2,
+  "note": "2D；官方特徵：0840紅圓蘋果身棕底淺鋸齒帶、頭頂淺綠葉眼柄2黑眼2、左下小綠蟲尾、無手腳，已並排核對；hit9原10格蘋果身全伸右撞眼柄左流（原9/12格壓扁成盤不用）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "振翼髮",
+  "cards": [
+    "振翼髮"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0987深青藍幽靈頭身、長髮翼左流紫粉羽尖、頭頂紅粉尖刺3、黃紅怒眼、頸下紅珠串、鋸齒下襬、無手腳，官方朝左已翻面當參考，已並排核對；hit9身全伸右頭先衝髮翼左流（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

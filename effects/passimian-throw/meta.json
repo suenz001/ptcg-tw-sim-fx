@@ -1,0 +1,34 @@
+{
+  "name": "聯合投擲",
+  "rev": 1,
+  "moves": [
+    "投擲猴|聯合投擲"
+  ],
+  "style": {
+    "colors": [
+      "#7ab84a",
+      "#e8f2b0",
+      "#1a2a0a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

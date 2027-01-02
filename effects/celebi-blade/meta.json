@@ -1,0 +1,34 @@
+{
+  "name": "日光刀",
+  "rev": 1,
+  "moves": [
+    "時拉比|日光刀"
+  ],
+  "style": {
+    "colors": [
+      "#a8e05a",
+      "#fff8b0",
+      "#1a2a0a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "時拉比",
+  "cards": [
+    "時拉比"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0251淺薄荷綠小妖精、尖頭左掃藍尖、長觸角2藍尖、藍大眼、小綠身臂2腳2、背半透明翼2，官方朝左已翻面當參考，已並排核對；hit9身全伸右頭先衝翼左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

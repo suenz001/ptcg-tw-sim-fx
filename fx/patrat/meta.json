@@ -1,0 +1,33 @@
+{
+  "name": "探探鼠",
+  "cards": [
+    "探探鼠"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0504棕圓花栗鼠奶油腹嘴、紅大眼黃環黑面罩紋、白大門牙1、尖耳2、臂2腿2深腳、左長尾白蓬尖，已並排核對；hit9身全伸右咬頭伸右尾左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
