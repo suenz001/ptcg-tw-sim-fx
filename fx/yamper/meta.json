@@ -1,0 +1,33 @@
+{
+  "name": "來電汪",
+  "cards": [
+    "來電汪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0835柯基幼犬、棕背黃胸圍、白臉紋、耳2（一垂綠黃內耳）、粉舌、黃閃電尾左、腳4，已並排核對；hit9頭全伸右撞。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "寶物猛攻",
+  "rev": 1,
+  "moves": [
+    "伽勒爾 喵喵|寶物猛攻"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#4a3600"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "伽勒爾 直衝熊",
+  "cards": [
+    "伽勒爾 直衝熊"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0264-1伽勒爾形態長黑白獾、白背紋、頰白蓬毛、紅眼、長粉舌、長尾左流、腳4，已並排核對；hit9頭顎全伸右咬。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "飛撲啃咬",
+  "rev": 2,
+  "moves": [
+    "伽勒爾 泥巴魚|飛撲啃咬"
+  ],
+  "style": {
+    "colors": [
+      "#b8c4d0",
+      "#ffffff",
+      "#232a30"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.1
+    }
+  ]
+}

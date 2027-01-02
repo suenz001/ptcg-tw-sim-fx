@@ -1,0 +1,34 @@
+{
+  "name": "墜擊射",
+  "rev": 1,
+  "moves": [
+    "下石鳥|墜擊射"
+  ],
+  "style": {
+    "colors": [
+      "#8a8074",
+      "#f2e6cc",
+      "#2e2a24"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

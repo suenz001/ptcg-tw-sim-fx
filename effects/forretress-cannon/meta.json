@@ -1,0 +1,34 @@
+{
+  "name": "尖刺加農炮",
+  "rev": 1,
+  "moves": [
+    "佛烈托斯|尖刺加農炮"
+  ],
+  "style": {
+    "colors": [
+      "#d23a2e",
+      "#ffe0d8",
+      "#33100c"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

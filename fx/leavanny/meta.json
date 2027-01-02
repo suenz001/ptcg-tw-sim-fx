@@ -1,0 +1,33 @@
+{
+  "name": "保母蟲",
+  "cards": [
+    "保母蟲"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0542黃圓頭粉紅眼、黃觸角2、綠葉兜、細綠分節身、葉刃臂2（一有月牙缺口）、葉裙，已並排核對；hit9雙葉刃臂全伸右十字剪。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

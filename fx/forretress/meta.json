@@ -1,0 +1,33 @@
+{
+  "name": "佛烈托斯",
+  "cards": [
+    "佛烈托斯"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0205圓灰岩殼、橫紅帶、圓眼2、紅錐刺4（左右大上下小），已並排核對；hit9右紅刺全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
