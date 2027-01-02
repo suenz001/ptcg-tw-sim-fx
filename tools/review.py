@@ -6,13 +6,14 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); X = json.loa
 def card(name):
     try: return Image.open(io.BytesIO(urllib.request.urlopen('https://suenz001.github.io/ptcg-tw-sim-img/w450/' + N[name].split('/')[-1].replace('.png', '.webp'), timeout=20).read())).convert('RGB').resize((S * 3 - 90, int((S * 3 - 90) * 1.397)))
     except Exception as e: print('卡圖抓不到', name, e)
-rows = []
+rows = []; FAIL = []
 for k in ks:
     m = X[k]; f = []
     for a in ('attack', 'hurt'):
         d = m['actions'][a]; im = Image.open(f'{R}/fx/{k}/{d["file"]}').convert('RGBA'); f += [(im.crop((i % d['cols'] * 384, i // d['cols'] * 384, i % d['cols'] * 384 + 384, i // d['cols'] * 384 + 384)).resize((S, S)), a == 'attack' and i == d['hit'] - 1) for i in range(d['frames'])]
     # 自動抓：某一格比別格少一大塊（去背時主體或花瓣被丟掉）、太小、打中那格跟站姿太像
     area = [sum(q.getchannel('A').histogram()[128:]) for q, _ in f]; mid = sorted(area)[len(area) // 2]; n = m['actions']['attack']['frames']; name = lambda i: f'attack 第 {i + 1} 格' if i < n else f'hurt 第 {i - n + 1} 格'; h = m['actions']['attack']['hit'] - 1
+    gone = [name(i) for i, v in enumerate(area) if v < mid * .3]; gone and (print(f'✗ {k}：{"、".join(gone)} 幾乎是空的，不可以上傳'), FAIL.append(k))
     bad = [name(i) for i, v in enumerate(area) if v < mid * .62]; bad and print(f'⚠ {k}：{"、".join(bad)} 比別格少一大塊，是不是去背時弄丟了身體？')
     def hues(q):   # 各顏色佔多少；少了一塊身體，顏色比例會差很多
         h = [0] * 27
@@ -30,3 +31,4 @@ for k in ks:
 out = Image.new('RGB', (rows[0].width, sum(r.height for r in rows))); y = 0
 for r in rows: out.paste(r, (0, y)); y += r.height
 os.makedirs(f'{R}/reports', exist_ok=True); p = f'{R}/reports/{no}-動畫.jpg'; out.save(p, quality=82); print(p, out.size)
+FAIL and sys.exit(1)
