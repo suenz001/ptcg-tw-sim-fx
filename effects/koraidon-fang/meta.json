@@ -1,0 +1,34 @@
+{
+  "name": "緋紅之牙",
+  "rev": 1,
+  "moves": [
+    "故勒頓ex|緋紅之牙"
+  ],
+  "style": {
+    "colors": [
+      "#e0342a",
+      "#ffd9b0",
+      "#4a0d08"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

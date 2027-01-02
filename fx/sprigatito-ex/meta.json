@@ -1,0 +1,33 @@
+{
+  "name": "新葉喵ex",
+  "cards": [
+    "新葉喵ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；淺綠貓、深綠額葉紋+胸葉領、耳2腳4、尾1左葉尖。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

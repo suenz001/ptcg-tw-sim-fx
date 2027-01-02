@@ -1,0 +1,34 @@
+{
+  "name": "高速破壞",
+  "rev": 1,
+  "moves": [
+    "普隆隆姆ex|高速破壞"
+  ],
+  "style": {
+    "colors": [
+      "#f2c41c",
+      "#ffffff",
+      "#2a2d33"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

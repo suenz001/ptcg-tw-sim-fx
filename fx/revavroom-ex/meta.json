@@ -1,0 +1,33 @@
+{
+  "name": "普隆隆姆ex",
+  "cards": [
+    "普隆隆姆ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；深灰銀引擎身S形直立、黃黑條紋、黃眼1圓筒口紫舌、背排氣筒、手2尾左下；卡面太晶畫一般型態。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

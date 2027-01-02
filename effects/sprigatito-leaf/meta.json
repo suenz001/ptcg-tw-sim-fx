@@ -1,0 +1,34 @@
+{
+  "name": "魔法葉",
+  "rev": 1,
+  "moves": [
+    "新葉喵ex|魔法葉"
+  ],
+  "style": {
+    "colors": [
+      "#2fae4e",
+      "#d8ffd0",
+      "#0d3d1a"
+    ],
+    "mode": "shot",
+    "stop": 400,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

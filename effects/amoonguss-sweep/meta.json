@@ -1,0 +1,34 @@
+{
+  "name": "蘑菇橫掃",
+  "rev": 1,
+  "moves": [
+    "敗露球菇ex|蘑菇橫掃"
+  ],
+  "style": {
+    "colors": [
+      "#d83a34",
+      "#ffffff",
+      "#2a2a2e"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "故勒頓ex",
+  "cards": [
+    "故勒頓ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；緋紅龍、奶油胸腹、深藍紋、頭羽冠+橘觸角2、手2腳2尾1左；卡面太晶畫一般型態。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
