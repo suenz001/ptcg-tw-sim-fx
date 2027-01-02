@@ -37,14 +37,14 @@ def check():
     for k in sorted(files & set(d)):
         p = os.path.join(D, k + '.mp3'); a = load(p); kind = k.split('-')[0]; e = []; n = SR // 100
         env = np.sqrt(np.convolve(a ** 2, np.ones(n) / n, 'same')); peak = (int(env.argmax()) - start(a)) / SR * 1000
-        sp = np.abs(np.fft.rfft(a)) ** 2; fq = np.fft.rfftfreq(len(a), 1 / SR); hi = sp[fq > 6000].sum() / sp.sum(); lo = sp[fq < 150].sum() / sp.sum()
+        sp = np.abs(np.fft.rfft(a)) ** 2; fq = np.fft.rfftfreq(len(a), 1 / SR); hi = sp[fq > 6000].sum() / sp.sum(); lo = sp[fq < 200].sum() / sp.sum()
         if len(a) / SR * 1000 > LONG[kind] + 80: e.append('太長')
         if abs(loud(a) - RMS[kind]) > 3: e.append(f'音量 {loud(a):.0f} dB，應該約 {RMS[kind]:.0f}')
         if np.abs(a).max() > .99: e.append('爆音')
         if start(a) / SR > .06: e.append('開頭有空白')
         if kind == 'hit' and peak > 90: e.append(f'最大聲在第 {peak:.0f} 毫秒，打中要一開始就最大聲')
         if hi > .5: e.append('太刺耳（高音太多）')
-        if lo > .8: e.append('手機喇叭會聽不到（幾乎全是低音）')
+        if lo > .7: e.append('手機喇叭會聽不到（幾乎全是低音）')
         if os.path.getsize(p) > 30000: e.append('檔案超過 30KB')
         if not (d[k].get('source') == '程式合成' or re.match(r'CC0 https://\S+', d[k].get('source', ''))): e.append('來源要寫「程式合成」或「CC0 網址」')
         bad += bool(e); print('✗' if e else '✓', k, d[k]['name'], f'{len(a) / SR * 1000:.0f} 毫秒', '；'.join(e)); rows.append((k, a))
