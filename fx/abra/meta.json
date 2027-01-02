@@ -1,0 +1,33 @@
+{
+  "name": "凱西",
+  "cards": [
+    "凱西"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "2D；官方特徵：0063黃狐身、尖耳2、瞇眼尖吻朝右、棕肩甲2、臂2三指、腳2、粗尾左棕環尖，官方朝左已翻面當參考，已並排核對；hit9一臂全伸右掌擊（站姿用原12格）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

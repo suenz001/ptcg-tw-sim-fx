@@ -1,0 +1,34 @@
+{
+  "name": "割除利刃",
+  "rev": 1,
+  "moves": [
+    "切割洛托姆|割除利刃"
+  ],
+  "style": {
+    "colors": [
+      "#7ad24d",
+      "#eaffd8",
+      "#0a2a08"
+    ],
+    "mode": "rush",
+    "stop": 450,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

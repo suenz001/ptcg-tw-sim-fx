@@ -1,0 +1,33 @@
+{
+  "name": "凱羅斯",
+  "cards": [
+    "凱羅斯"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0127一般型非超級、棕甲蟲身、灰鋸齒大鉗角2、直條白牙大嘴、細臂2三爪、短腳2、背灰翅殼，已並排核對；hit9雙鉗全開伸右夾（原8格換至9）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

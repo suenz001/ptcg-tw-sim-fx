@@ -1,0 +1,33 @@
+{
+  "name": "凱路迪歐",
+  "cards": [
+    "凱路迪歐"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0647普通形態非覺悟非ex、奶油小馬、額前長角1、紅橙大鬃、深藍羽冠、淺藍頸巾毛、淺藍大尾左、腳4深藍蹄，官方朝左已翻面當參考，已並排核對；hit9角全伸右刺。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

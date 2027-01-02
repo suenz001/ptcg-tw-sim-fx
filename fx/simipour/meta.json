@@ -1,0 +1,33 @@
+{
+  "name": "冷水猿",
+  "cards": [
+    "冷水猿"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0516奶油瘦猴、淺藍長水流髮、耳側藍圓髮束2、藍尖胸兜、長臂2長腳2、細尾左藍雲尖，已並排核對；hit9長臂全伸右摑。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

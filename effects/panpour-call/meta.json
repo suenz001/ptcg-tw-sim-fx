@@ -1,0 +1,34 @@
+{
+  "name": "呼喚",
+  "rev": 1,
+  "moves": [
+    "冷水猴|呼喚"
+  ],
+  "style": {
+    "colors": [
+      "#7ac8ee",
+      "#c8ecff",
+      "#0a2a3a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

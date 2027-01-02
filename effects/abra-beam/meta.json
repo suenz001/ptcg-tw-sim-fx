@@ -1,0 +1,34 @@
+{
+  "name": "光束",
+  "rev": 1,
+  "moves": [
+    "凱西|光束"
+  ],
+  "style": {
+    "colors": [
+      "#c89aff",
+      "#ff9ad4",
+      "#2a0a3a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

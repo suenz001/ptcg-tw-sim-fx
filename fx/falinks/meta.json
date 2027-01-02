@@ -1,0 +1,34 @@
+{
+  "name": "列陣兵",
+  "cards": [
+    "列陣兵"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.0,
+  "note": "2D；官方特徵：0870一組6隻（隊長1+隊員5每格一致）、黃圓身黑臉帶白橢圓眼、紅尖冠、隊長大紅冠紅鼻、灰小腳，官方朝左已翻面當參考，已並排核對；hit9六隻矛線全伸右衝（原圖6x3共18格以seq補21）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "瘋狂頭",
+  "rev": 1,
+  "moves": [
+    "冰鬼護|瘋狂頭"
+  ],
+  "style": {
+    "colors": [
+      "#6ac8ee",
+      "#ffffff",
+      "#0a2a3a"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "重摑",
+  "rev": 1,
+  "moves": [
+    "冷水猿|重摑"
+  ],
+  "style": {
+    "colors": [
+      "#6ac0ee",
+      "#ffffff",
+      "#0a2a3a"
+    ],
+    "mode": "rush",
+    "stop": 450,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

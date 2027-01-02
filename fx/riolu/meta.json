@@ -1,0 +1,33 @@
+{
+  "name": "利歐路",
+  "cards": [
+    "利歐路"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.7,
+  "note": "2D；官方特徵：0447藍小狗、尖耳2、黑眼罩紅眼、黑波導垂耳2、奶油頸圈、藍身黑胸紋、臂2黑腳2、尾左，已並排核對；hit9一拳全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

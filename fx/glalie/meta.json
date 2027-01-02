@@ -1,0 +1,33 @@
+{
+  "name": "冰鬼護",
+  "cards": [
+    "冰鬼護"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0362一般型非超級、白冰球身黑菱斑、黑錐角2、藍眼黑眼窩、尖牙大嘴、無手腳，已並排核對；hit9張顎全伸右咬。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

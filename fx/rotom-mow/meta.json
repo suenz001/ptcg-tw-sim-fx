@@ -1,0 +1,33 @@
+{
+  "name": "切割洛托姆",
+  "cards": [
+    "切割洛托姆"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0479-5切割形態、橘割草機身綠邊、綠眼白牙大笑、黑輪2橘轂、頂把手桿橢圓環、左後橘集草箱、身下綠閃電尾，已並排核對；hit9機身全傾右衝。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
