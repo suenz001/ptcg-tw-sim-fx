@@ -1,0 +1,34 @@
+{
+  "name": "惡棍衝擊",
+  "rev": 3,
+  "moves": [
+    "火箭隊的袋獸ex|惡棍衝擊"
+  ],
+  "style": {
+    "colors": [
+      "#c9a877",
+      "#fff3d6",
+      "#2e1f14"
+    ],
+    "mode": "rush",
+    "stop": 480,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

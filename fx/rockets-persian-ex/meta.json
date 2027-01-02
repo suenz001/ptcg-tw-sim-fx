@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的貓老大ex",
+  "cards": [
+    "火箭隊的貓老大ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；奶油四足貓、黑耳尖、額紅寶石、紅眼、六鬚、螺旋尾在左；腳4、耳2、尾1、角0；hit9躍起雙前爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

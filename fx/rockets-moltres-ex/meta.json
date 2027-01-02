@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的火焰鳥ex",
+  "cards": [
+    "火箭隊的火焰鳥ex"
+  ],
+  "rev": 5,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.0,
+  "note": "2D；金黃身、長尖喙、雙火焰翼、長火焰尾在左、暗灰雙腳；翅膀2、腳2、尾1、角0；hit9喙與火焰翼全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

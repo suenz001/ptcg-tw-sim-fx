@@ -1,0 +1,33 @@
+{
+  "name": "烈箭鷹ex",
+  "cards": [
+    "烈箭鷹ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；紅橙頭胸、灰翅黑焰尖、灰腹紅焰紋、黑尾黃鋸齒紋、黃腳利爪、黑鉤喙；翅膀2、腳2、尾1、角0；hit9俯衝雙爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

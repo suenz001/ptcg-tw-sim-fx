@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的袋獸ex",
+  "cards": [
+    "火箭隊的袋獸ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.2,
+  "note": "2D；棕身奶油腹袋、寶寶在袋內、黑頭冠、奶油耳、紅眼、雙臂三白爪、粗尾白棘；手2、腳2、尾1、角0；hit9巨拳全伸右張口。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
