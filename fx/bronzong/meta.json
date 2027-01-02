@@ -1,0 +1,33 @@
+{
+  "name": "青銅鐘",
+  "cards": [
+    "青銅鐘"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.3,
+  "note": "2D；官方特徵：0437青綠銅鐘身、頂盤鈕、紅眼2黑瞳、暗口縫、刻紋、長扁臂2末端盤手每格在、鐘口暗底，已並排核對；hit9右臂全伸右鐘身右傾身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

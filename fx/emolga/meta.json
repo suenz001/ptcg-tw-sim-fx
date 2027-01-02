@@ -1,0 +1,33 @@
+{
+  "name": "電飛鼠",
+  "cards": [
+    "電飛鼠"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0587白臉腹、黑頭耳奶油內耳、大黑眼、黃頰囊、黃滑翔膜臂2、左黑扁長尾，官方朝左已翻面當參考，已並排核對；hit9身全伸頭爪伸右尾左流身體不變小（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

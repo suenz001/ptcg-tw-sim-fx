@@ -1,0 +1,34 @@
+{
+  "name": "寶石破壞",
+  "rev": 1,
+  "moves": [
+    "雷吉奇卡斯|寶石破壞"
+  ],
+  "style": {
+    "colors": [
+      "#c8a84a",
+      "#fff2d8",
+      "#3a2a0a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

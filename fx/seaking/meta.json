@@ -1,0 +1,33 @@
+{
+  "name": "金魚王",
+  "cards": [
+    "金魚王"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.3,
+  "note": "2D；官方特徵：0119橘金魚黑虎紋、額奶油尖角1、大眼粉唇、左白流尾鰭黑斑、白流鰭，官方朝左已翻面當參考，已並排核對；hit9身全拉直額角全伸右身體不變小（原8格換序）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

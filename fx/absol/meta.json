@@ -1,0 +1,33 @@
+{
+  "name": "阿勃梭魯",
+  "cards": [
+    "阿勃梭魯"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0359一般型非超級、白四足獸、深藍臉、頭側深藍鐮刀角1、紅眼、白胸鬃、腳4、左深藍鐮尾，已並排核對；hit9躍身全伸頭角伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

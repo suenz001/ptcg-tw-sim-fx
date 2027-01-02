@@ -1,0 +1,33 @@
+{
+  "name": "雷吉奇卡斯",
+  "cards": [
+    "雷吉奇卡斯"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.7,
+  "note": "2D；官方特徵：0486白巨像、胸眼點7紅藍灰、金肩腕黑紋、長臂2各指3、綠苔肩腳、短粗腿2，已並排核對；hit9右臂全伸右拳擊身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

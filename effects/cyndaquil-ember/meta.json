@@ -1,0 +1,34 @@
+{
+  "name": "火花",
+  "rev": 1,
+  "moves": [
+    "阿響的火球鼠|火花"
+  ],
+  "style": {
+    "colors": [
+      "#f28a1a",
+      "#fff2b8",
+      "#3a1a00"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

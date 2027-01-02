@@ -1,0 +1,34 @@
+{
+  "name": "阿響的火球鼠",
+  "cards": [
+    "阿響的火球鼠",
+    "火球鼠"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0155深青背奶油腹、長尖吻右、閉眼弧線、背左火焰1處每格在、小臂腳2，已並排核對；hit9身全伸吻伸右火焰左流身體不變小（原8格換序）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

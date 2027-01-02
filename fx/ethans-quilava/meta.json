@@ -1,0 +1,33 @@
+{
+  "name": "阿響的火岩鼠",
+  "cards": [
+    "阿響的火岩鼠"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "2D；官方特徵：0156深青背奶油腹、尖吻右、紅眼、火焰2處（頭後+下背左）每格在、臂2腳2，已並排核對；hit9身全伸頭伸右火焰左流身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
