@@ -1,0 +1,33 @@
+{
+  "name": "催眠貘",
+  "cards": [
+    "催眠貘"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0096上身黃下身深棕、長象鼻嘴朝右、瞇眼、尖耳2、臂2三指、腳2，已並排核對；hit9一臂全伸右拍擊。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

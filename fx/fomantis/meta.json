@@ -1,0 +1,33 @@
+{
+  "name": "偽螳草",
+  "cards": [
+    "偽螳草"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0753薄荷綠、層疊扇貝葉兜、粉紅眼、白粉條紋下臉身、葉刃臂2粉尖、小腳2，已並排核對；hit9雙葉刃臂全伸右交叉。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

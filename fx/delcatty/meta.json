@@ -1,0 +1,33 @@
+{
+  "name": "優雅貓",
+  "cards": [
+    "優雅貓"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；官方特徵：0301奶油貓、紫尖耳2、紫頸圈三紫球、腳4、長尾左紫花尖，已並排核對；hit9前腳全伸右踢。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

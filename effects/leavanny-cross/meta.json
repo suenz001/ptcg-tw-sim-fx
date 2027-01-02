@@ -1,6 +1,6 @@
 {
   "name": "十字剪",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "保母蟲|十字剪"
   ],
@@ -28,7 +28,7 @@
       "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35
+      "scale": 1.25
     }
   ]
 }

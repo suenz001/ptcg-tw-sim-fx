@@ -1,6 +1,6 @@
 {
   "name": "進化金勾臂",
-  "rev": 2,
+  "rev": 3,
   "moves": [
     "人造細胞卵|進化金勾臂"
   ],
@@ -11,8 +11,8 @@
       "#14401e"
     ],
     "mode": "rush",
-    "stop": 430,
-    "shake": 14,
+    "stop": 460,
+    "shake": 16,
     "builtin": false
   },
   "layers": [
@@ -27,8 +27,8 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
-      "scale": 1.15
+      "on": "ground",
+      "scale": 1.3
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "name": "電球",
+  "rev": 1,
+  "moves": [
+    "光蚪仔|電球"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#4a3600"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

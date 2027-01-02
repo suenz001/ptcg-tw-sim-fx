@@ -1,0 +1,33 @@
+{
+  "name": "光蚪仔",
+  "cards": [
+    "光蚪仔"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0938黃燈泡圓頭、下半深棕臉橘頰點、白高光、橘棕小尾鰭左下、無手腳，已並排核對；hit9燈泡頭全伸右尾鰭後飄。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

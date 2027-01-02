@@ -1,0 +1,33 @@
+{
+  "name": "傲骨燕",
+  "cards": [
+    "傲骨燕"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0276深藍燕、紅臉喉、白腹、小黃喙、翼2、叉尾左兩尖、腳2，官方朝左已翻面當參考，已並排核對；hit9俯衝全伸右翼後掠。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

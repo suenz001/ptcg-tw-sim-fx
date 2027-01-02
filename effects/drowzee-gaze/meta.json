@@ -1,0 +1,34 @@
+{
+  "name": "不祥視線",
+  "rev": 1,
+  "moves": [
+    "催眠貘|不祥視線"
+  ],
+  "style": {
+    "colors": [
+      "#b04dff",
+      "#ffe98a",
+      "#24083a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

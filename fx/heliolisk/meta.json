@@ -1,0 +1,33 @@
+{
+  "name": "光電傘蜥",
+  "cards": [
+    "光電傘蜥"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0695黃蜥、黑頭頸傘褶、橘黃腹黑紋、臂2腳2、長尾左橘黑環紋，官方朝左已翻面當參考，已並排核對；hit9頭爪全伸右張口。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

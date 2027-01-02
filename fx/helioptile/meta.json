@@ -1,0 +1,33 @@
+{
+  "name": "傘電蜥",
+  "cards": [
+    "傘電蜥"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0694黃蜥、長黑耳垂2黃尖、頭頂黑紋、藍眼、臂2腳2、長尾左黑尖，已並排核對；hit9頭全伸右張口耳垂後飄。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

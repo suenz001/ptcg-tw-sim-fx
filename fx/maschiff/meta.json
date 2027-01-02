@@ -1,0 +1,33 @@
+{
+  "name": "偶叫獒",
+  "cards": [
+    "偶叫獒"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0942紅棕幼犬、深灰黑臉罩、大下顎獠牙、頭頂黃毛簇背黃紋、尾左黃尖、腳4，官方朝左已翻面當參考，已並排核對；hit9顎張開全伸右咬（原9格跨格切平改用8格）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

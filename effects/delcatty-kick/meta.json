@@ -1,0 +1,34 @@
+{
+  "name": "喵踢",
+  "rev": 1,
+  "moves": [
+    "優雅貓|喵踢"
+  ],
+  "style": {
+    "colors": [
+      "#9a6ac8",
+      "#f2e2ff",
+      "#2a1440"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}
