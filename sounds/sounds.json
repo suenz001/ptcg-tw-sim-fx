@@ -1,4 +1,35 @@
 {
   "v": 1,
-  "sounds": {}
+  "sounds": {
+    "charge-common": {
+      "name": "蓄力",
+      "source": "程式合成",
+      "rev": 1
+    },
+    "hit-heavy": {
+      "name": "重擊",
+      "source": "程式合成",
+      "rev": 2
+    },
+    "hit-slash": {
+      "name": "利爪",
+      "source": "程式合成",
+      "rev": 2
+    },
+    "hit-fire": {
+      "name": "火焰",
+      "source": "程式合成",
+      "rev": 1
+    },
+    "hit-thunder": {
+      "name": "雷電",
+      "source": "程式合成",
+      "rev": 2
+    },
+    "hit-crystal": {
+      "name": "冰晶",
+      "source": "程式合成",
+      "rev": 2
+    }
+  }
 }
