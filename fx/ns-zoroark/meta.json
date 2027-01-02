@@ -3,7 +3,7 @@
   "cards": [
     "N的索羅亞克ex"
   ],
-  "rev": 3,
+  "rev": 5,
   "cell": [
     384,
     384
@@ -21,7 +21,7 @@
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",
