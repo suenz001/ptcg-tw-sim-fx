@@ -3,7 +3,7 @@
   "cards": [
     "超級泥偶巨人ex"
   ],
-  "rev": 5,
+  "rev": 6,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 4.0,
-  "note": "2D插畫風；小藍頭尖角、黃X帶圓扣、肩後黃球、兩邊紫火；手2、腳2。",
+  "note": "2D；小藍頭、黃X、肩球、兩邊紫火；手2腳2。",
   "actions": {
     "attack": {
       "file": "attack.webp",

@@ -3,7 +3,7 @@
   "cards": [
     "猛雷鼓ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 5.2,
-  "note": "長頸黃紫龍、雲鬃、閃電紋；腳4、尾1。",
+  "note": "2D；長頸直立、雲領、臉露；腳4尾1。",
   "actions": {
     "attack": {
       "file": "attack.webp",
