@@ -1,0 +1,33 @@
+{
+  "name": "三首惡龍",
+  "cards": [
+    "三首惡龍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；官方特徵：0635深藍黑龍頭3（主頭粉紅鬃領+雙臂頭）、黑刃翼6、粉紅條紋頸尾、無腳，官方朝左已翻面當參考，已並排核對；hit9三頭咬 foremost 全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

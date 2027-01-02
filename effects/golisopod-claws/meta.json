@@ -1,17 +1,17 @@
 {
   "name": "四爪控制",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "超級具甲武者ex|四爪控制"
   ],
   "style": {
     "colors": [
-      "#1a1d24",
-      "#cfe6ff",
-      "#0a0a12"
+      "#12a37c",
+      "#d8fff2",
+      "#063d2c"
     ],
     "mode": "rush",
-    "stop": 440,
+    "stop": 430,
     "shake": 15,
     "builtin": false
   },
@@ -28,7 +28,7 @@
       "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.45
+      "scale": 1.35
     }
   ]
 }

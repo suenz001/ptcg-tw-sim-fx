@@ -1,18 +1,18 @@
 {
   "name": "三色炮",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "三海地鼠ex|三色炮"
   ],
   "style": {
     "colors": [
-      "#ffd94d",
-      "#ffffff",
-      "#3a2a00"
+      "#1f8fe8",
+      "#c8fbff",
+      "#0a2a5a"
     ],
     "mode": "shot",
-    "stop": 420,
-    "shake": 14,
+    "stop": 430,
+    "shake": 15,
     "builtin": false
   },
   "layers": [
@@ -25,10 +25,10 @@
       "frames": 16,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.35
     }
   ]
 }

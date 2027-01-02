@@ -1,0 +1,33 @@
+{
+  "name": "一擊武道熊師",
+  "cards": [
+    "一擊武道熊師"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0892一擊型深灰黑熊、白胸毛、白頭巾長尾上飄、黃爪、手2腳2、腰黑長毛帶，官方朝左已翻面當參考，已並排核對；hit9右拳全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

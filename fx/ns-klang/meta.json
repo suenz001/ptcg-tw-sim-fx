@@ -1,0 +1,33 @@
+{
+  "name": "N的齒輪組",
+  "cards": [
+    "N的齒輪組"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0600大齒輪右青綠大球心、左上小齒輪眼1十字記號青綠鼻、齒輪共2、無臂無腳，已並排核對；hit9大齒輪 foremost 全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

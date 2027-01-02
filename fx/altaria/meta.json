@@ -1,0 +1,33 @@
+{
+  "name": "七夕青鳥",
+  "cards": [
+    "七夕青鳥"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；官方特徵：0334天藍長頸小頭、頭頂藍緞帶2、白棉花雲翼包身、藍尾羽、腳2，已並排核對；hit9頸頭全伸右雲翼後掃。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

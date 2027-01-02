@@ -1,0 +1,33 @@
+{
+  "name": "一對鼠",
+  "cards": [
+    "一對鼠"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0924白鼠2頭、圓耳4、黑豆眼、淡藍灰腳、細尾相捲，已並排核對；hit9雙鼠全伸右前鼠 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "N的齒輪怪",
+  "cards": [
+    "N的齒輪怪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0601大齒輪青綠球心、左上小齒輪眼1十字、水平尖刺環帶繞身、無臂無腳，已並排核對；hit9環帶右尖 foremost 全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

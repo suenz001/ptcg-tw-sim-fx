@@ -1,0 +1,34 @@
+{
+  "name": "雷電球",
+  "rev": 1,
+  "moves": [
+    "三合一磁怪|雷電球"
+  ],
+  "style": {
+    "colors": [
+      "#ffcf2e",
+      "#fff3b0",
+      "#5a4300"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

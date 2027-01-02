@@ -1,0 +1,33 @@
+{
+  "name": "N的齒輪兒",
+  "cards": [
+    "N的齒輪兒"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0599灰鋼齒輪2斜咬合、深灰中心盤、白環眼各1、白十字記號、青綠鼻球2、無臂無腳，已並排核對；hit9右下齒輪 foremost 全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

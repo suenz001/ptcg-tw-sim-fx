@@ -1,0 +1,33 @@
+{
+  "name": "三合一磁怪",
+  "cards": [
+    "三合一磁怪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    345
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0082淺灰鋼球3三角聚、眼3、U形磁鐵3紅藍尖、螺絲，已並排核對；hit9前球磁鐵 foremost 全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

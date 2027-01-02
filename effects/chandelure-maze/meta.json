@@ -1,17 +1,17 @@
 {
   "name": "幻影迷宮",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "超級水晶燈火靈ex|幻影迷宮"
   ],
   "style": {
     "colors": [
       "#7a3aff",
-      "#d9c8ff",
+      "#e6d9ff",
       "#1a0b38"
     ],
     "mode": "shot",
-    "stop": 420,
+    "stop": 430,
     "shake": 14,
     "builtin": false
   },
@@ -25,10 +25,10 @@
       "frames": 16,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "ground",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.4
     }
   ]
 }
