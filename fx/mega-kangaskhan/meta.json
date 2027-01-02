@@ -3,7 +3,7 @@
   "cards": [
     "超級袋獸ex"
   ],
-  "rev": 4,
+  "rev": 5,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 2.2,
-  "note": "2D；媽媽與寶寶同框",
+  "note": "2D；媽媽在後、寶寶離袋站在媽媽前，兩隻都朝右，hit第9格母子雙拳齊出；媽媽手2腳2尾1、寶寶手2腳2尾1。",
   "actions": {
     "attack": {
       "file": "attack.webp",

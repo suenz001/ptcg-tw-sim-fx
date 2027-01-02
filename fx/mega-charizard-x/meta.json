@@ -3,7 +3,7 @@
   "cards": [
     "超級噴火龍Xex"
   ],
-  "rev": 13,
+  "rev": 14,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 1.7,
-  "note": "2D；attack+hurt同一縮放比例。",
+  "note": "2D；attack+hurt同一縮放比例，去第9/10格白色刀光後整組放大1.4倍。",
   "actions": {
     "attack": {
       "file": "attack.webp",

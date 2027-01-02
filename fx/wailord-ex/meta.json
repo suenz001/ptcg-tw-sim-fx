@@ -3,7 +3,7 @@
   "cards": [
     "吼鯨王ex"
   ],
-  "rev": 4,
+  "rev": 5,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 14.5,
-  "note": "2D；同一比例；身長型。",
+  "note": "2D；受擊整組用攻擊造型與顏色重做，朝右；身長型。",
   "actions": {
     "attack": {
       "file": "attack.webp",
