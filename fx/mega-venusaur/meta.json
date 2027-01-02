@@ -3,7 +3,7 @@
   "cards": [
     "超級妙蛙花ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 2.4,
-  "note": "特徵：藍綠巨蛙、背完整大綠葉粗樹幹大粉花、額頭粉花、藤蔓完整；腳4。洋紅底。",
+  "note": "2D；特徵：藍綠巨蛙、背完整大綠葉粗樹幹大粉花、額頭粉花、藤蔓完整；腳4。洋紅底。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 9
+      "hit": 10
     },
     "hurt": {
       "file": "hurt.webp",

@@ -3,7 +3,7 @@
   "cards": [
     "超級烈空坐ex"
   ],
-  "rev": 5,
+  "rev": 6,
   "cell": [
     384,
     384
@@ -15,14 +15,14 @@
   "facing": "right",
   "height": 10.8,
   "measure": "length",
-  "note": "特徵：綠長蛇龍、黃黑紋、紅鰭、金緞帶；手2隻帶爪、腳0、翅膀0、尾1、角0。",
+  "note": "2D；特徵：綠長蛇龍、黃黑紋、紅鰭、金緞帶；手2隻帶爪、腳0、翅膀0、尾1、角0。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

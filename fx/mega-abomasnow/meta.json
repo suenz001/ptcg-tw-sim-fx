@@ -3,7 +3,7 @@
   "cards": [
     "超級暴雪王ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 2.7,
-  "note": "巨白雪怪、綠松臂、背冰柱；手2、腳2。",
+  "note": "2D；巨白雪怪、綠松臂、背冰柱；手2、腳2。",
   "actions": {
     "attack": {
       "file": "attack.webp",

@@ -1,6 +1,6 @@
 {
   "name": "拍檔爆破",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "阿響的火爆獸|拍檔爆破"
   ],
@@ -17,18 +17,32 @@
   },
   "layers": [
     {
-      "file": "hit.webp",
+      "file": "shot.webp",
       "cell": [
-        256,
-        256
+        192,
+        192
       ],
-      "frames": 16,
+      "frames": 8,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1.2
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 12,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.4
     }
   ]
 }

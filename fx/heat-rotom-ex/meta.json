@@ -3,7 +3,7 @@
   "cards": [
     "加熱洛托姆ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 0.3,
-  "note": "特徵：橘紅烤箱身、黑門咧嘴、粉紅隔熱手套臂2、腳0翅0尾0。綠底。hit9雙手套前推。",
+  "note": "2D；特徵：橘紅烤箱身、黑門咧嘴、粉紅隔熱手套臂2、腳0翅0尾0。綠底。hit9雙手套前推。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 9
+      "hit": 10
     },
     "hurt": {
       "file": "hurt.webp",

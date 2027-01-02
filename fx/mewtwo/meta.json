@@ -3,7 +3,7 @@
   "cards": [
     "火箭隊的超夢ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 2.0,
-  "note": "灰紫身、長紫尾、頸管；手2、腳2、尾1。",
+  "note": "2D；灰紫身、長紫尾、頸管；手2、腳2、尾1。",
   "actions": {
     "attack": {
       "file": "attack.webp",

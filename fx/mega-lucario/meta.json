@@ -3,7 +3,7 @@
   "cards": [
     "超級路卡利歐ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 1.3,
-  "note": "特徵：藍黑胡狼身、奶油黃胸毛、紅眼、銀色尖刺、耳部附屬物。",
+  "note": "2D；特徵：藍黑胡狼身、奶油黃胸毛、紅眼、銀色尖刺、耳部附屬物。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 11
     },
     "hurt": {
       "file": "hurt.webp",

@@ -1,6 +1,6 @@
 {
   "name": "強力閃焰",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "加熱洛托姆ex|強力閃焰"
   ],
@@ -17,18 +17,32 @@
   },
   "layers": [
     {
-      "file": "hit.webp",
+      "file": "shot.webp",
       "cell": [
-        256,
-        256
+        192,
+        192
       ],
-      "frames": 16,
+      "frames": 8,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1.25
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 12,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
       "at": "hit",
-      "on": "ground",
-      "scale": 1.3,
-      "blend": "normal"
+      "on": "target",
+      "scale": 1.35
     }
   ]
 }

@@ -3,7 +3,7 @@
   "cards": [
     "耿鬼ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 1.5,
-  "note": "紫圓幽靈、背刺、咧嘴紅眼；手2、腳2。",
+  "note": "2D；紫圓幽靈、背刺、咧嘴紅眼；手2、腳2。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 9
+      "hit": 10
     },
     "hurt": {
       "file": "hurt.webp",
