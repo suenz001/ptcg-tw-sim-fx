@@ -1,0 +1,34 @@
+{
+  "name": "烈龍復仇者",
+  "rev": 1,
+  "moves": [
+    "超級烈咬陸鯊Zex|烈龍復仇者"
+  ],
+  "style": {
+    "colors": [
+      "#e63a2e",
+      "#ffd6a8",
+      "#2a0a3a"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

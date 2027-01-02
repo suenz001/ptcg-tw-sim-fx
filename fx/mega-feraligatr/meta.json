@@ -1,0 +1,33 @@
+{
+  "name": "超級大力鱷ex",
+  "cards": [
+    "超級大力鱷ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.3,
+  "note": "2D；超級：藍身黃顎胸黑V、頭後巨紅兜帽鰭、背尾紅棘鰭、灰甲片；2臂2腿1尾。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

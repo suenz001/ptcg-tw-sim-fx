@@ -1,0 +1,34 @@
+{
+  "name": "萬花筒華爾滋",
+  "rev": 1,
+  "moves": [
+    "超級差不多娃娃ex|萬花筒華爾滋"
+  ],
+  "style": {
+    "colors": [
+      "#ff8fc7",
+      "#fff0f8",
+      "#5a2a4a"
+    ],
+    "mode": "still",
+    "stop": 320,
+    "shake": 8,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

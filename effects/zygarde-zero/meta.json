@@ -1,0 +1,48 @@
+{
+  "name": "虛無歸零",
+  "rev": 1,
+  "moves": [
+    "超級基格爾德ex|虛無歸零"
+  ],
+  "style": {
+    "colors": [
+      "#57e83a",
+      "#d8ffb0",
+      "#0a2a0a"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1.1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

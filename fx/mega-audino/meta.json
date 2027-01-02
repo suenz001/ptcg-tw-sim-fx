@@ -1,0 +1,33 @@
+{
+  "name": "超級差不多娃娃ex",
+  "cards": [
+    "超級差不多娃娃ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；超級：白長袍粉尖角、雙翼耳奶油內羽、雙捲曲觸角、粉眼、胸白毛球；2耳2臂2腳。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "超級烈咬陸鯊Zex",
+  "cards": [
+    "超級烈咬陸鯊Zex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；超級Z：深藍黑身、紅橙胸黃V、額黃星、雙紅頭棘、雙臂巨紅翼刃白棘、尾左；2臂2腿1尾。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
