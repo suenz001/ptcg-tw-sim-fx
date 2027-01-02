@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的叉字蝠ex",
+  "cards": [
+    "火箭隊的叉字蝠ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；紫圓身、翼4（上大2下小2）青藍膜、尖耳2、黃眼、白獠牙、無臂無尾。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

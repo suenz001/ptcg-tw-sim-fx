@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的尼多王ex",
+  "cards": [
+    "火箭隊的尼多王ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；紫壯身、大耳青內耳、額角1、背棘、白腹、臂2各3白爪、腿2白趾爪、粗節尾左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

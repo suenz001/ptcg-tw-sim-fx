@@ -1,0 +1,34 @@
+{
+  "name": "紅玉髓",
+  "rev": 1,
+  "moves": [
+    "火伊布ex|紅玉髓"
+  ],
+  "style": {
+    "colors": [
+      "#ff7a2f",
+      "#fff3b0",
+      "#5a1400"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

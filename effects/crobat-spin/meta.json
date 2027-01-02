@@ -1,0 +1,34 @@
+{
+  "name": "刺殺迴旋",
+  "rev": 1,
+  "moves": [
+    "火箭隊的叉字蝠ex|刺殺迴旋"
+  ],
+  "style": {
+    "colors": [
+      "#6d4aa8",
+      "#ffd94d",
+      "#160826"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "火伊布ex",
+  "cards": [
+    "火伊布ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "2D；橙狐身、奶油蓬頸毛、奶油蓬尾左、奶油額毛、長尖耳2深色內耳、藍眼、腿4。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

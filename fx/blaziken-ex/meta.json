@@ -1,0 +1,33 @@
+{
+  "name": "火焰雞ex",
+  "cards": [
+    "火焰雞ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；紅橙身、長奶油髮羽左垂、尖冠喙臉、奶油胸羽黃V、臂2灰手3爪、長腿2黃焰狀小腿、無尾無翼。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
