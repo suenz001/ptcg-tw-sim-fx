@@ -1,0 +1,34 @@
+{
+  "name": "殼捲風旋轉",
+  "rev": 3,
+  "moves": [
+    "超級呆殼獸ex|殼捲風旋轉"
+  ],
+  "style": {
+    "colors": [
+      "#ff7fa5",
+      "#ffe8f2",
+      "#5a0a2a"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

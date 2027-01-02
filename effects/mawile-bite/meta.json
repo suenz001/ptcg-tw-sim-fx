@@ -1,0 +1,34 @@
+{
+  "name": "大啃咬",
+  "rev": 1,
+  "moves": [
+    "超級大嘴娃ex|大啃咬"
+  ],
+  "style": {
+    "colors": [
+      "#2a2d34",
+      "#ffffff",
+      "#120a1a"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "超級噴火龍Yex",
+  "cards": [
+    "超級噴火龍Yex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "2D；超級Y：橙身奶油腹、頭3角、巨鋸齒翼青綠內膜、前臂小翼、尾焰；尾左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

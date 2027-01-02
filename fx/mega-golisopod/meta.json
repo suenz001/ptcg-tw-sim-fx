@@ -1,0 +1,33 @@
+{
+  "name": "超級具甲武者ex",
+  "cards": [
+    "超級具甲武者ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.3,
+  "note": "2D；超級：黑灰分節甲殼、銀白臉、雙長觸角、4臂（雙巨爪藍尖+雙小臂）、背棘甲；尾背左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
