@@ -1,6 +1,6 @@
 {
   "name": "叢林拋擲",
-  "rev": 2,
+  "rev": 3,
   "moves": [
     "超級妙蛙花ex|叢林拋擲"
   ],
@@ -19,30 +19,30 @@
     {
       "file": "shot.webp",
       "cell": [
-        160,
-        160
+        224,
+        224
       ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
+      "frames": 6,
+      "cols": 3,
+      "fps": 20,
+      "blend": "normal",
       "at": "shot",
       "on": "target",
-      "scale": 1.2,
-      "blend": "normal"
+      "scale": 1.5
     },
     {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.9,
-      "blend": "normal"
+      "scale": 1.45
     }
   ]
 }
