@@ -1,6 +1,6 @@
 {
   "name": "波動突刺",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "超級路卡利歐ex|波動突刺"
   ],
@@ -17,28 +17,15 @@
   },
   "layers": [
     {
-      "file": "charge.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 16,
-      "at": "charge",
-      "on": "attacker",
-      "scale": 1.2,
-      "loop": true
-    },
-    {
       "file": "shot.webp",
       "cell": [
-        160,
-        160
+        224,
+        224
       ],
       "frames": 8,
       "cols": 4,
-      "fps": 24,
+      "fps": 20,
+      "blend": "normal",
       "at": "shot",
       "on": "target",
       "scale": 1.1
@@ -46,15 +33,16 @@
     {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        288,
+        288
       ],
-      "frames": 16,
-      "cols": 4,
-      "fps": 22,
+      "frames": 18,
+      "cols": 6,
+      "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.4
     }
   ]
 }

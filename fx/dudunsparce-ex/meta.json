@@ -1,0 +1,34 @@
+{
+  "name": "土龍節節ex",
+  "cards": [
+    "土龍節節ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 4.5,
+  "note": "三節形態（卡圖核對）、黃身青紋、大頭青環閉眼、青下巴刺、背2小白翅、頭後3節、鑽尾",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

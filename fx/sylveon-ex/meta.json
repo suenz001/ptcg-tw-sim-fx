@@ -1,0 +1,33 @@
+{
+  "name": "仙子伊布ex",
+  "cards": [
+    "仙子伊布ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "0700 白色四足:4腿粉爪,2耳粉藍,耳+頸蝴蝶結,2緞帶觸手粉藍白尖,粉尾;hit9雙緞帶前鞭;綠底",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

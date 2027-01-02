@@ -1,0 +1,33 @@
+{
+  "name": "凱路迪歐ex",
+  "cards": [
+    "凱路迪歐ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "普通形態:單角、紅橙鬃、深藍羽冠、淺藍尾、四腳;hit9角突刺",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

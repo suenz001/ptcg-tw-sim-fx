@@ -1,0 +1,33 @@
+{
+  "name": "卡璞・鳴鳴ex",
+  "cards": [
+    "卡璞・鳴鳴ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "黑身橙黃冠、雙黃綠黑紋殼盾、橙下羽;hit9雙殼前砸",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

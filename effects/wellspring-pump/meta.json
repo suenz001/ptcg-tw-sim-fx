@@ -1,0 +1,34 @@
+{
+  "name": "激流水泵",
+  "rev": 1,
+  "moves": [
+    "厄鬼椪 水井面具ex|激流水泵"
+  ],
+  "style": {
+    "colors": [
+      "#2f9eff",
+      "#c8f2ff",
+      "#062a5a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

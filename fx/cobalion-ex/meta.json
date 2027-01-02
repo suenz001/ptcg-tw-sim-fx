@@ -1,0 +1,33 @@
+{
+  "name": "勾帕路翁ex",
+  "cards": [
+    "勾帕路翁ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.1,
+  "note": "青藍四足、雙 tan 彎角、白胸鬚、肩甲;hit9衝鋒角撞(原9/10幀對調)",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "駭浪反攻",
+  "rev": 1,
+  "moves": [
+    "吃吼霸ex|駭浪反攻"
+  ],
+  "style": {
+    "colors": [
+      "#1478d8",
+      "#d8f4ff",
+      "#042a4a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45,
+      "blend": "normal"
+    }
+  ]
+}

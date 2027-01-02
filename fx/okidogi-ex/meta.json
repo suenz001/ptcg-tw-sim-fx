@@ -1,0 +1,33 @@
+{
+  "name": "夠讚狗ex",
+  "cards": [
+    "夠讚狗ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "1014 綠肌雙足犬:2臂2腿,黑蓬鬃,粉紫毒鎖鏈繞頸拖後,獠牙;hit9右拳前擊",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

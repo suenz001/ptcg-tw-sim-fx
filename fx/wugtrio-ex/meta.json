@@ -1,0 +1,33 @@
+{
+  "name": "三海地鼠ex",
+  "cards": [
+    "三海地鼠ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "特徵：粉紅鰻頸3、灰岩座1、手0腳0翅0尾0角0。綠底。hit9三頭齊刺右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

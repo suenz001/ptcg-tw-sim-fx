@@ -1,0 +1,34 @@
+{
+  "name": "青草命令",
+  "rev": 1,
+  "moves": [
+    "君主蛇ex|青草命令"
+  ],
+  "style": {
+    "colors": [
+      "#2f9e4f",
+      "#c8ffd9",
+      "#063d1e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

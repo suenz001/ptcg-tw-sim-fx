@@ -1,0 +1,34 @@
+{
+  "name": "伏特強襲",
+  "rev": 1,
+  "moves": [
+    "倫琴貓ex|伏特強襲"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#4a3200"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

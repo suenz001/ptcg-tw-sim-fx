@@ -1,0 +1,33 @@
+{
+  "name": "太陽伊布ex",
+  "cards": [
+    "太陽伊布ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "0196 紫丁香四足:4腿,2大尖耳深紫內,額紅寶石,長尾分岔兩尖;hit9飛撲前伸;綠底",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

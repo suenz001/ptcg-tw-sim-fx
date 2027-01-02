@@ -1,0 +1,34 @@
+{
+  "name": "針蜂轟鳴",
+  "rev": 1,
+  "moves": [
+    "大針蜂ex|針蜂轟鳴"
+  ],
+  "style": {
+    "colors": [
+      "#e8b82f",
+      "#fff3b0",
+      "#3a2c00"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

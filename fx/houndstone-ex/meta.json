@@ -1,0 +1,33 @@
+{
+  "name": "墓揚犬ex",
+  "cards": [
+    "墓揚犬ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.0,
+  "note": "0972 蓬毛幽靈犬:頭頂灰墓碑,淡紫灰長毛簾,骨骼口鼻獠牙,4腿骨爪;hit9張大口前咬;重畫1次(首版黏連)",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

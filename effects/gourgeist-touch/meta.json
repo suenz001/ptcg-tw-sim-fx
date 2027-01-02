@@ -1,0 +1,34 @@
+{
+  "name": "幽靈之觸",
+  "rev": 1,
+  "moves": [
+    "南瓜怪人ex|幽靈之觸"
+  ],
+  "style": {
+    "colors": [
+      "#b85e8a",
+      "#ffd8c8",
+      "#2a0a2a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45,
+      "blend": "normal"
+    }
+  ]
+}

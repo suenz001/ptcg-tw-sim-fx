@@ -1,0 +1,33 @@
+{
+  "name": "厄鬼椪 水井面具ex",
+  "cards": [
+    "厄鬼椪 水井面具ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "特徵：橘臉星眼黑兜帽、綠葉身白星、藍水井面具、藍斗篷、黑細腿2、黑角1。洋紅底。hit9藍面具前刺。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

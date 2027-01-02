@@ -1,0 +1,33 @@
+{
+  "name": "伊布ex",
+  "cards": [
+    "伊布ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "0133 棕色四足:4腿,2長耳深尖,奶油頸毛,蓬尾奶油尖;hit9低頭勇氣衝刺飛撲",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

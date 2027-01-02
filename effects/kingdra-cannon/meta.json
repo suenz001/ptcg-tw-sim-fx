@@ -1,0 +1,34 @@
+{
+  "name": "水炮",
+  "rev": 1,
+  "moves": [
+    "刺龍王ex|水炮"
+  ],
+  "style": {
+    "colors": [
+      "#1f8aff",
+      "#d8f4ff",
+      "#042a5a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "喵喵ex",
+  "cards": [
+    "喵喵ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "0052 奶油色雙足貓:2臂2腿,黑棕耳尖2耳,額頭金幣,鬍鬚,捲尾棕尖;hit9右爪前揮",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

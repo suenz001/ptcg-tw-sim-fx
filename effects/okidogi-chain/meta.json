@@ -1,0 +1,48 @@
+{
+  "name": "瘋狂連鎖",
+  "rev": 1,
+  "moves": [
+    "夠讚狗ex|瘋狂連鎖"
+  ],
+  "style": {
+    "colors": [
+      "#c23d9e",
+      "#ffc4ec",
+      "#380a2e"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.0,
+      "blend": "normal"
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

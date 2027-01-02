@@ -1,0 +1,33 @@
+{
+  "name": "倫琴貓ex",
+  "cards": [
+    "倫琴貓ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "黑獅鬃、藍耳黃橢圓、四腳、尾黃星;hit9前爪撲擊;鬃右緣切平已修尖",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

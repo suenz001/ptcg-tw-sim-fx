@@ -1,0 +1,34 @@
+{
+  "name": "黑曜石",
+  "rev": 1,
+  "moves": [
+    "三首惡龍ex|黑曜石"
+  ],
+  "style": {
+    "colors": [
+      "#3a145e",
+      "#c9a8ff",
+      "#0d0518"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

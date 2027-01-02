@@ -1,0 +1,33 @@
+{
+  "name": "太樂巴戈斯ex",
+  "cards": [
+    "太樂巴戈斯ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "特徵：太晶形態六角結晶殼黃星、淡藍鬃毛、深藍臉、手腳小鰭。綠底。hit9殼頭衝撞右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "大吾的巨金怪ex",
+  "cards": [
+    "大吾的巨金怪ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "藍鋼圓盤身、銀X臉、紅眼、4藍腿各3灰爪、頂2刺",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

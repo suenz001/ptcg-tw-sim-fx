@@ -1,0 +1,33 @@
+{
+  "name": "哲爾尼亞斯ex",
+  "cards": [
+    "哲爾尼亞斯ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.0,
+  "note": "深藍黑鹿、4細腿、藍頸胸X紋、巨大分叉角多彩寶石尖",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

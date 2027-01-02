@@ -1,0 +1,33 @@
+{
+  "name": "奇諾栗鼠ex",
+  "cards": [
+    "奇諾栗鼠ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "特徵：灰白栗鼠、大耳2粉內耳、白圍巾毛、長白尾1、手2腳2。綠底。hit9尾巴橫掃右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

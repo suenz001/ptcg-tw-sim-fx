@@ -1,0 +1,33 @@
+{
+  "name": "大針蜂ex",
+  "cards": [
+    "大針蜂ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "黃蜂、紅眼2觸角、2白槍臂、黃黑條紋尖腹尾針、2細腿、半透明翅",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

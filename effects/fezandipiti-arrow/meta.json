@@ -1,0 +1,34 @@
+{
+  "name": "殘酷箭",
+  "rev": 1,
+  "moves": [
+    "吉雉雞ex|殘酷箭"
+  ],
+  "style": {
+    "colors": [
+      "#d83a9e",
+      "#ffd8f0",
+      "#3a0a24"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

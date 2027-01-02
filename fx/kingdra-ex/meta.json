@@ -1,0 +1,33 @@
+{
+  "name": "刺龍王ex",
+  "cards": [
+    "刺龍王ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "藍海馬、長管嘴、枝角、黃腹甲、白背鰭、捲尾無手腳;hit9嘴前衝(原8/9幀對調)",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

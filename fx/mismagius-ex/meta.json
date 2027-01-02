@@ -1,0 +1,33 @@
+{
+  "name": "夢妖魔ex",
+  "cards": [
+    "夢妖魔ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "0429 紫色漂浮女巫:尖帽寬鋸齒帽簷,胸紅寶石,斗篷裙身,無臂無腿;hit9帽簷前衝施法",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

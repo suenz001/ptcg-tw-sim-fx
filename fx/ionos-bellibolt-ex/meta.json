@@ -1,0 +1,33 @@
+{
+  "name": "奇樹的電肚蛙ex",
+  "cards": [
+    "奇樹的電肚蛙ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "特徵：青綠蛙、深灰肚球黃心、頭頂眼2、手2橘腳2橘斑。洋紅底。hit9肚球前推。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

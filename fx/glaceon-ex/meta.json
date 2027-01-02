@@ -1,0 +1,33 @@
+{
+  "name": "冰伊布ex",
+  "cards": [
+    "冰伊布ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "0471 淡青四足:4腿深青爪,背額深青菱紋,2垂耳帶菱尖,尾深青尖;hit9前撲張口吹冰",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

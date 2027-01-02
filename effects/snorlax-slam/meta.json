@@ -1,0 +1,48 @@
+{
+  "name": "翻身壓制",
+  "rev": 1,
+  "moves": [
+    "卡比獸ex|翻身壓制"
+  ],
+  "style": {
+    "colors": [
+      "#4a9aa8",
+      "#d9f4f8",
+      "#12333d"
+    ],
+    "mode": "rush",
+    "stop": 480,
+    "shake": 18,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.0,
+      "blend": "normal"
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        288,
+        288
+      ],
+      "frames": 18,
+      "cols": 6,
+      "fps": 20,
+      "at": "hit",
+      "on": "ground",
+      "scale": 1.45,
+      "blend": "normal"
+    }
+  ]
+}

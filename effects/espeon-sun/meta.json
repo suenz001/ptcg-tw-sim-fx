@@ -1,0 +1,48 @@
+{
+  "name": "陽光律動",
+  "rev": 1,
+  "moves": [
+    "太陽伊布ex|陽光律動"
+  ],
+  "style": {
+    "colors": [
+      "#ff9a3d",
+      "#ffe9a8",
+      "#4a1e5e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        160,
+        160
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "at": "shot",
+      "on": "target",
+      "scale": 1.0,
+      "blend": "normal"
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

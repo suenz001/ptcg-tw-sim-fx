@@ -1,0 +1,34 @@
+{
+  "name": "抹茶飛濺",
+  "rev": 1,
+  "moves": [
+    "來悲粗茶ex|抹茶飛濺"
+  ],
+  "style": {
+    "colors": [
+      "#8fb33a",
+      "#e8ffc8",
+      "#2a3d0e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

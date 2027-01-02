@@ -1,0 +1,33 @@
+{
+  "name": "來悲粗茶ex",
+  "cards": [
+    "來悲粗茶ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.2,
+  "note": "特徵：抹茶幽靈茶碗、茶筅竹筒在上竹絲朝下、手2腳2翅0尾0角0。洋紅底。hit9傾身潑灑。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
