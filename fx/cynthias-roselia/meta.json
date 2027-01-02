@@ -1,0 +1,34 @@
+{
+  "name": "竹蘭的毒薔薇",
+  "cards": [
+    "竹蘭的毒薔薇",
+    "毒薔薇"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0315綠頭尖刺3、淡綠臉、黃胸刺、綠葉裙尖身、細臂2、紅薔薇1藍薔薇1每格在，已並排核對；hit9雙薔薇臂全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

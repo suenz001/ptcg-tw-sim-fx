@@ -1,0 +1,33 @@
+{
+  "name": "角金魚",
+  "cards": [
+    "角金魚"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0118白金魚橘斑、額白尖角1、左白橘流尾鰭、流鰭、藍眼粉唇，已並排核對；hit9額角全伸右身拉直不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "迷你芙",
+  "cards": [
+    "迷你芙"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0928淺綠橄欖水滴身、小黑眼2波浪嘴、頭頂黃綠橄欖果1有孔、綠葉蝴蝶結領、前小葉滴、短腳2（迷你芙Smoliv非奧利紐Dolliv，卡圖核對），已並排核對；hit9身與頭果全伸右身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

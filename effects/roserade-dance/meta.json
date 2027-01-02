@@ -1,0 +1,34 @@
+{
+  "name": "綠葉舞步",
+  "rev": 1,
+  "moves": [
+    "竹蘭的羅絲雷朵|綠葉舞步"
+  ],
+  "style": {
+    "colors": [
+      "#2a9a4a",
+      "#ffd8e8",
+      "#0a2a12"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

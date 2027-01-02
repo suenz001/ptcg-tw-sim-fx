@@ -1,0 +1,33 @@
+{
+  "name": "蜻蜻蜓",
+  "cards": [
+    "蜻蜻蜓"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0193綠圓頭大眼2、紅橘頭角2、紅橘分節長腹左尾、透明翼2對橘帶、細腿6，官方朝左已翻面當參考，已並排核對；hit9頭全伸右翼後掃身體不變小。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

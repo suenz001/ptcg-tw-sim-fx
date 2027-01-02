@@ -1,0 +1,33 @@
+{
+  "name": "迷唇娃",
+  "cards": [
+    "迷唇娃"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0238粉紅身、金黃鮑伯髮頂芽簇、綠大眼2、粉圓嘟唇、奶油軀幹臂2、粉下身、腳2，已並排核對；hit9臉唇與雙臂全伸右身體不變小（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

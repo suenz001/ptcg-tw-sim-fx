@@ -1,0 +1,34 @@
+{
+  "name": "竹蘭的花岩怪",
+  "cards": [
+    "竹蘭的花岩怪",
+    "花岩怪"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0442粉紫幽靈雲身、綠光珠多顆、綠漩渦眼1鋸齒嘴、下方米色楔石基座1每格在，已並排核對；hit9雲身全伸右臉嘴 thrust 右身體不變小（綠底，重產小圖版、受擊換格避切平）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

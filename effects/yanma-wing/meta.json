@@ -1,0 +1,35 @@
+{
+  "name": "銳利羽",
+  "rev": 1,
+  "moves": [
+    "蜻蜻蜓|銳利羽",
+    "蜻蜻蜓|靜默之翼"
+  ],
+  "style": {
+    "colors": [
+      "#5ac86a",
+      "#eaf6ff",
+      "#123a1a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

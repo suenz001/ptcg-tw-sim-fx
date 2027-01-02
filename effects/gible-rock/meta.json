@@ -1,0 +1,34 @@
+{
+  "name": "岩石投擲",
+  "rev": 1,
+  "moves": [
+    "竹蘭的圓陸鯊|岩石投擲"
+  ],
+  "style": {
+    "colors": [
+      "#b87a3a",
+      "#ffe0b8",
+      "#3a2410"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

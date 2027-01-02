@@ -1,0 +1,34 @@
+{
+  "name": "激怒咒詛",
+  "rev": 1,
+  "moves": [
+    "竹蘭的花岩怪|激怒咒詛"
+  ],
+  "style": {
+    "colors": [
+      "#8a3ac8",
+      "#c8ff8a",
+      "#1a0a2a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
