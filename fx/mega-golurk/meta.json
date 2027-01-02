@@ -3,7 +3,7 @@
   "cards": [
     "超級泥偶巨人ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 4.0,
-  "note": "巨青魔像鎧甲、發光裂紋；手2、腳2。",
+  "note": "2D插畫風；小藍頭尖角、黃X帶圓扣、肩後黃球、兩邊紫火；手2、腳2。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 8
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

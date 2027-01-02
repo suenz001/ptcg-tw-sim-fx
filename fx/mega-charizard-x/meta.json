@@ -3,7 +3,7 @@
   "cards": [
     "超級噴火龍Xex"
   ],
-  "rev": 7,
+  "rev": 8,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 1.7,
-  "note": "特徵：黑身淺藍腹、深藍翅2、藍角尖2、嘴角尾端藍焰、手2、腳2、尾1。",
+  "note": "2D插畫風；黑身、淺藍腹、深藍翼、藍角尖、紅眼、嘴角尾尖藍火；手2、腳2、翼2、尾1。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

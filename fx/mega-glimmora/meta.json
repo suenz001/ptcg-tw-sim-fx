@@ -3,7 +3,7 @@
   "cards": [
     "超級晶光花ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -14,7 +14,7 @@
   ],
   "facing": "right",
   "height": 2.8,
-  "note": "水晶花、藍花瓣、黃眼；花瓣多。",
+  "note": "2D插畫風；藍紫花、水藍心、紅眼、長灰藍刺、6分開深藍花瓣、無腳。",
   "actions": {
     "attack": {
       "file": "attack.webp",
