@@ -1,14 +1,14 @@
 {
   "name": "惡棍衝擊",
-  "rev": 3,
+  "rev": 4,
   "moves": [
     "火箭隊的袋獸ex|惡棍衝擊"
   ],
   "style": {
     "colors": [
-      "#c9a877",
+      "#ffb52e",
       "#fff3d6",
-      "#2e1f14"
+      "#24143d"
     ],
     "mode": "rush",
     "stop": 480,

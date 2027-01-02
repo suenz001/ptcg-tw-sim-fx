@@ -3,7 +3,7 @@
   "cards": [
     "洛托姆ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 0.3,
-  "note": "2D；橙圓電漿身、頭頂橙尖刺1、藍眼2、藍閃電臂2、橙尖底、無腿；一般形態非電器。",
+  "note": "2D重畫；0479淡青電漿光暈包橘圓身、頭頂橘尖刺、頷下橘小圓、藍眼、淡青閃電手2、無腿；hit9右閃電手全伸右。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 8
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

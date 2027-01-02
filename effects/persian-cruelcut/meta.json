@@ -1,14 +1,14 @@
 {
   "name": "殘酷斬",
-  "rev": 3,
+  "rev": 4,
   "moves": [
     "火箭隊的貓老大ex|殘酷斬"
   ],
   "style": {
     "colors": [
-      "#e8d9a8",
+      "#e63a2e",
       "#ffffff",
-      "#3a2c14"
+      "#2a1626"
     ],
     "mode": "rush",
     "stop": 440,
@@ -28,7 +28,7 @@
       "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35
+      "scale": 1.4
     }
   ]
 }
