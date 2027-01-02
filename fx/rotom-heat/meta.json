@@ -1,0 +1,33 @@
+{
+  "name": "加熱洛托姆",
+  "cards": [
+    "加熱洛托姆"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0479-1加熱形態非ex、橘紅微波爐身尖頂、黑爐門白齒大笑、圓眼2、細臂2粉紅隔熱手套、閃電尾，已並排核對；hit9雙手套全伸右推。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

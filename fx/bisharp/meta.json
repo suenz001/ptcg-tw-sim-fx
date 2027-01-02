@@ -1,0 +1,33 @@
+{
+  "name": "劈斬司令",
+  "cards": [
+    "劈斬司令"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0625紅深灰鎧甲人形、頭盔金月牙刃冠1、黃眼、雙手銀刃爪、肘刃、紅蓬大腿甲、銀尖腳2，已並排核對；hit9右刃爪全伸右斬。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

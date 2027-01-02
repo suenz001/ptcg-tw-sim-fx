@@ -1,0 +1,33 @@
+{
+  "name": "功夫鼬",
+  "cards": [
+    "功夫鼬"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "2D；官方特徵：0619奶油黃小鼬、深紅粉長袖臂2、深紅粉腿腳2、腦後深紅粉長毛、紅眼、細尾左奶油尖，官方朝左已翻面當參考，已並排核對；hit9右掌全伸右擊（原3格背身5格太小以2/4格替）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

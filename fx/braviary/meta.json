@@ -1,0 +1,33 @@
+{
+  "name": "勇士雄鷹",
+  "cards": [
+    "勇士雄鷹"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0628一般型非洗翠、白羽頭紅冠羽、黃鉤喙朝右、深藍身、巨翼2深藍紅上羽、紅白藍條紋尾左、黃爪腳2，官方朝左已翻面當參考，已並排核對；hit9喙爪全伸右俯衝。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

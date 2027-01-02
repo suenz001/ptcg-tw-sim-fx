@@ -1,0 +1,34 @@
+{
+  "name": "居合斬",
+  "rev": 1,
+  "moves": [
+    "劈斬司令|居合斬"
+  ],
+  "style": {
+    "colors": [
+      "#c8ccd4",
+      "#ffffff",
+      "#1a1a22"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

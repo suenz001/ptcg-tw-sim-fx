@@ -1,0 +1,34 @@
+{
+  "name": "突擊",
+  "rev": 1,
+  "moves": [
+    "刺梭魚|突擊"
+  ],
+  "style": {
+    "colors": [
+      "#3a9ad2",
+      "#c8ecff",
+      "#0a2a3a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

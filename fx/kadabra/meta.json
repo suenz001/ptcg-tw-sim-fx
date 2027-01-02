@@ -1,0 +1,33 @@
+{
+  "name": "勇基拉",
+  "cards": [
+    "勇基拉"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.3,
+  "note": "2D；官方特徵：0064黃狐人形、尖耳2長尖吻朝右、棕胸甲肩甲、黃分節尾左棕環、手腳三爪、右手銀湯匙1每格都在，已並排核對；hit9湯匙臂全伸右指。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

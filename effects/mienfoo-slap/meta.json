@@ -1,0 +1,34 @@
+{
+  "name": "拍落",
+  "rev": 3,
+  "moves": [
+    "功夫鼬|拍落"
+  ],
+  "style": {
+    "colors": [
+      "#e86a2e",
+      "#ffb84d",
+      "#2a0f00"
+    ],
+    "mode": "rush",
+    "stop": 450,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "ground",
+      "scale": 1.4
+    }
+  ]
+}
