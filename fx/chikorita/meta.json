@@ -1,0 +1,33 @@
+{
+  "name": "菊草葉",
+  "cards": [
+    "菊草葉"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.9,
+  "note": "2D；官方特徵：0152淺薄荷綠小身大頭、頭上大綠葉1後掃、紅大眼、頸綠芽點、腳4、左小尾，已並排核對；hit9原8格頭全伸右衝。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

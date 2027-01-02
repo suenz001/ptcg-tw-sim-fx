@@ -1,0 +1,33 @@
+{
+  "name": "大竺葵",
+  "cards": [
+    "大竺葵"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；官方特徵：0154淺綠長頸龍、觸角2黃尖、頸基巨大粉紅花領白邊、腳4、左短尾，官方朝左已翻面當參考，已並排核對；hit9頸頭全伸右衝（橘底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

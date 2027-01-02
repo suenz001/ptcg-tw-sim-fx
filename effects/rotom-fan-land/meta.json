@@ -1,0 +1,34 @@
+{
+  "name": "突擊著地",
+  "rev": 1,
+  "moves": [
+    "旋轉洛托姆|突擊著地"
+  ],
+  "style": {
+    "colors": [
+      "#e88a3a",
+      "#ffd9a8",
+      "#3a1c08"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "ground",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "多龍梅西亞",
+  "cards": [
+    "多龍梅西亞"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0885薄荷青細身、扁尖三角頭、黃大眼、粉紅鰭冠、小臂2、左長捲尾，官方朝左已翻面當參考，已並排核對；hit9身全伸右頭衝（原8格尾跨格以7格替，橘底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

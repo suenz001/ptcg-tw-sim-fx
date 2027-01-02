@@ -1,0 +1,33 @@
+{
+  "name": "旋轉洛托姆",
+  "cards": [
+    "旋轉洛托姆"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0479-4旋轉形態橘風扇圓框奶油邊、黑扇葉、橘中心錐朝右、奶油緞帶臂2、下橘圓身笑臉眼、無腳，已並排核對；hit9風扇框全伸右斜衝（原8格緞帶跨格以7格替，綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

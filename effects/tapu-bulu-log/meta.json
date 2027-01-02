@@ -1,6 +1,6 @@
 {
   "name": "木槌",
-  "rev": 1,
+  "rev": 3,
   "moves": [
     "卡璞・哞哞|木槌"
   ],
@@ -11,8 +11,8 @@
       "#0a2008"
     ],
     "mode": "rush",
-    "stop": 480,
-    "shake": 17,
+    "stop": 430,
+    "shake": 14,
     "builtin": false
   },
   "layers": [

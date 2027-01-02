@@ -1,0 +1,35 @@
+{
+  "name": "土龍弟弟",
+  "cards": [
+    "土龍弟弟",
+    "青木的土龍弟弟"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0206黃圓蛇身、背青藍條紋、青藍下巴刺、閉眼圓環臉紋、白小翼2、左黃分節鑽尾，官方朝左已翻面當參考，已並排核對；hit9身全伸右頭撞。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

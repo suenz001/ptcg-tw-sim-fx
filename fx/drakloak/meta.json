@@ -1,0 +1,33 @@
+{
+  "name": "多龍奇",
+  "cards": [
+    "多龍奇"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0886青藍細龍、巨大深藍三角頭冠粉紅三角紋、黃眼、奶油腹粉紅V紋、臂2腿2、左長尾，官方朝左已翻面當參考，已並排核對；hit9頭冠全伸右衝（原6/7格尾跨格以5/8格替，橘底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

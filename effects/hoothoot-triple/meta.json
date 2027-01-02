@@ -1,0 +1,34 @@
+{
+  "name": "三次撞",
+  "rev": 2,
+  "moves": [
+    "咕咕|三次撞"
+  ],
+  "style": {
+    "colors": [
+      "#c8a878",
+      "#f2e2c8",
+      "#2a1c08"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

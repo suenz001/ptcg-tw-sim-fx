@@ -1,0 +1,34 @@
+{
+  "name": "日光束",
+  "rev": 1,
+  "moves": [
+    "大竺葵|日光束"
+  ],
+  "style": {
+    "colors": [
+      "#a8e85a",
+      "#fff3b0",
+      "#1a2a08"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

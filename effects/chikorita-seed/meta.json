@@ -1,0 +1,34 @@
+{
+  "name": "種子炸彈",
+  "rev": 1,
+  "moves": [
+    "菊草葉|種子炸彈"
+  ],
+  "style": {
+    "colors": [
+      "#7ac86a",
+      "#e8f2c8",
+      "#1a2a08"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}
