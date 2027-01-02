@@ -1,13 +1,13 @@
 {
   "name": "王者衝擊",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "火箭隊的尼多王ex|王者衝擊"
   ],
   "style": {
     "colors": [
-      "#8e6bb8",
-      "#f2b705",
+      "#8e4fd8",
+      "#e6d6ff",
       "#241040"
     ],
     "mode": "rush",
@@ -27,8 +27,8 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
-      "scale": 1.4
+      "on": "ground",
+      "scale": 1.45
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "name": "美錄梅塔ex",
+  "cards": [
+    "美錄梅塔ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；官方特徵：0809銀灰液金身、金六角螺帽頭單眼、深灰六角拳2、粗臂2、短腿2，已並排核對；hit9右六角拳全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

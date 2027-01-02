@@ -1,0 +1,33 @@
+{
+  "name": "米立龍ex",
+  "cards": [
+    "米立龍ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0978上弓姿勢橘身深橘斑、大橢圓白眼、尾鰭左上翹、白飯糰底、無手腳，已並排核對（官方全身圖當參考交產圖）；卡面太晶畫一般型態；hit9身體全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

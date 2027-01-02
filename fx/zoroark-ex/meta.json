@@ -1,0 +1,33 @@
+{
+  "name": "索羅亞克ex",
+  "cards": [
+    "索羅亞克ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0571一般型態（非洗翠）深灰身、深紅尖鬃左飄、尖吻右、臂2腿2紅爪、深紅尾左青珠，已並排核對；hit9右爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,14 +1,14 @@
 {
   "name": "亂暴錘",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "戰槌龍ex|亂暴錘"
   ],
   "style": {
     "colors": [
-      "#3a6fd8",
-      "#cfe2ff",
-      "#12264a"
+      "#ffb400",
+      "#fff3b0",
+      "#3a2c18"
     ],
     "mode": "rush",
     "stop": 440,
@@ -27,7 +27,7 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
+      "on": "ground",
       "scale": 1.45
     }
   ]

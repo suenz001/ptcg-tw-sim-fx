@@ -1,0 +1,33 @@
+{
+  "name": "纏紅鶴ex",
+  "cards": [
+    "纏紅鶴ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0973粉紅身、S形長頸、白臉黃眼環、喙白基黑尖右、翅2、細腿2、尾羽左，已並排核對；hit9頸喙全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

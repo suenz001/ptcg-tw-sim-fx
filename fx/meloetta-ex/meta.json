@@ -1,0 +1,33 @@
+{
+  "name": "美洛耶塔ex",
+  "cards": [
+    "美洛耶塔ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0648歌聲形態白橢圓頭、灰耳狀突2、青眼、淡綠長髮青斑左飄、黑灰裙身、臂2白腿2，已並排核對；hit9右臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

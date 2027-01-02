@@ -1,0 +1,33 @@
+{
+  "name": "莉佳的霸王花ex",
+  "cards": [
+    "莉佳的霸王花ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0045霸王花（莉佳的用原隻身高）粉紅大花5瓣白斑、橘褐花心、深藍圓身、小臂2小腳2，已並排核對；hit9大花全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

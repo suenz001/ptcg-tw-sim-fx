@@ -1,0 +1,33 @@
+{
+  "name": "紅蓮鎧騎ex",
+  "cards": [
+    "紅蓮鎧騎ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0936黑頭紅橘火焰羽、黃大肩甲2、黃鎧紅胸紋、紅前臂2、紅長腿2，已並排核對；hit9右臂炮全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

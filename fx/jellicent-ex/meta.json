@@ -1,0 +1,33 @@
+{
+  "name": "胖嘟嘟ex",
+  "cards": [
+    "胖嘟嘟ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.2,
+  "note": "2D；官方特徵：0593雄性藍色、淺藍傘蓋頭、白蓬鬍鬚緣、紅眼2、白小冠、淺藍波浪觸手裙，已並排核對；hit9傘蓋全伸右觸手左飄。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

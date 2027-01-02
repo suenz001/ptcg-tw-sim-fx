@@ -1,0 +1,33 @@
+{
+  "name": "花舞鳥ex",
+  "cards": [
+    "花舞鳥ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0741熱辣熱辣風格紅身、黑冠羽、白螺旋頰紋、喙右、紅黑翅2、紅黑尾羽左、細腿2，已並排核對；hit9右翅全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

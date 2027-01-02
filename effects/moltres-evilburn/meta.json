@@ -1,14 +1,14 @@
 {
   "name": "邪惡灼燒",
-  "rev": 3,
+  "rev": 4,
   "moves": [
     "火箭隊的火焰鳥ex|邪惡灼燒"
   ],
   "style": {
     "colors": [
-      "#ff5a2f",
-      "#fff3b0",
-      "#2a0f1e"
+      "#a81c08",
+      "#e84a12",
+      "#120708"
     ],
     "mode": "rush",
     "stop": 460,
@@ -27,8 +27,8 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
-      "scale": 1.4
+      "on": "ground",
+      "scale": 1.45
     }
   ]
 }
