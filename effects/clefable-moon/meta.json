@@ -1,0 +1,34 @@
+{
+  "name": "射攻月亮",
+  "rev": 1,
+  "moves": [
+    "超級皮可西ex|射攻月亮"
+  ],
+  "style": {
+    "colors": [
+      "#ffb7d9",
+      "#ffffff",
+      "#5e1a3a"
+    ],
+    "mode": "shot",
+    "stop": 380,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "超級捷拉奧拉ex",
+  "cards": [
+    "超級捷拉奧拉ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "0807-1超級；官方特徵已並排核對：黑貓頭黃閃電冠、黑黃長閃電緞帶2、青胸腿黑閃電紋、黑臂青掌、尾左，hit9右爪全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

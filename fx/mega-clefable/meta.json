@@ -1,0 +1,33 @@
+{
+  "name": "超級皮可西ex",
+  "cards": [
+    "超級皮可西ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "0036-1超級；官方特徵已並排核對：淡粉圓身、捲毛、粉耳黑尖、粉蝶上翼2黃下翼2、短臂黑尖2，hit9臂全伸右翼掃左",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

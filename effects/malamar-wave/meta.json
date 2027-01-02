@@ -1,0 +1,34 @@
+{
+  "name": "不祥波動",
+  "rev": 1,
+  "moves": [
+    "超級烏賊王ex|不祥波動"
+  ],
+  "style": {
+    "colors": [
+      "#6a2a9e",
+      "#ff4fd8",
+      "#16082a"
+    ],
+    "mode": "still",
+    "stop": 380,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

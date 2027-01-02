@@ -1,0 +1,33 @@
+{
+  "name": "超級摔角鷹人ex",
+  "cards": [
+    "超級摔角鷹人ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "0701-1超級；官方特徵已並排核對：黑金面具頭白眼斑、橘鹿角冠、金羽領、紅橘胸白腹、青綠斗篷翼2、橘爪金爪足，hit9俯衝身全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

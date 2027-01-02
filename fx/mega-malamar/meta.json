@@ -1,0 +1,33 @@
+{
+  "name": "超級烏賊王ex",
+  "cards": [
+    "超級烏賊王ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.9,
+  "note": "0687-1超級；官方特徵已並排核對：藍紫傘蓋頭、紫披風鰭、長尖身白菱尖、暗觸手2+綠光觸手+粉光觸手，hit9頭觸手全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

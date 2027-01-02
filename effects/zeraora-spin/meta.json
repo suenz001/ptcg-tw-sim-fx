@@ -1,0 +1,34 @@
+{
+  "name": "介秒迴轉",
+  "rev": 1,
+  "moves": [
+    "超級捷拉奧拉ex|介秒迴轉"
+  ],
+  "style": {
+    "colors": [
+      "#19c8e8",
+      "#fff6a0",
+      "#062a3a"
+    ],
+    "mode": "rush",
+    "stop": 380,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
