@@ -11,6 +11,7 @@ fx/<代號>/meta.json     這一隻的資料（手寫）
 fx/<代號>/attack.webp   攻擊動作的大圖
 fx/<代號>/hurt.webp     受擊動作的大圖
 index.json              總目錄（tools/build.mjs 產生，不要手改）
+reviewed.json           維護 AI 審過的（站長在檢查頁可以一次通過），只有維護 AI 用 tools/reviewed.mjs 更新，小秘書不要動
 approved.json           站長按過「通過」的動畫，網站只播這些（每小時自動產生，不要手改）
 names.json              站上卡名與官方卡圖網址（對照用，維護 AI 產生）
 tools/                  工具
