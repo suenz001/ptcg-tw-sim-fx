@@ -4,32 +4,38 @@
     "charge-common": {
       "name": "蓄力",
       "source": "程式合成",
-      "rev": 1
+      "rev": 1,
+      "ok": 1
     },
     "hit-heavy": {
       "name": "重擊",
       "source": "程式合成",
-      "rev": 6
+      "rev": 6,
+      "ok": 6
     },
     "hit-slash": {
       "name": "利爪",
       "source": "程式合成",
-      "rev": 2
+      "rev": 2,
+      "ok": 2
     },
     "hit-fire": {
       "name": "火焰",
       "source": "程式合成",
-      "rev": 1
+      "rev": 1,
+      "ok": 1
     },
     "hit-thunder": {
       "name": "雷電",
       "source": "程式合成",
-      "rev": 5
+      "rev": 5,
+      "ok": 5
     },
     "hit-crystal": {
       "name": "冰晶",
       "source": "程式合成",
-      "rev": 2
+      "rev": 2,
+      "ok": 2
     },
     "hit-light": {
       "name": "輕打",
@@ -91,5 +97,85 @@
       "source": "程式合成",
       "rev": 3
     }
+  },
+  "map": {
+    "use": {
+      "abomasnow-hammer": "hit-rock",
+      "amaura-wind": "hit-crystal",
+      "aurorus-aurora": "hit-crystal",
+      "avalugg-collapse": "hit-crystal",
+      "bergmite-breath": "hit-crystal",
+      "black-kyurem-frost": "hit-crystal",
+      "camerupt-meteor": "hit-explosion",
+      "cinderace-garnet": "hit-crystal",
+      "clefable-moon": "hit-star",
+      "clefairy-moon": "hit-star",
+      "cresselia-moon": "hit-star",
+      "crustle-edge": "hit-rock",
+      "cyclizar-zircon": "hit-crystal",
+      "dachsbun-shine": "hit-star",
+      "excadrill-rock": "hit-rock",
+      "feraligatr-crystal": "hit-bite",
+      "flygon-peridot": "hit-crystal",
+      "froslass-ice": "hit-crystal",
+      "galarian-stunfisk-trap": "hit-bite",
+      "gengar-voidgale": "hit-wind",
+      "glaceon-frost": "hit-crystal",
+      "glaceon-icicle": "hit-crystal",
+      "glimmora-poison": "hit-crystal",
+      "ho-oh-feather": "hit-wind",
+      "honchkrow-feather": "hit-wind",
+      "houndstone-fang": "hit-bite",
+      "hydrapple-honey": "hit-wind",
+      "hydreigon-bite": "hit-bite",
+      "hydreigon-obsidian": "hit-crystal",
+      "iron-leaves-prism": "hit-crystal",
+      "jirachi-swift": "hit-star",
+      "koraidon-fang": "hit-bite",
+      "krookodile-bite": "hit-bite",
+      "kyurem-snowburst": "hit-crystal",
+      "lapras-aquamarine": "hit-crystal",
+      "lopunny-gale": "hit-wind",
+      "luxio-bite": "hit-bite",
+      "mawile-bite": "hit-bite",
+      "mega-froslass-snow": "hit-crystal",
+      "nickit-fang": "hit-bite",
+      "orthworm-rocklock": "hit-rock",
+      "palossand-prison": "hit-rock",
+      "pecharunt-burst": "hit-explosion",
+      "pyroar-blast": "hit-explosion",
+      "rayquaza-emerald": "hit-crystal",
+      "regice-cage": "hit-crystal",
+      "regirock-rock": "hit-rock",
+      "share-bite": "hit-bite",
+      "share-crystal": "hit-crystal",
+      "share-dragon": "hit-rock",
+      "share-moon": "hit-star",
+      "slowbro-shell": "hit-wind",
+      "taillow-wing": "hit-wind",
+      "terapagos-opal": "hit-crystal",
+      "umbreon-moon": "hit-star",
+      "ursaluna-bloodmoon": "hit-star",
+      "vanillish-blizzard": "hit-crystal",
+      "vanillite-snow": "hit-crystal",
+      "vanilluxe-zero": "hit-crystal",
+      "vaporeon-aquamarine": "hit-crystal",
+      "wurmple-bite": "hit-bite",
+      "yanmega-cyclone": "hit-wind"
+    },
+    "slash": "hit-slash",
+    "kind": {
+      "Fire": "hit-fire",
+      "Lightning": "hit-thunder",
+      "Water": "hit-water",
+      "Grass": "hit-leaf",
+      "Psychic": "hit-psychic",
+      "Darkness": "hit-shadow",
+      "Metal": "hit-metal",
+      "Dragon": "hit-dragon",
+      "Fighting": "hit-heavy",
+      "Colorless": "hit-heavy"
+    },
+    "charge": "charge-common"
   }
 }

@@ -119,6 +119,8 @@ tools/                  工具
 - 打中的聲音一開始就最大聲，總長 0.3～1.2 秒；蓄力最長 0.9 秒。手機喇叭放不出很低的低音，低音要同時加 200～800Hz 的聲音。
 - 做法：先做出 wav，執行 `python3 tools/sound.py make 原始檔.wav hit-fire "火焰" "程式合成"`（自動去空白、統一音量、轉檔），再執行 `python3 tools/sound.py check`，✗ 要全部修好，看 `reports/音效.png` 確認每個形狀不一樣。
 - 上傳：`sh tools/publish.sh "說明" sounds`。
+- 哪一招用哪個聲音寫在 `sounds/sounds.json` 的 `map`：`use`（特效代號 → 聲音，最優先）→ `slash`（爪、斬類）→ `kind`（屬性）。做新特效時，屬性的聲音不合適才加一行 `use`。
+- `ok` 由維護 AI 在站長聽過後填（等於目前的 `rev` 才會在對戰播）。小秘書不要自己加；重新 make 會自動拿掉，要再聽一次。
 - 好不好聽只有站長能決定：試聽頁 https://suenz001.github.io/ptcg-tw-sim-fx/sounds/ 。沒有實際聽過，不可以回報「聽起來很好」。
 
 ## 先做哪一隻
