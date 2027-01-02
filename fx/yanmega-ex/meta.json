@@ -1,0 +1,34 @@
+{
+  "name": "遠古巨蜓ex",
+  "cards": [
+    "遠古巨蜓ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0469遠古巨蜓、綠身紅綠節胸、複眼、透明翅4紅橙尖、黑腿6、綠節尾腹紅橢圓斑往左、頭右，已並排核對；hit9撲咬右（第10格原圖空白以第11格替代）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

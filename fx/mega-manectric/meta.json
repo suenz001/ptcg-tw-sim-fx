@@ -1,0 +1,33 @@
+{
+  "name": "超級雷電獸ex",
+  "cards": [
+    "超級雷電獸ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；官方特徵：0310-1超級雷電獸、巨大鋸齒淡黃閃電鬃毛往左、藍身小頭尖吻、紅眼、前腳黃環、後腿藍刺毛、腿4尾左，已並排核對；hit9撲咬右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

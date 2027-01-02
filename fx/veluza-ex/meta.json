@@ -1,0 +1,34 @@
+{
+  "name": "輕身鱈ex",
+  "cards": [
+    "輕身鱈ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；官方特徵：0976輕身鱈、銀灰魚雷身節甲、尖吻利齒、粉紅眼圈、粉紅背鰭腹鰭尾鰭、頭右尾左、腿0，已並排核對；hit9張嘴咬右（第8/9格原圖拉長切碎以第7/10格替代）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

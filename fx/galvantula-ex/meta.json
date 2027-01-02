@@ -1,0 +1,33 @@
+{
+  "name": "電蜘蛛ex",
+  "cards": [
+    "電蜘蛛ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0596黃蜘蛛頭右、藍眼多、口旁黃螯2、黃紫腹在左背深藍毛簇、長腿4深藍尖，已並排核對；hit9前螯前腿全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

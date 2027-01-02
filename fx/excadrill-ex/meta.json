@@ -1,0 +1,33 @@
+{
+  "name": "龍頭地鼠ex",
+  "cards": [
+    "龍頭地鼠ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.7,
+  "note": "2D；官方特徵：0530一般型態（非超級）深棕身、銀鑽頭、銀大爪2、紅紋、短腿2，已並排核對；hit9鑽爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

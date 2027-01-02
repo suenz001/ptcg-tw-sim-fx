@@ -1,0 +1,34 @@
+{
+  "name": "狂暴噴射",
+  "rev": 1,
+  "moves": [
+    "超級雷電獸ex|狂暴噴射"
+  ],
+  "style": {
+    "colors": [
+      "#ffe23f",
+      "#fff6a0",
+      "#3a2a06"
+    ],
+    "mode": "shot",
+    "stop": 400,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

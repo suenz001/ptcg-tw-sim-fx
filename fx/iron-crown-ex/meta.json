@@ -1,0 +1,33 @@
+{
+  "name": "鐵頭殼ex",
+  "cards": [
+    "鐵頭殼ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：1023青藍機械四足鹿形、長頸、金黃大彎角刃1、金胸腿飾、細長腿4深蹄，已並排核對；hit7頭角全伸右（原5-7/12格黏連切平已避開）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 7
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

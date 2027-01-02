@@ -1,0 +1,33 @@
+{
+  "name": "雷吉斯奇魯ex",
+  "cards": [
+    "雷吉斯奇魯ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0379灰圓頂身、黑橢圓臉7紅點、肩球2、細長臂2三指紅點、粗短腿2，已並排核對（官方全身圖當參考交產圖）；hit9雙臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

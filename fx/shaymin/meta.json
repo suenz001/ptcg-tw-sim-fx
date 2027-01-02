@@ -1,0 +1,33 @@
+{
+  "name": "謝米",
+  "cards": [
+    "謝米"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.2,
+  "note": "2D；官方特徵：0492陸地型態（花之帷幔HP80型）白身、綠草背、粉紅花側、短腿4，已並排核對；hit9身全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "雷霆纏身",
+  "rev": 4,
+  "moves": [
+    "雷公ex|雷霆纏身"
+  ],
+  "style": {
+    "colors": [
+      "#ffd21f",
+      "#fff3b0",
+      "#241040"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

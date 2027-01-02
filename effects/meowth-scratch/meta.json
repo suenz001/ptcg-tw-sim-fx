@@ -1,0 +1,34 @@
+{
+  "name": "亂抓",
+  "rev": 1,
+  "moves": [
+    "喵喵|亂抓"
+  ],
+  "style": {
+    "colors": [
+      "#f5e6b8",
+      "#ffffff",
+      "#8a7358"
+    ],
+    "mode": "rush",
+    "stop": 400,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3,
+      "blend": "normal"
+    }
+  ]
+}

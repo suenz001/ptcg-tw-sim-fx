@@ -1,0 +1,33 @@
+{
+  "name": "鐵磐岩ex",
+  "cards": [
+    "鐵磐岩ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：1022灰黑機械四足、橘黃彎角刃2、橘眼、粗腿4橘黃蹄塊、黑腹帶，已並排核對（官方全身圖當參考交產圖）；hit8身體全伸右頭角 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

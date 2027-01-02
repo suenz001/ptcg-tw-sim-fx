@@ -1,0 +1,34 @@
+{
+  "name": "空無強風",
+  "rev": 1,
+  "moves": [
+    "超級耿鬼ex|空無強風"
+  ],
+  "style": {
+    "colors": [
+      "#8a4dff",
+      "#d9c8ff",
+      "#160a2e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

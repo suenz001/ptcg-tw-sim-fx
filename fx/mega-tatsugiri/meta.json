@@ -1,0 +1,34 @@
+{
+  "name": "超級米立龍ex",
+  "cards": [
+    "超級米立龍ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；0978-3超級そったすがた（與卡圖同：黃左橘中粉右三隻）；官方特徵已並排核對：壽司魚3隻大白眼、白飯糰腹、彩虹浪、無手腳；hit9三隻頭全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

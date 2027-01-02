@@ -1,0 +1,34 @@
+{
+  "name": "石榴石截擊",
+  "rev": 1,
+  "moves": [
+    "閃焰王牌ex|石榴石截擊"
+  ],
+  "style": {
+    "colors": [
+      "#c1122f",
+      "#ffd6a8",
+      "#5a0a14"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

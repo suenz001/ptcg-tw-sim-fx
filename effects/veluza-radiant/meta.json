@@ -1,0 +1,34 @@
+{
+  "name": "光芒強襲",
+  "rev": 1,
+  "moves": [
+    "輕身鱈ex|光芒強襲"
+  ],
+  "style": {
+    "colors": [
+      "#ff4fa3",
+      "#ffe0ef",
+      "#5e1030"
+    ],
+    "mode": "rush",
+    "stop": 400,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

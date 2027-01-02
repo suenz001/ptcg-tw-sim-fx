@@ -1,0 +1,48 @@
+{
+  "name": "百裂球",
+  "rev": 1,
+  "moves": [
+    "霹靂電球ex|百裂球"
+  ],
+  "style": {
+    "colors": [
+      "#ff5a4d",
+      "#ffe14d",
+      "#7a1a12"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

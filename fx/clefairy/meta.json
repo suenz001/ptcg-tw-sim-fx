@@ -1,0 +1,33 @@
+{
+  "name": "皮皮",
+  "cards": [
+    "皮皮"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0035粉紅圓身、頭頂捲毛、棕耳尖2、小翅膀背、臂2小腳2，已並排核對；hit9右臂身全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

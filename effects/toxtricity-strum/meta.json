@@ -1,0 +1,34 @@
+{
+  "name": "刷弦閃電",
+  "rev": 1,
+  "moves": [
+    "顫弦蠑螈ex|刷弦閃電"
+  ],
+  "style": {
+    "colors": [
+      "#ffd21f",
+      "#fff3b0",
+      "#2a0e4a"
+    ],
+    "mode": "shot",
+    "stop": 440,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "酋雷姆ex",
+  "cards": [
+    "酋雷姆ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.0,
+  "note": "2D；官方特徵：0646酋雷姆基本形態（非闇黑/焰白）、灰龍身、淡冰藍結晶頭背甲、背冰晶2黃眼斑、黃眼、小臂2粗腿2、灰尾左，已並排核對；hit9撲咬右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

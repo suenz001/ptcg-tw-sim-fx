@@ -1,0 +1,34 @@
+{
+  "name": "惡劣頭擊",
+  "rev": 1,
+  "moves": [
+    "願增猿ex|惡劣頭擊"
+  ],
+  "style": {
+    "colors": [
+      "#3a2a4d",
+      "#e83e8c",
+      "#120a1d"
+    ],
+    "mode": "rush",
+    "stop": 380,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

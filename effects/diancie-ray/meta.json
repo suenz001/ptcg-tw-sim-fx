@@ -1,0 +1,34 @@
+{
+  "name": "花冠射線",
+  "rev": 1,
+  "moves": [
+    "超級蒂安希ex|花冠射線"
+  ],
+  "style": {
+    "colors": [
+      "#ff5aa8",
+      "#ffffff",
+      "#5e1a3a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

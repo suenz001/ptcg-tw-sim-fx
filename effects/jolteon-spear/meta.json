@@ -1,0 +1,34 @@
+{
+  "name": "閃光尖矛",
+  "rev": 1,
+  "moves": [
+    "雷伊布ex|閃光尖矛"
+  ],
+  "style": {
+    "colors": [
+      "#ffd21f",
+      "#ffffff",
+      "#5a3a00"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

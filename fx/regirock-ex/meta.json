@@ -1,0 +1,33 @@
+{
+  "name": "雷吉洛克ex",
+  "cards": [
+    "雷吉洛克ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "2D；官方特徵：0377灰褐岩石身、頭頂褐岩、臉7橘點H形、岩石臂2大岩拳、粗短岩腿2，已並排核對；hit9雙岩拳全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

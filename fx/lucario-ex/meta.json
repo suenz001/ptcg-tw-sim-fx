@@ -1,0 +1,33 @@
+{
+  "name": "路卡利歐ex",
+  "cards": [
+    "路卡利歐ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0448普通路卡利歐（非超級）、藍黑身、尖耳2、黑波導附屬物4、黑眼罩紅眼、奶油胸毛、藍大腿毛、手背胸口白刺、藍尾左、臂2腿2，已並排核對；hit9直拳右（受擊第3格原圖空白以第2格替代）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

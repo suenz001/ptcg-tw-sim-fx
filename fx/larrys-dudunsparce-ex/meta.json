@@ -1,0 +1,34 @@
+{
+  "name": "青木的土龍節節ex",
+  "cards": [
+    "青木的土龍節節ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.6,
+  "note": "2D；官方特徵：0982二節形態（青木的用原隻身高）大黃頭右、青環閉眼、下巴青刺3、白翅、黃青節身在左、青鑽尾，已並排核對；hit9身體全伸右頭右衝。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  },
+  "measure": "length"
+}

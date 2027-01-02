@@ -1,0 +1,33 @@
+{
+  "name": "顫弦蠑螈ex",
+  "cards": [
+    "顫弦蠑螈ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0849高調的樣子深紫身、黃尖冠、黃胸閃電紋+胸突起、長臂2長腿2長尾左，已並排核對（官方全身圖當參考交產圖；卡圖503未核到型態，不確定）；hit9右臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

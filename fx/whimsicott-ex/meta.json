@@ -1,0 +1,33 @@
+{
+  "name": "風妖精ex",
+  "cards": [
+    "風妖精ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.7,
+  "note": "2D；官方特徵：0547奶油棉花頭、綠捲2、棕臉身、橘眼、奶油胸毛，已並排核對；hit9棉花身全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

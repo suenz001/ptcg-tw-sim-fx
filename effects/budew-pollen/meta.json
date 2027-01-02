@@ -1,0 +1,34 @@
+{
+  "name": "癢癢花粉",
+  "rev": 1,
+  "moves": [
+    "含羞苞|癢癢花粉"
+  ],
+  "style": {
+    "colors": [
+      "#ffd21f",
+      "#fff3b0",
+      "#2e4d0e"
+    ],
+    "mode": "shot",
+    "stop": 400,
+    "shake": 10,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3,
+      "blend": "normal"
+    }
+  ]
+}

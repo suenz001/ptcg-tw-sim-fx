@@ -1,0 +1,33 @@
+{
+  "name": "願增猿ex",
+  "cards": [
+    "願增猿ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：1015黑長身、藍臉黃半閉眼、額前洋紅鏈頭飾每格在、臂2藍手、腿2藍腳，已並排核對；hit9頭全伸右頭擊。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

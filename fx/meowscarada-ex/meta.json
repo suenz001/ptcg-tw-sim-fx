@@ -1,0 +1,33 @@
+{
+  "name": "魔幻假面喵ex",
+  "cards": [
+    "魔幻假面喵ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0908深綠黑面具臉尖耳、白胸毛、深綠披風左飄、粉花、粉領、長腿2長尾左，已並排核對；hit9右臂粉花全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

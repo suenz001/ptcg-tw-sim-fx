@@ -1,0 +1,48 @@
+{
+  "name": "奶泡射擊",
+  "rev": 1,
+  "moves": [
+    "霜奶仙ex|奶泡射擊"
+  ],
+  "style": {
+    "colors": [
+      "#fff3e0",
+      "#ffffff",
+      "#e88aa8"
+    ],
+    "mode": "shot",
+    "stop": 300,
+    "shake": 9,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

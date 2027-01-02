@@ -1,0 +1,34 @@
+{
+  "name": "稜鏡刀鋒",
+  "rev": 1,
+  "moves": [
+    "鐵斑葉ex|稜鏡刀鋒"
+  ],
+  "style": {
+    "colors": [
+      "#37e85a",
+      "#d8ffd8",
+      "#0d3a1a"
+    ],
+    "mode": "rush",
+    "stop": 400,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

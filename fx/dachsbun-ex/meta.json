@@ -1,0 +1,33 @@
+{
+  "name": "麻花犬ex",
+  "cards": [
+    "麻花犬ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.5,
+  "note": "2D；官方特徵：0927金棕麵包身、深棕垂耳2、奶油胸毛、四腿、黃尾毛左，已並排核對；hit9身全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

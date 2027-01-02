@@ -1,0 +1,34 @@
+{
+  "name": "死亡終局",
+  "rev": 1,
+  "moves": [
+    "超級阿勃梭魯ex|死亡終局"
+  ],
+  "style": {
+    "colors": [
+      "#1e2a5a",
+      "#e83a4a",
+      "#080e28"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

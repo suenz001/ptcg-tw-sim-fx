@@ -1,0 +1,33 @@
+{
+  "name": "閃焰王牌ex",
+  "cards": [
+    "閃焰王牌ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0815白兔身、長耳2紅橘焰尖、白臉、深藍紅橘軀幹紋、紅橘臀、長白腿2紅橘大腳，已並排核對；hit9右踢腿全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

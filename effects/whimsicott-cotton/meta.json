@@ -1,0 +1,34 @@
+{
+  "name": "奇跡棉花",
+  "rev": 1,
+  "moves": [
+    "風妖精ex|奇跡棉花"
+  ],
+  "style": {
+    "colors": [
+      "#7fd8a8",
+      "#fff6e0",
+      "#1e4d2e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4,
+      "blend": "normal"
+    }
+  ]
+}

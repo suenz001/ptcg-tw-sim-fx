@@ -1,0 +1,34 @@
+{
+  "name": "闇黑冰霜",
+  "rev": 1,
+  "moves": [
+    "闇黑酋雷姆ex|闇黑冰霜"
+  ],
+  "style": {
+    "colors": [
+      "#9fdcff",
+      "#ffffff",
+      "#0a0e18"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

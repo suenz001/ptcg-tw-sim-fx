@@ -1,0 +1,33 @@
+{
+  "name": "阿羅拉 椰蛋樹ex",
+  "cards": [
+    "阿羅拉 椰蛋樹ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 10.9,
+  "note": "2D；官方特徵：0103-1阿羅拉形態、極長細棕樹幹、頂三黃椰頭、綠棕櫚葉冠、短腳2、尾端小頭左，已並排核對；hit8樹幹全彎右三頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

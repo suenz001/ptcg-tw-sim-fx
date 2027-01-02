@@ -1,0 +1,33 @@
+{
+  "name": "雷吉艾斯ex",
+  "cards": [
+    "雷吉艾斯ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "2D；官方特徵：0378淺藍冰晶身尖頂、臉7黃點十字、冰晶臂2、尖冰腿2、背冰晶，已並排核對；hit9雙冰晶臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "雷伊布ex",
+  "cards": [
+    "雷伊布ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0135黃尖刺毛四足、尖耳2深紫內耳、白尖領毛、黑鼻、尖尾左、細腿4，已並排核對；hit8身體全伸右頭 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

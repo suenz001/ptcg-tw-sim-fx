@@ -1,0 +1,33 @@
+{
+  "name": "鐵斑葉ex",
+  "cards": [
+    "鐵斑葉ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：1010鐵斑葉、機器綠身節甲、超長扁綠刃角往右、粉紅頭冠斑、粉紅頸腿關節、背葉片、細節腿4黑尖蹄、短尾左，已並排核對；hit9刃角刺右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

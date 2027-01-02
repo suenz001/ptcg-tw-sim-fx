@@ -1,0 +1,34 @@
+{
+  "name": "噴射旋風",
+  "rev": 1,
+  "moves": [
+    "遠古巨蜓ex|噴射旋風"
+  ],
+  "style": {
+    "colors": [
+      "#37b84d",
+      "#c8ffd8",
+      "#0d3a1a"
+    ],
+    "mode": "shot",
+    "stop": 400,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

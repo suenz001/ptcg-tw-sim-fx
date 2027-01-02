@@ -1,0 +1,34 @@
+{
+  "name": "永生綻放",
+  "rev": 1,
+  "moves": [
+    "超級花葉蒂ex|永生綻放"
+  ],
+  "style": {
+    "colors": [
+      "#c81e3a",
+      "#ff8aa8",
+      "#14060e"
+    ],
+    "mode": "still",
+    "stop": 460,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

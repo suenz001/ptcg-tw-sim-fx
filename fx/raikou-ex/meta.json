@@ -1,0 +1,33 @@
+{
+  "name": "雷公ex",
+  "cards": [
+    "雷公ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：0243黃身黑紋、白腹吻、長白獠牙、黑臉藍X鬚板、紫雲鬃、藍閃電尾左、腿4白爪，已並排核對；hit7身體全伸右頭牙 foremost。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 7
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

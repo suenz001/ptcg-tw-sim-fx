@@ -1,0 +1,34 @@
+{
+  "name": "雷擊石",
+  "rev": 1,
+  "moves": [
+    "電蜘蛛ex|雷擊石"
+  ],
+  "style": {
+    "colors": [
+      "#ffe14d",
+      "#ffffff",
+      "#6a5a8a"
+    ],
+    "mode": "still",
+    "stop": 380,
+    "shake": 12,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

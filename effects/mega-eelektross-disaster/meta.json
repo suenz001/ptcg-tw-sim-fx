@@ -1,0 +1,34 @@
+{
+  "name": "災難衝擊",
+  "rev": 1,
+  "moves": [
+    "超級麻麻鰻魚王ex|災難衝擊"
+  ],
+  "style": {
+    "colors": [
+      "#ffe23f",
+      "#fff6a0",
+      "#123a2a"
+    ],
+    "mode": "rush",
+    "stop": 460,
+    "shake": 17,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

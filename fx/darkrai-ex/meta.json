@@ -1,0 +1,33 @@
+{
+  "name": "達克萊伊ex",
+  "cards": [
+    "達克萊伊ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0491普通達克萊伊（非超級）、漆黑身、白髮羽流、單藍眼、紅刺領、細臂三爪、破爛黑裙下身、臂2腿0，已並排核對；hit9利爪全伸右（第8-10格切平以第7/11格替代）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

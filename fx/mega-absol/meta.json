@@ -1,0 +1,33 @@
+{
+  "name": "超級阿勃梭魯ex",
+  "cards": [
+    "超級阿勃梭魯ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；0359-1超級（非Z）；官方特徵已並排核對：白四足、深藍臉、深藍鐮角1、紅眼、白翼狀鬃毛、深藍尾左；hit9角爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

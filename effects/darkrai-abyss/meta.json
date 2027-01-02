@@ -1,0 +1,34 @@
+{
+  "name": "深淵之瞳",
+  "rev": 1,
+  "moves": [
+    "超級達克萊伊ex|深淵之瞳"
+  ],
+  "style": {
+    "colors": [
+      "#7a3aff",
+      "#c9a6ff",
+      "#0a0616"
+    ],
+    "mode": "still",
+    "stop": 460,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

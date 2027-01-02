@@ -1,0 +1,33 @@
+{
+  "name": "超級耿鬼ex",
+  "cards": [
+    "超級耿鬼ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；0094-1超級；官方特徵已並排核對：深紫圓身大齒笑、紅眼2額黃眼1、頭背尖刺、臂2洋紅漸層爪、腿2洋紅爪足；hit10爪全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 10
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

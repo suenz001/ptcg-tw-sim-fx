@@ -1,0 +1,33 @@
+{
+  "name": "鐵荊棘ex",
+  "cards": [
+    "鐵荊棘ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0995亮綠機械暴龍、背三角刺列、深色面罩臉、黑腹板、小臂2、粗腿2黑腳、尖尾左，已並排核對；hit8身體全伸右頭顎 foremost（原9格與鄰格黏連切平，改用8格）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

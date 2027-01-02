@@ -1,0 +1,33 @@
+{
+  "name": "音波龍ex",
+  "cards": [
+    "音波龍ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0715黑身頭右、圓耳2青環紋、紅鼻喙、白頸毛、紫胸、紫翼2、腿2紅爪、黑尾左，已並排核對；hit9身體全伸右翼全張。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "霜奶仙ex",
+  "cards": [
+    "霜奶仙ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0869奶油霜身、頭側奶油捲2各1紅草莓每格在、頭頂捲峰、紅眼、小臂2、裙狀底無腿，已並排核對；hit9身體全伸右雙臂右推。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "超級蒂安希ex",
+  "cards": [
+    "超級蒂安希ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；0719-1超級；官方特徵已並排核對：粉晶冠紅眼、白長頭紗、細臂2、粉晶大裙垂晶尖、無腳；hit9臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

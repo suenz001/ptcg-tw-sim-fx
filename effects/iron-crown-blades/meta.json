@@ -1,0 +1,34 @@
+{
+  "name": "雙刃劍",
+  "rev": 1,
+  "moves": [
+    "鐵頭殼ex|雙刃劍"
+  ],
+  "style": {
+    "colors": [
+      "#12b5c9",
+      "#bffcff",
+      "#4a0e38"
+    ],
+    "mode": "rush",
+    "stop": 440,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.4
+    }
+  ]
+}

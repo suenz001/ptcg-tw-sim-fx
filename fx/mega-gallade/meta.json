@@ -1,0 +1,33 @@
+{
+  "name": "超級艾路雷朵ex",
+  "cards": [
+    "超級艾路雷朵ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；0475-1超級；官方特徵已並排核對：青綠頭盔冠、白臉紅眼、胸紅刺、臂2白紅刃、淺藍披風裙、細腿2；hit9刃全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
