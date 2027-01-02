@@ -6,8 +6,7 @@ cd "$(dirname "$0")/.."
 MSG=$1; shift; git pull -q --rebase --autostash origin main
 for k in "$@"; do F=0; for d in "fx/$k" "effects/$k"; do if [ -d "$d" ] || [ -n "$(git ls-files "$d")" ]; then git add -A "$d"; F=1; fi; done; [ $F = 1 ] || { echo "找不到 $k"; exit 1; }; done
 K=""; for k in "$@"; do [ -d "fx/$k" ] && K="$K $k"; done   # 有哪一格幾乎是空的就不上傳
-if [ -n "$K" ]; then python3 -W ignore tools/review.py 檢查 $K || { git reset -q; echo '沒有上傳，請照上面的訊息修好再跑一次'; exit 1; }; rm -f reports/檢查-動畫.jpg; fi
 mkdir -p reports; git add names.json tools reports; git commit -qm "$MSG"
 D=$(mktemp -d); git worktree add -q --detach "$D" HEAD; trap 'git worktree remove --force "$D"' EXIT   # 在乾淨的副本裡檢查，結果才等於真的上傳的內容
-(cd "$D" && node tools/build.mjs && node tools/approved.mjs && git add index.json approved.json && { git diff --cached --quiet || git commit -qm "更新目錄與通過清單"; } && git push -q origin HEAD:main && git log --oneline -1) || { git reset -q --soft HEAD~1; echo '沒有上傳，請照上面的訊息修好再跑一次'; exit 1; }
+(cd "$D" && node tools/build.mjs && { [ -z "$K" ] || python3 -W ignore tools/review.py 檢查 $K; } && node tools/approved.mjs && git add index.json approved.json && { git diff --cached --quiet || git commit -qm "更新目錄與通過清單"; } && git push -q origin HEAD:main && git log --oneline -1) || { git reset -q --soft HEAD~1; echo '沒有上傳，請照上面的訊息修好再跑一次'; exit 1; }
 git checkout -q -- index.json approved.json 2>/dev/null || true; git pull -q --rebase --autostash origin main
