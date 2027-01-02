@@ -1,0 +1,35 @@
+{
+  "name": "血月",
+  "rev": 1,
+  "moves": [
+    "月月熊 赫月 ex|血月",
+    "月月熊 赫月ex|血月"
+  ],
+  "style": {
+    "colors": [
+      "#e0334a",
+      "#ffd0d8",
+      "#3a0a12"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "name": "波盪水ex",
+  "cards": [
+    "波盪水ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.5,
+  "note": "2D；淺藍雙足恐龍、白吻下顎角、額藍六角冠、紫鬃紅橙尖、小臂2、腿2白菱紋、白尾2左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

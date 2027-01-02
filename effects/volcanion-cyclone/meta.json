@@ -1,0 +1,34 @@
+{
+  "name": "高溫旋風",
+  "rev": 1,
+  "moves": [
+    "波爾凱尼恩ex|高溫旋風"
+  ],
+  "style": {
+    "colors": [
+      "#ff5a2f",
+      "#ffd94d",
+      "#5a1400"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

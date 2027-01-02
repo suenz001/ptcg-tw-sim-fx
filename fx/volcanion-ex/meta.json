@@ -1,0 +1,33 @@
+{
+  "name": "波爾凱尼恩ex",
+  "cards": [
+    "波爾凱尼恩ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "2D；栗紅四足、尖耳藍內、黃眉黃下顎、藍腰環、背砲臂2藍線分節、腿4黃爪、尾1左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

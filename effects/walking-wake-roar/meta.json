@@ -1,0 +1,34 @@
+{
+  "name": "宣洩吼嘯",
+  "rev": 1,
+  "moves": [
+    "波盪水ex|宣洩吼嘯"
+  ],
+  "style": {
+    "colors": [
+      "#2fa8e0",
+      "#e8feff",
+      "#0b2a5c"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}
