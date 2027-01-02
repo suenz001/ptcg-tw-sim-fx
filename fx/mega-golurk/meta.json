@@ -3,7 +3,7 @@
   "cards": [
     "超級泥偶巨人ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -21,7 +21,7 @@
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 9
+      "hit": 8
     },
     "hurt": {
       "file": "hurt.webp",
