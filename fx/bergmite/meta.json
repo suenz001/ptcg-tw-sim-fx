@@ -1,0 +1,33 @@
+{
+  "name": "冰寶",
+  "cards": [
+    "冰寶"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0712淺冰藍冰山身、頂背高冰峰、黃橘圓眼2、鋸齒冰牙、無臂，已並排核對；hit9冰身全傾右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "冰砌鵝",
+  "cards": [
+    "冰砌鵝"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0875冰凍頭型、巨大淺藍冰塊頭、橢圓眼2小喙、頭頂黑細髮1、黑鰭2白腹、橘腳2，已並排核對；hit9冰塊頭全伸右頭錘。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

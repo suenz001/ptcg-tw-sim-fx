@@ -1,0 +1,33 @@
+{
+  "name": "八爪武師",
+  "cards": [
+    "八爪武師"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0853深藍圓章魚頭、黃怒面紋、觸手臂2黃斑吸盤、觸手腿2，已並排核對；hit9觸手拳全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

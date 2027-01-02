@@ -1,0 +1,33 @@
+{
+  "name": "冰雪巨龍",
+  "cards": [
+    "冰雪巨龍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.7,
+  "note": "2D；官方特徵：0699藍長頸龍、白菱紋、頭後極光帆1黃粉紫漸層、背白菱斑、捲尾左、腳4，官方朝左已翻面當參考，已並排核對；hit9長頸頭全伸右帆左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

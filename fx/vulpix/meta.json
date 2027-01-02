@@ -1,0 +1,33 @@
+{
+  "name": "六尾",
+  "cards": [
+    "六尾"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0037紅棕狐、橘捲髮3捲、耳2深棕內耳、奶油胸、橘捲尾6左、腳4，官方朝左已翻面當參考，已並排核對；hit9躍身全伸右尾左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "冰冷寒氣",
+  "rev": 2,
+  "moves": [
+    "冰雪巨龍|冰冷寒氣"
+  ],
+  "style": {
+    "colors": [
+      "#8affc8",
+      "#ff9ad4",
+      "#0a2a24"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.25
+    }
+  ]
+}

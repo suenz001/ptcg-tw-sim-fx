@@ -1,0 +1,34 @@
+{
+  "name": "月光爆破",
+  "rev": 1,
+  "moves": [
+    "克雷色利亞|月光爆破"
+  ],
+  "style": {
+    "colors": [
+      "#ff9ad4",
+      "#ffe98a",
+      "#3a1440"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
