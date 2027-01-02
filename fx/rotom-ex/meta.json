@@ -1,0 +1,33 @@
+{
+  "name": "洛托姆ex",
+  "cards": [
+    "洛托姆ex"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；橙圓電漿身、頭頂橙尖刺1、藍眼2、藍閃電臂2、橙尖底、無腿；一般形態非電器。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "破壞潮旋",
+  "rev": 2,
+  "moves": [
+    "洛奇亞ex|破壞潮旋"
+  ],
+  "style": {
+    "colors": [
+      "#2fa8e0",
+      "#e8feff",
+      "#0b2a5c"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.45
+    }
+  ]
+}

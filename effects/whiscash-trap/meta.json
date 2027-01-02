@@ -1,0 +1,34 @@
+{
+  "name": "濕漉漉陷阱",
+  "rev": 2,
+  "moves": [
+    "泥巴魚ex|濕漉漉陷阱"
+  ],
+  "style": {
+    "colors": [
+      "#a9743a",
+      "#ffe0b0",
+      "#3a2410"
+    ],
+    "mode": "shot",
+    "stop": 440,
+    "shake": 13,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

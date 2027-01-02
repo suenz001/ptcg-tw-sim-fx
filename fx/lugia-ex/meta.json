@@ -1,0 +1,33 @@
+{
+  "name": "洛奇亞ex",
+  "cards": [
+    "洛奇亞ex"
+  ],
+  "rev": 4,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 5.2,
+  "note": "2D；白身淺藍腹、長頸尖頭藍眼罩、背藍板、翼2手形指尖、腿2三趾、尾1左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
