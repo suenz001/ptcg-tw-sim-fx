@@ -3,7 +3,7 @@
   "cards": [
     "多龍巴魯托ex"
   ],
-  "rev": 7,
+  "rev": 8,
   "cell": [
     384,
     384
@@ -22,7 +22,7 @@
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

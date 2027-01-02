@@ -3,7 +3,7 @@
   "cards": [
     "竹蘭的烈咬陸鯊ex"
   ],
-  "rev": 2,
+  "rev": 3,
   "cell": [
     384,
     384
@@ -21,7 +21,7 @@
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 10
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",

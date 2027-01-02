@@ -1,0 +1,48 @@
+{
+  "name": "水炮",
+  "rev": 1,
+  "moves": [
+    "刺龍王ex|水炮"
+  ],
+  "style": {
+    "colors": [
+      "#1e90e8",
+      "#bfeaff",
+      "#0a2a4a"
+    ],
+    "mode": "shot",
+    "stop": 440,
+    "shake": 15,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "shot.webp",
+      "cell": [
+        224,
+        224
+      ],
+      "frames": 8,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "shot",
+      "on": "target",
+      "scale": 1.15
+    },
+    {
+      "file": "hit.webp",
+      "cell": [
+        288,
+        288
+      ],
+      "frames": 18,
+      "cols": 6,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
