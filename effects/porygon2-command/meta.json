@@ -1,0 +1,34 @@
+{
+  "name": "R指令",
+  "rev": 1,
+  "moves": [
+    "火箭隊的多邊獸Ⅱ|R指令"
+  ],
+  "style": {
+    "colors": [
+      "#e85a7a",
+      "#6ab8e8",
+      "#5a2a4a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

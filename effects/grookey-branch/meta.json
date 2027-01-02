@@ -1,0 +1,34 @@
+{
+  "name": "木枝突刺",
+  "rev": 1,
+  "moves": [
+    "敲音猴|木枝突刺"
+  ],
+  "style": {
+    "colors": [
+      "#5ab84a",
+      "#c89858",
+      "#2a5a2a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

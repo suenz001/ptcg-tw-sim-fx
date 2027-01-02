@@ -1,0 +1,34 @@
+{
+  "name": "高溫爆破",
+  "rev": 1,
+  "moves": [
+    "火恐龍|高溫爆破"
+  ],
+  "style": {
+    "colors": [
+      "#e85a1e",
+      "#ffb84a",
+      "#5a2a0a"
+    ],
+    "mode": "shot",
+    "stop": 460,
+    "shake": 16,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

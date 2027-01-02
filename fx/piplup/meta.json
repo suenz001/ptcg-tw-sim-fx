@@ -1,0 +1,33 @@
+{
+  "name": "波加曼",
+  "cards": [
+    "波加曼"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0393藍企鵝雛鳥、深藍大圓頭、白臉、黃喙、眼上白斑2、淺藍腹、鰭2、黃腳2，已並排核對；hit9身全伸右喙啄右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

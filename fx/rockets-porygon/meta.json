@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的多邊獸",
+  "cards": [
+    "火箭隊的多邊獸"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0137粉藍多邊形塊鳥、粉尖喙右、圓白眼1、藍胸塊、藍方腳2、左高藍三角尾鰭，已並排核對；hit9身橫伸右喙刺右（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

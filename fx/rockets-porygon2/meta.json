@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的多邊獸Ⅱ",
+  "cards": [
+    "火箭隊的多邊獸Ⅱ"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0233圓潤粉紅身、藍扁喙右、圓白眼1、藍鰭腳2、左藍鰭尾，已並排核對；hit9身橫伸右喙撞右（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

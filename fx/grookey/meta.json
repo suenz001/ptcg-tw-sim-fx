@@ -1,0 +1,33 @@
+{
+  "name": "敲音猴",
+  "cards": [
+    "敲音猴"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0810綠猴、棕圓耳2、橘鼻嘴、頭頂雙葉芽、橘手腳、左捲尾、手持小木枝1每格在，已並排核對；hit9身全伸右木枝伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "火箭隊的團珠蛛",
+  "cards": [
+    "火箭隊的團珠蛛"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0917白毛線球身線紋、頂捲線1、下前黃臉眼2小獠牙、綠黃條紋腳6，已並排核對；hit9躍起毛線球全伸右撞右（原8-10格黏連切平改用7格）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

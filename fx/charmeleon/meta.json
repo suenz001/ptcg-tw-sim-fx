@@ -1,0 +1,33 @@
+{
+  "name": "火恐龍",
+  "cards": [
+    "火恐龍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.1,
+  "note": "2D；官方特徵：0005紅蜥蜴、奶油腹、頭後尖角1、白爪、左長尾尾端火焰1，官方朝左已翻面當參考，已並排核對；hit9身全伸右右爪伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

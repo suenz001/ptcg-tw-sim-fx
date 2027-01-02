@@ -1,0 +1,33 @@
+{
+  "name": "斯魔茶",
+  "cards": [
+    "斯魔茶"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.1,
+  "note": "2D；官方特徵：1012贗品形態黑白抹茶罐、白蓋圓鈕、綠抹茶滴、額黑點3、白橢圓眼臉、側綠黃印、竹茶杓1每格在，已並排核對；hit9罐身全伸右茶杓伸右下。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
