@@ -1,0 +1,33 @@
+{
+  "name": "象牙豬ex",
+  "cards": [
+    "象牙豬ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "0473；官方特徵已並排核對：棕色長毛巨身、奶油臉藍眼罩紋、粉鼻、長彎白獠牙，hit9頭獠牙全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

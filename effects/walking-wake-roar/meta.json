@@ -1,6 +1,6 @@
 {
   "name": "宣洩吼嘯",
-  "rev": 1,
+  "rev": 3,
   "moves": [
     "波盪水ex|宣洩吼嘯"
   ],
@@ -27,7 +27,7 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
+      "on": "ground",
       "scale": 1.45
     }
   ]

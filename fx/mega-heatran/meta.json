@@ -1,0 +1,33 @@
+{
+  "name": "超級席多藍恩ex",
+  "cards": [
+    "超級席多藍恩ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.8,
+  "note": "0485-1超級；官方特徵已並排核對：灰鋼頭扁帽頂橘眼、黃橘熔胸、巨大紅橘熔岩前腿2灰鋼環、背灰煙，hit9熔岩前腿全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

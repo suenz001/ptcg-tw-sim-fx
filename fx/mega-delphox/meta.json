@@ -1,0 +1,33 @@
+{
+  "name": "超級妖火紅狐ex",
+  "cards": [
+    "超級妖火紅狐ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "0655-1超級；官方特徵已並排核對：橘紅長髮尖耳、白臉、深紫黑袍身、木杖、深色大尾左，hit9右杖全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

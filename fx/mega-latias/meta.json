@@ -1,0 +1,33 @@
+{
+  "name": "超級拉帝亞斯ex",
+  "cards": [
+    "超級拉帝亞斯ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.8,
+  "note": "0380-1超級；官方特徵已並排核對：紫白龍身、白頸腹、紫頭尖耳紅眼、大紫翼鰭2、小臂2，hit9頭頸全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

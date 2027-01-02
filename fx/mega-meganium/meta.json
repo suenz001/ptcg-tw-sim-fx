@@ -1,0 +1,33 @@
+{
+  "name": "超級大竺葵ex",
+  "cards": [
+    "超級大竺葵ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.4,
+  "note": "0154-1超級；官方特徵已並排核對：淺綠四足長頸、巨大粉白花鬃、黃觸角2圓尖、小尾左，hit8頭花鬃全伸右（生圖第2列6姿，14格以鄰格替代）",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 8
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

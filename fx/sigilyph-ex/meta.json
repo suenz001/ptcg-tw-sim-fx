@@ -1,0 +1,33 @@
+{
+  "name": "象徵鳥ex",
+  "cards": [
+    "象徵鳥ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "0561；官方特徵已並排核對：黑橢圓頭單眼、黃紅藍條紋翼2、黑綠白圓身小臂2、三條黃條紋尾羽，hit9雙翼全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

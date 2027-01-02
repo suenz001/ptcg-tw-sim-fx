@@ -1,0 +1,33 @@
+{
+  "name": "赫普的啪嚓海膽ex",
+  "cards": [
+    "赫普的啪嚓海膽ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "0871（赫普的，原隻身高）；官方特徵已並排核對：深紫黑圓身滿黑刺灰尖、黃頰囊、黃小眼、無手腳，hit9身全伸右刺全張",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
