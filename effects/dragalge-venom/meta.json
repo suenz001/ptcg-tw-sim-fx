@@ -1,0 +1,34 @@
+{
+  "name": "致死猛毒",
+  "rev": 1,
+  "moves": [
+    "超級毒藻龍ex|致死猛毒"
+  ],
+  "style": {
+    "colors": [
+      "#a81ac9",
+      "#e0aaff",
+      "#2a0538"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

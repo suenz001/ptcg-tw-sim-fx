@@ -1,0 +1,33 @@
+{
+  "name": "超級噴火駝ex",
+  "cards": [
+    "超級噴火駝ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；超級：橘蓬毛裙、灰口鼻、頭上橘焰簇、背上1座灰火山黃火山口橘熔岩紋、黑岩圈、腳4。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

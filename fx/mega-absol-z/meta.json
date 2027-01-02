@@ -1,0 +1,33 @@
+{
+  "name": "超級阿勃梭魯Zex",
+  "cards": [
+    "超級阿勃梭魯Zex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；超級Z：深藍身、遮臉長鬃、1鐮刀角1耳紅眼、背鬃5羽深藍漸亮粉、腳4藍灰爪；非白身普通超級。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

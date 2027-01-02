@@ -1,0 +1,33 @@
+{
+  "name": "超級水晶燈火靈ex",
+  "cards": [
+    "超級水晶燈火靈ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    340
+  ],
+  "facing": "right",
+  "height": 2.5,
+  "note": "2D；超級：紫煙柱、黑皇冠、淡紫玻璃球黑十字框、黑金燭台臂6紫藍火焰、底部尖飾；無腳漂浮。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

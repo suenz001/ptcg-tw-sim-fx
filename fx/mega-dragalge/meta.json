@@ -1,0 +1,33 @@
+{
+  "name": "超級毒藻龍ex",
+  "cards": [
+    "超級毒藻龍ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 2.1,
+  "note": "2D；超級：2綠莖紅藍珠、粉紅大披風鰭紫底、棕根身粉腹、根臂2根腳2。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
