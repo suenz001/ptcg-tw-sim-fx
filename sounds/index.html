@@ -1,0 +1,12 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>音效試聽</title>
+<style>body{margin:0 auto;max-width:640px;padding:16px;background:#10131c;color:#eef1f8;font:16px/1.5 system-ui,sans-serif}h1{font-size:20px;margin:0 0 12px}.r{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid #2a3042}button{min-height:44px;padding:0 14px;border:1px solid #46506b;border-radius:8px;background:#1d2333;color:inherit;font:inherit}.p{text-align:left;font-weight:700}.ok.on{background:#1f7a46}.no.on{background:#a5322b}input{grid-column:1/-1;min-height:40px;padding:0 10px;border:1px solid #46506b;border-radius:8px;background:#0b0e15;color:inherit;font:inherit}#c{margin-top:16px;width:100%;background:#2f5fd0}</style>
+<h1>音效試聽</h1><div id="l"></div><button id="c">複製結果</button>
+<script>
+const KEY='fx-sound-review';let st={},S={};try{st=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch{}},el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+let au;const play=k=>{au?.pause();au=new Audio(k+'.mp3?r='+S[k].rev);au.play().catch(()=>{})};
+fetch('sounds.json?t='+Date.now()).then(r=>r.json()).then(d=>{S=d.sounds;for(const k of Object.keys(S)){const id=k+'@'+S[k].rev,r=el('div','r'),p=el('button','p','▶ '+S[k].name),o=el('button','ok','可以'),n=el('button','no','重做'),i=el('input');i.placeholder='哪裡不對';
+const draw=()=>{const v=st[id]?.v;o.classList.toggle('on',v==='ok');n.classList.toggle('on',v==='no');i.hidden=v!=='no';i.style.display=v==='no'?'':'none'};
+p.onclick=()=>play(k);o.onclick=()=>{st[id]={v:'ok'};save();draw()};n.onclick=()=>{st[id]={v:'no',t:i.value};save();draw();i.focus()};i.value=st[id]?.t||'';i.oninput=()=>{st[id]={v:'no',t:i.value};save()};r.append(p,o,n,i);l.append(r);draw()}}).catch(()=>{l.textContent='讀取失敗，請重新整理'});
+c.onclick=async()=>{const t='音效試聽結果：\n'+Object.keys(S).map(k=>{const v=st[k+'@'+S[k].rev];return `- ${k}（${S[k].name}）：${!v?'還沒聽':v.v==='ok'?'可以':'重做，'+(v.t||'沒寫原因')}`}).join('\n');try{await navigator.clipboard.writeText(t);c.textContent='已複製'}catch{prompt('複製這段',t)}setTimeout(()=>c.textContent='複製結果',1500)};
+</script></html>
