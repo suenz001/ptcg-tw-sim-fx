@@ -1,0 +1,33 @@
+{
+  "name": "呱頭蛙",
+  "cards": [
+    "呱頭蛙"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0657細藍蛙、深藍頭冠雙尖、黃眼、白泡圍巾、細長藍臂2深色三指手、藍長腿2，官方朝左已翻面當參考，已並排核對；hit9原8格身全伸右右臂伸右（原9格右手切邊不用）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

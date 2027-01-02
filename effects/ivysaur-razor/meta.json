@@ -1,0 +1,34 @@
+{
+  "name": "飛葉快刀",
+  "rev": 1,
+  "moves": [
+    "妙蛙草|飛葉快刀"
+  ],
+  "style": {
+    "colors": [
+      "#3a9a4a",
+      "#c8f2b8",
+      "#1e5a2e"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

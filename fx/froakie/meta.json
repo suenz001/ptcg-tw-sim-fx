@@ -1,0 +1,33 @@
+{
+  "name": "呱呱泡蛙",
+  "cards": [
+    "呱呱泡蛙"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0656淺藍蛙、黃大眼2黑橢圓瞳、眼間深藍紋、鼻白泡2、頸白泡圍脖、白三指手2、藍長腿白趾，已並排核對；hit9身全伸右雙手伸右腿左拖。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

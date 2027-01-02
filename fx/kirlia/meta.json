@@ -1,0 +1,33 @@
+{
+  "name": "奇魯莉安",
+  "cards": [
+    "奇魯莉安"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.8,
+  "note": "2D；官方特徵：0281白細舞者身、綠鮑伯髮、頭側紅髮夾角2、紅眼、白褶裙、細白臂2、細綠腿2踮腳，已並排核對；hit9身全伸右雙臂伸右裙腿左拖。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

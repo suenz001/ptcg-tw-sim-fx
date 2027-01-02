@@ -1,0 +1,33 @@
+{
+  "name": "奧利紐",
+  "cards": [
+    "奧利紐"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0929奶油圓頭黑豆眼、頭頂左右黃橄欖果2綠葉十字、綠葉裙身尖領、綠葉臂2、綠白尖葉裙尾，已並排核對（奧利紐為Dolliv非迷你芙Smoliv，卡圖核對）；hit9原8格身全伸右雙葉臂伸右裙左拖。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

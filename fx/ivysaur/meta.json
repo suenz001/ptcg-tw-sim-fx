@@ -1,0 +1,33 @@
+{
+  "name": "妙蛙草",
+  "cards": [
+    "妙蛙草"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0002藍青四足、深青斑、紅眼、尖耳2、白爪腳4、背粉紅花苞1周大綠棕櫚葉，已並排核對；hit9身全伸右頭撞右花苞葉左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

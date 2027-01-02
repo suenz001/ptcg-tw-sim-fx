@@ -1,0 +1,33 @@
+{
+  "name": "小仙奶",
+  "cards": [
+    "小仙奶"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.2,
+  "note": "2D；官方特徵：0868奶油白鮮奶油團、頂漩渦奶油尖冠、白橢圓眼、小笑口、側小奶油臂2、無腳、旁小奶油滴，已並排核對；hit9身橫伸右頭撞右奶油尖左流。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

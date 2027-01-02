@@ -1,0 +1,33 @@
+{
+  "name": "呆呆獸",
+  "cards": [
+    "呆呆獸"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0079粉紅四足、奶油吻部、小圓耳2、呆滯白眼、張口小獠牙、左長尾奶油尖，官方朝左已翻面當參考，已並排核對；hit9身全伸右頭撞右尾左流（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

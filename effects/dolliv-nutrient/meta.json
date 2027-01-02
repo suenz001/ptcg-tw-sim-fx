@@ -1,0 +1,34 @@
+{
+  "name": "營養素",
+  "rev": 1,
+  "moves": [
+    "奧利紐|營養素"
+  ],
+  "style": {
+    "colors": [
+      "#8ac83a",
+      "#f2e88a",
+      "#3a6a2a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

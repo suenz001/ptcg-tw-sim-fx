@@ -1,0 +1,34 @@
+{
+  "name": "泡沫吸取",
+  "rev": 1,
+  "moves": [
+    "小海獅|泡沫吸取"
+  ],
+  "style": {
+    "colors": [
+      "#5ab8e8",
+      "#dffaff",
+      "#2e6a9a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

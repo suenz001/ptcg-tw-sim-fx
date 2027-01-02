@@ -1,0 +1,34 @@
+{
+  "name": "吸取之吻",
+  "rev": 1,
+  "moves": [
+    "小仙奶|吸取之吻"
+  ],
+  "style": {
+    "colors": [
+      "#f2b8d0",
+      "#fff3d8",
+      "#c86a9a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
