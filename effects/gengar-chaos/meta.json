@@ -1,6 +1,6 @@
 {
   "name": "渾沌傷痛",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "耿鬼ex|渾沌傷痛"
   ],
@@ -11,7 +11,7 @@
       "#1a0b38"
     ],
     "mode": "shot",
-    "stop": 420,
+    "stop": 430,
     "shake": 14,
     "builtin": false
   },
@@ -25,10 +25,10 @@
       "frames": 16,
       "cols": 4,
       "fps": 20,
+      "blend": "normal",
       "at": "hit",
       "on": "target",
-      "scale": 1.35,
-      "blend": "normal"
+      "scale": 1.45
     }
   ]
 }

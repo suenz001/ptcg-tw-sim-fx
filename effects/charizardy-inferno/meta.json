@@ -1,6 +1,6 @@
 {
   "name": "炎獄狂爆Y",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "超級噴火龍Yex|炎獄狂爆Y"
   ],
@@ -11,25 +11,11 @@
       "#5a1400"
     ],
     "mode": "shot",
-    "stop": 460,
-    "shake": 16,
+    "stop": 470,
+    "shake": 17,
     "builtin": false
   },
   "layers": [
-    {
-      "file": "shot.webp",
-      "cell": [
-        224,
-        224
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 20,
-      "blend": "normal",
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
     {
       "file": "hit.webp",
       "cell": [

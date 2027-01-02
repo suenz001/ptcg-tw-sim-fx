@@ -1,0 +1,33 @@
+{
+  "name": "亞克諾姆",
+  "cards": [
+    "亞克諾姆"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 0.3,
+  "note": "2D；官方特徵：0482藍尖頭盔紅額寶石、黃眼、淡藍灰小身、臂2、雙尾葉形尖紅寶石、無腳，已並排核對；hit9頭臂全伸右雙尾掃左。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

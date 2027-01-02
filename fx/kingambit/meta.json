@@ -1,0 +1,33 @@
+{
+  "name": "仆斬將軍",
+  "cards": [
+    "仆斬將軍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.0,
+  "note": "2D；官方特徵：0983黑深紅鎧甲、金色頭頂大刀1、寬肩甲、白鬍紋、金爪手2腳2，已並排核對；hit9頭刀全伸右橫斬。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

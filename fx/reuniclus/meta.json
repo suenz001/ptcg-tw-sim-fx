@@ -1,0 +1,33 @@
+{
+  "name": "人造細胞卵",
+  "cards": [
+    "人造細胞卵"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0579淡綠凝膠身、圓頭耳狀突2、喙狀小嘴、巨臂2三指突粉紅核心黃點、無腳，已並排核對；hit9右巨臂全伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

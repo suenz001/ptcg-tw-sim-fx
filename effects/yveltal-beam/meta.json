@@ -1,0 +1,34 @@
+{
+  "name": "破壞光束",
+  "rev": 1,
+  "moves": [
+    "伊裴爾塔爾|破壞光束"
+  ],
+  "style": {
+    "colors": [
+      "#ff3a3a",
+      "#ffd0c8",
+      "#2a050c"
+    ],
+    "mode": "shot",
+    "stop": 470,
+    "shake": 17,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "鬼火",
+  "rev": 1,
+  "moves": [
+    "九尾|鬼火"
+  ],
+  "style": {
+    "colors": [
+      "#6a7aff",
+      "#dbe6ff",
+      "#141a5a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

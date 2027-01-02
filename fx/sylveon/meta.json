@@ -1,0 +1,33 @@
+{
+  "name": "仙子伊布",
+  "cards": [
+    "仙子伊布"
+  ],
+  "rev": 3,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0700白身、粉耳藍紋、藍眼、耳頸粉蝴蝶結、緞帶觸手2粉白藍尖、粉尾左腳4，已並排核對；hit9雙緞帶全伸右鞭擊。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
