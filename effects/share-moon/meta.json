@@ -1,0 +1,35 @@
+{
+  "name": "滿月花瓣",
+  "rev": 1,
+  "moves": [
+    "莉莉艾的皮皮ex|滿月輪舞",
+    "超級沙奈朵ex|盈溢祈願"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#5a3a00"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

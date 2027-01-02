@@ -1,8 +1,7 @@
 {
-  "name": "火屬性火焰",
-  "rev": 1,
+  "name": "火焰",
+  "rev": 2,
   "moves": [
-    "蒼炎刃鬼ex|紫水晶激怒",
     "烈箭鷹|氣旋競爭"
   ],
   "style": {
@@ -18,30 +17,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

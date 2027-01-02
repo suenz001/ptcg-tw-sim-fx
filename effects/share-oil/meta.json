@@ -1,0 +1,34 @@
+{
+  "name": "油連射",
+  "rev": 1,
+  "moves": [
+    "奧利瓦ex|油之機關槍"
+  ],
+  "style": {
+    "colors": [
+      "#c8b33a",
+      "#fff6cf",
+      "#4a3d00"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

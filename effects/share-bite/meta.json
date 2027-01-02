@@ -1,10 +1,9 @@
 {
-  "name": "咬擊剪擊",
-  "rev": 1,
+  "name": "咬擊",
+  "rev": 2,
   "moves": [
     "超級巨牙鯊ex|貪心之牙",
-    "超級巨牙鯊ex|飢渴下巴",
-    "岩殿居蟹|偉大剪"
+    "超級巨牙鯊ex|飢渴下巴"
   ],
   "style": {
     "colors": [
@@ -19,30 +18,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

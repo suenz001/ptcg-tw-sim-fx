@@ -1,0 +1,36 @@
+{
+  "name": "一般利爪",
+  "rev": 1,
+  "moves": [
+    "貓老大|亂抓",
+    "貓老大|利爪揮砍",
+    "貓老大|貪慾斬"
+  ],
+  "style": {
+    "colors": [
+      "#f5e6b8",
+      "#ffffff",
+      "#8a7358"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

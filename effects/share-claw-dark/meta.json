@@ -1,16 +1,13 @@
 {
-  "name": "惡屬性利爪",
-  "rev": 1,
+  "name": "惡利爪",
+  "rev": 2,
   "moves": [
-    "N的捷克羅姆|撕裂",
-    "貓老大|亂抓",
-    "貓老大|利爪揮砍",
-    "貓老大|貪慾斬"
+    "N的索羅亞克ex|暗黑底牌"
   ],
   "style": {
     "colors": [
-      "#5a2ea6",
-      "#c9a8ff",
+      "#8a1a2e",
+      "#ff8a9a",
       "#160826"
     ],
     "mode": "rush",
@@ -20,30 +17,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

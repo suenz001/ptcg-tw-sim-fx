@@ -1,10 +1,9 @@
 {
-  "name": "草屬性葉片",
+  "name": "葉片陣雨",
   "rev": 1,
   "moves": [
     "厄鬼椪 碧草面具ex|萬葉陣雨",
-    "奧利瓦ex|芳香射擊",
-    "啪咚猴|敲擊"
+    "奧利瓦ex|芳香射擊"
   ],
   "style": {
     "colors": [
@@ -19,30 +18,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

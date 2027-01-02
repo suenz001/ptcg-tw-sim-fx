@@ -1,16 +1,15 @@
 {
-  "name": "龍屬性衝擊",
-  "rev": 1,
+  "name": "沙塵龍捲",
+  "rev": 2,
   "moves": [
     "竹蘭的烈咬陸鯊ex|龍之爆發",
-    "竹蘭的烈咬陸鯊ex|螺旋俯衝",
-    "多龍巴魯托ex|噴射頭擊"
+    "竹蘭的烈咬陸鯊ex|螺旋俯衝"
   ],
   "style": {
     "colors": [
-      "#18c95e",
-      "#ffd94d",
-      "#063d1e"
+      "#c98a4d",
+      "#ffe0b8",
+      "#3a2410"
     ],
     "mode": "rush",
     "stop": 420,
@@ -19,30 +18,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

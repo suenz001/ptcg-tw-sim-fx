@@ -1,0 +1,35 @@
+{
+  "name": "金屬片",
+  "rev": 1,
+  "moves": [
+    "鋁鋼橋龍ex|金屬防禦強化",
+    "超級龍頭地鼠ex|挖垮"
+  ],
+  "style": {
+    "colors": [
+      "#c8ccd4",
+      "#ffffff",
+      "#3a3f4a"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

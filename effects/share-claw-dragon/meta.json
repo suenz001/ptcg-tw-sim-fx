@@ -1,0 +1,34 @@
+{
+  "name": "龍利爪",
+  "rev": 1,
+  "moves": [
+    "N的捷克羅姆|撕裂"
+  ],
+  "style": {
+    "colors": [
+      "#7f6fff",
+      "#cfe6ff",
+      "#1a0b38"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

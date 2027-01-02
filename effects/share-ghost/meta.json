@@ -1,11 +1,10 @@
 {
   "name": "幽靈詛咒",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "詛咒娃娃|詛咒言語",
     "詛咒娃娃|陰森射擊",
-    "詛咒娃娃|玩偶捕捉",
-    "N的索羅亞克ex|暗黑底牌"
+    "詛咒娃娃|玩偶捕捉"
   ],
   "style": {
     "colors": [
@@ -20,30 +19,18 @@
   },
   "layers": [
     {
-      "file": "shot.webp",
-      "cell": [
-        160,
-        160
-      ],
-      "frames": 8,
-      "cols": 4,
-      "fps": 22,
-      "at": "shot",
-      "on": "target",
-      "scale": 1.1
-    },
-    {
       "file": "hit.webp",
       "cell": [
-        224,
-        224
+        256,
+        256
       ],
       "frames": 16,
       "cols": 4,
-      "fps": 22,
+      "fps": 20,
       "at": "hit",
       "on": "target",
-      "scale": 1.9
+      "scale": 1.35,
+      "blend": "normal"
     }
   ]
 }

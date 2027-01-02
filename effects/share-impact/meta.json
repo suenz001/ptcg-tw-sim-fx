@@ -1,0 +1,36 @@
+{
+  "name": "撞擊",
+  "rev": 1,
+  "moves": [
+    "火箭隊的烏鴉頭頭|頭突",
+    "多龍巴魯托ex|噴射頭擊",
+    "啪咚猴|敲擊"
+  ],
+  "style": {
+    "colors": [
+      "#ffd94d",
+      "#ffffff",
+      "#5a3a00"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "name": "抹茶潑灑",
+  "rev": 1,
+  "moves": [
+    "來悲粗茶|傾瀉茶",
+    "來悲粗茶|抹茶旋濺",
+    "來悲粗茶|詛咒水滴"
+  ],
+  "style": {
+    "colors": [
+      "#8fb33a",
+      "#e8ffc8",
+      "#2a3d0e"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}
