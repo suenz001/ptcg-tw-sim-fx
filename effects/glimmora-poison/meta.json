@@ -1,0 +1,34 @@
+{
+  "name": "毒晶寶石",
+  "rev": 1,
+  "moves": [
+    "超級晶光花ex|毒晶寶石"
+  ],
+  "style": {
+    "colors": [
+      "#b84dff",
+      "#f0d8ff",
+      "#2a0a38"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "name": "擦除球",
+  "rev": 1,
+  "moves": [
+    "火箭隊的超夢ex|擦除球"
+  ],
+  "style": {
+    "colors": [
+      "#8a4dff",
+      "#d9c8ff",
+      "#1a0b38"
+    ],
+    "mode": "shot",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

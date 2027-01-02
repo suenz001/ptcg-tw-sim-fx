@@ -1,0 +1,34 @@
+{
+  "name": "巨兵拳",
+  "rev": 1,
+  "moves": [
+    "超級泥偶巨人ex|巨兵拳"
+  ],
+  "style": {
+    "colors": [
+      "#2e8a8a",
+      "#c8ffff",
+      "#0a2a2a"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}

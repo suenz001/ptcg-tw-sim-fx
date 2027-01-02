@@ -1,0 +1,34 @@
+{
+  "name": "山崩之錘",
+  "rev": 1,
+  "moves": [
+    "超級暴雪王ex|山崩之錘"
+  ],
+  "style": {
+    "colors": [
+      "#7fd4ff",
+      "#ffffff",
+      "#0a2a5a"
+    ],
+    "mode": "rush",
+    "stop": 420,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35,
+      "blend": "normal"
+    }
+  ]
+}
