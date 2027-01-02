@@ -1,0 +1,33 @@
+{
+  "name": "萊希拉姆ex",
+  "cards": [
+    "萊希拉姆ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 3.2,
+  "note": "0643；官方特徵已並排核對：白龍長鬃左飄、羽翼2臂2腿2、渦輪環尾左，hit9頸爪全伸右翼全展",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

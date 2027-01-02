@@ -1,0 +1,33 @@
+{
+  "name": "請假王ex",
+  "cards": [
+    "請假王ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 2.0,
+  "note": "0289；官方特徵已並排核對：棕猿、粉鼻、白鬚胸毛、長臂2短腿2無尾，hit9巨臂全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

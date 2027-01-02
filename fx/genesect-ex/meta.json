@@ -1,0 +1,33 @@
+{
+  "name": "蓋諾賽克特ex",
+  "cards": [
+    "蓋諾賽克特ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "0649；官方特徵已並排核對：紫蟲機器人、尖吻右紅眼、背砲1、臂2腿2，hit9雙爪臂全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

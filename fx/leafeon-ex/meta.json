@@ -1,0 +1,33 @@
+{
+  "name": "葉伊布ex",
+  "cards": [
+    "葉伊布ex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "0470一般型態（卡面太晶）；官方特徵已並排核對：奶油身、綠葉耳2額葉、腿4、大葉尾左，hit9身全伸右前爪右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

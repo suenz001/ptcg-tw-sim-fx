@@ -1,6 +1,6 @@
 {
   "name": "高速破壞",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "普隆隆姆ex|高速破壞"
   ],
@@ -27,7 +27,7 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
+      "on": "ground",
       "scale": 1.45
     }
   ]

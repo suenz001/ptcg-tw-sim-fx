@@ -1,0 +1,33 @@
+{
+  "name": "謎擬Ｑex",
+  "cards": [
+    "謎擬Ｑex"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.2,
+  "note": "0778化裝皮卡丘；官方特徵已並排核對：米布偶、黑尖耳2、塗鴉眼鋸齒嘴、木棒尾左，hit9頭全伸右",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
