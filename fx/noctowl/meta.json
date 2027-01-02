@@ -1,0 +1,33 @@
+{
+  "name": "貓頭夜鷹",
+  "cards": [
+    "貓頭夜鷹"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0164棕貓頭鷹、奶油角狀眉羽2、紅眼、奶油腹棕三角紋、翼2、腳2奶油爪、左短尾羽，已並排核對；hit9雙翼全張右俯衝爪伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

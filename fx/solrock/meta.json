@@ -1,0 +1,33 @@
+{
+  "name": "太陽岩",
+  "cards": [
+    "太陽岩"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.2,
+  "note": "2D；官方特徵：0338橘紅圓岩太陽身黃斑、黃尖陽光芒8、半閉眼黃眼瞼、小嘴、無手腳，已並排核對；hit9身全伸右衝芒全張（原7格有速度線以6格替，綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

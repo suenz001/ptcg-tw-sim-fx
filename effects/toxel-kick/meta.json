@@ -1,0 +1,34 @@
+{
+  "name": "調皮踢",
+  "rev": 1,
+  "moves": [
+    "毒電嬰|調皮踢"
+  ],
+  "style": {
+    "colors": [
+      "#9a5ae8",
+      "#e0ccff",
+      "#1e0b38"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.25
+    }
+  ]
+}

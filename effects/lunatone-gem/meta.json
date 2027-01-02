@@ -1,0 +1,34 @@
+{
+  "name": "力量寶石",
+  "rev": 1,
+  "moves": [
+    "月石|力量寶石"
+  ],
+  "style": {
+    "colors": [
+      "#e84d6a",
+      "#ffe0e8",
+      "#380a14"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

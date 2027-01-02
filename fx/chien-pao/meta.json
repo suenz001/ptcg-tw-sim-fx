@@ -1,0 +1,33 @@
+{
+  "name": "古劍豹",
+  "cards": [
+    "古劍豹"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.9,
+  "note": "2D；官方特徵：1002白雪豹身冰藍菱斑、口下斷劍獠牙2深藍劍身、小耳2、腳4、左長捲尾菱斑，已並排核對；hit9身全伸右撲咬。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

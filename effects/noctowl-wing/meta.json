@@ -1,0 +1,34 @@
+{
+  "name": "高速之翼",
+  "rev": 1,
+  "moves": [
+    "貓頭夜鷹|高速之翼"
+  ],
+  "style": {
+    "colors": [
+      "#c8a878",
+      "#f2e2c8",
+      "#2a1c08"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

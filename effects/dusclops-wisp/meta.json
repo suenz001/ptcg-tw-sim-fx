@@ -1,0 +1,34 @@
+{
+  "name": "鬼火",
+  "rev": 1,
+  "moves": [
+    "彷徨夜靈|鬼火"
+  ],
+  "style": {
+    "colors": [
+      "#6a5ae8",
+      "#d8f2ff",
+      "#14082a"
+    ],
+    "mode": "shot",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.3
+    }
+  ]
+}

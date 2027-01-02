@@ -1,0 +1,33 @@
+{
+  "name": "月石",
+  "cards": [
+    "月石"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    350
+  ],
+  "facing": "right",
+  "height": 1.0,
+  "note": "2D；官方特徵：0337奶油黃弦月岩身、尖喙朝右、紅單眼1黑眼窩、小圓隕石坑斑、無手腳，官方朝左已翻面當參考，已並排核對；hit9身全伸右俯衝喙先（原3格上方切平以2格替，綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

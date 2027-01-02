@@ -1,0 +1,33 @@
+{
+  "name": "雪童子",
+  "cards": [
+    "雪童子"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.7,
+  "note": "2D；官方特徵：0361黃橘三角尖斗篷兜橘內緣、兜內黑臉、藍眼2、白方齒大笑齒、黑圓手2黑圓腳2，已並排核對；hit9原8格身全伸右撲張口（原9格左邊切平不用，綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

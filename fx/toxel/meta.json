@@ -1,0 +1,33 @@
+{
+  "name": "毒電嬰",
+  "cards": [
+    "毒電嬰"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.4,
+  "note": "2D；官方特徵：0848紫幼獸大頭、額白閃電紋1、垂眼、白頰斑、小獠牙、短腳4、左短尖尾，官方朝左已翻面當參考，已並排核對；hit9身全伸右撲咬（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

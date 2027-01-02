@@ -1,0 +1,33 @@
+{
+  "name": "顫弦蠑螈",
+  "cards": [
+    "顫弦蠑螈"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.6,
+  "note": "2D；官方特徵：0849-1低調的樣子深紫細身、藍尖冠+淺藍尖髮、垂眼、淺藍胸藍閃電紋（無黃色，與高調黃色toxtricity-ex不同形態）、長臂2藍爪、長腿2、左長尾，已並排核對；hit9右臂全伸右（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}
