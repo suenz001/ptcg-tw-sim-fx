@@ -1,0 +1,33 @@
+{
+  "name": "泥巴魚ex",
+  "cards": [
+    "泥巴魚ex"
+  ],
+  "rev": 1,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.7,
+  "note": "2D；0618扁平咖啡比目魚身、雙白眼圓喙嘴、黃橢圓背斑、大黃半圓分節尾鰭在左、橘鰭2、無腳；官方圖已核對。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

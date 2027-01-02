@@ -3,7 +3,7 @@
   "cards": [
     "波盪水ex"
   ],
-  "rev": 3,
+  "rev": 4,
   "cell": [
     384,
     384
@@ -14,14 +14,14 @@
   ],
   "facing": "right",
   "height": 3.5,
-  "note": "2D；淺藍雙足恐龍、白吻下顎角、額藍六角冠、紫鬃紅橙尖、小臂2、腿2白菱紋、白尾2左。",
+  "note": "2D；1009水平迅猛龍、水藍頭藍冠白下顎橘刺、紫鬃披風、白菱紋腿2小臂2、雙白尾在左；官方圖已核對。",
   "actions": {
     "attack": {
       "file": "attack.webp",
       "frames": 15,
       "cols": 5,
       "fps": 12,
-      "hit": 8
+      "hit": 9
     },
     "hurt": {
       "file": "hurt.webp",
