@@ -1,0 +1,33 @@
+{
+  "name": "布魯",
+  "cards": [
+    "布魯"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0209粉紅鬥牛犬幼犬、大頭、垂耳2黑耳尖、重眉、下顎小獠牙、淺藍頸圈與斑點、臂2腳2，已並排核對；hit9身全伸右頭撞右（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

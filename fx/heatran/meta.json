@@ -1,0 +1,33 @@
+{
+  "name": "席多藍恩",
+  "cards": [
+    "席多藍恩"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.7,
+  "note": "2D；官方特徵：0485一般型非超級、棕紅熔岩身橘斑、灰鋼面具橘眼、灰鋼十字腳、粗腿4、左小尾，已並排核對；hit9身全伸右頭撞右前腿伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

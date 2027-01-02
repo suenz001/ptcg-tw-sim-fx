@@ -1,0 +1,34 @@
+{
+  "name": "咬碎",
+  "rev": 2,
+  "moves": [
+    "幼基拉斯|咬碎"
+  ],
+  "style": {
+    "colors": [
+      "#a8b87a",
+      "#e8e4d8",
+      "#4a5a2a"
+    ],
+    "mode": "rush",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}

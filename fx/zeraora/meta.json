@@ -1,0 +1,33 @@
+{
+  "name": "捷拉奧拉",
+  "cards": [
+    "捷拉奧拉"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.5,
+  "note": "2D；官方特徵：0807一般型非超級、黃電貓黑閃電紋、藍掌墊藍額紋、黑耳、左黃閃電尾、黑小腿藍爪、臂2腿2，已並排核對；hit9身全伸右右爪伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "小火龍",
+  "cards": [
+    "小火龍"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 0.6,
+  "note": "2D；官方特徵：0004橘色小蜥蜴、圓頭青藍眼、奶油腹、臂2腿2白趾爪、左長尾尾端火焰1，官方已翻面尾在左當參考，已並排核對；hit9身全伸右右爪伸右。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

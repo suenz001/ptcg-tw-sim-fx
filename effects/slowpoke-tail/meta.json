@@ -1,14 +1,14 @@
 {
   "name": "垂尾巴",
-  "rev": 1,
+  "rev": 2,
   "moves": [
     "呆呆獸|垂尾巴"
   ],
   "style": {
     "colors": [
-      "#f2a8c0",
-      "#ffd8e8",
-      "#c86a8a"
+      "#7ac8e8",
+      "#bfeaff",
+      "#2e6a9a"
     ],
     "mode": "still",
     "stop": 430,
@@ -27,7 +27,7 @@
       "fps": 20,
       "blend": "normal",
       "at": "hit",
-      "on": "target",
+      "on": "ground",
       "scale": 1.35
     }
   ]

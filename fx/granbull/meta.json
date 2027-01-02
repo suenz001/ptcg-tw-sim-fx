@@ -1,0 +1,33 @@
+{
+  "name": "布魯皇",
+  "cards": [
+    "布魯皇"
+  ],
+  "rev": 2,
+  "cell": [
+    384,
+    384
+  ],
+  "anchor": [
+    192,
+    360
+  ],
+  "facing": "right",
+  "height": 1.4,
+  "note": "2D；官方特徵：0210淡紫粉大鬥牛犬、巨大下顎上獠牙2、垂耳2、黑頸圈銀釘、腕黑環、臂2腿2，已並排核對；hit9身全伸右張顎咬右臂伸右（綠底）。",
+  "actions": {
+    "attack": {
+      "file": "attack.webp",
+      "frames": 15,
+      "cols": 5,
+      "fps": 12,
+      "hit": 9
+    },
+    "hurt": {
+      "file": "hurt.webp",
+      "frames": 6,
+      "cols": 3,
+      "fps": 12
+    }
+  }
+}

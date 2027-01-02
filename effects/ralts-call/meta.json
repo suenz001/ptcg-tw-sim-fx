@@ -1,0 +1,34 @@
+{
+  "name": "呼喚",
+  "rev": 1,
+  "moves": [
+    "拉魯拉絲|呼喚"
+  ],
+  "style": {
+    "colors": [
+      "#e87ab8",
+      "#ffb8e0",
+      "#7a2a5a"
+    ],
+    "mode": "still",
+    "stop": 430,
+    "shake": 14,
+    "builtin": false
+  },
+  "layers": [
+    {
+      "file": "hit.webp",
+      "cell": [
+        256,
+        256
+      ],
+      "frames": 16,
+      "cols": 4,
+      "fps": 20,
+      "blend": "normal",
+      "at": "hit",
+      "on": "target",
+      "scale": 1.35
+    }
+  ]
+}
